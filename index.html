@@ -410,6 +410,77 @@
 <!-- Generated from data/articles.json by scripts/build.js. Edit the data, then rebuild. -->
 
 <div class="library">
+  <article class="essay study" id="s-2026-w48-official-vs-workaround" data-id="s-2026-w48-official-vs-workaround" tabindex="-1">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回面板</a>
+      <span class="readbar-kicker">专题研究</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本专题目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#s-2026-w48-official-vs-workaround-s1">结论先说</a></li>
+            <li><a href="#s-2026-w48-official-vs-workaround-s2">GLM-5.4：官方架构稿，不是独立评测</a></li>
+            <li><a href="#s-2026-w48-official-vs-workaround-s3">Neon 的标价是真的，「邪修」不是推荐路径</a></li>
+            <li><a href="#s-2026-w48-official-vs-workaround-s4">对你的可执行安排</a></li>
+            <li><a href="#s-2026-w48-official-vs-workaround-related">串起的收藏</a></li>
+            <li><a href="#s-2026-w48-official-vs-workaround-sources">来源</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">专题研究 · 第 48 周 · 2026-11-29</p>
+          <h1>离 27 考研初试约 3 周：新模型可以看官方说明，不必为了换客户端去走邪修</h1>
+          <p class="dek">本周和模型有关的两篇收藏里，GLM-5.4 的架构说明与开放范围、Gemini 4 Neon 的发布日期和 API 标价，都能在官方页对上。鱼皮后半篇把 Google 订阅接到 Claude Desktop 的做法不是官方路径，作者自己也写了旧版直连因容易封号已下架。距离初试大约还有 3 周，这两件事都可以只看、不跟。</p>
+          <section class="study-sec" id="s-2026-w48-official-vs-workaround-s1" data-spy>
+            <h2>结论先说</h2>
+            <div class="study-body">
+<p>本周先把「官方已经写明的规格」和「有人教你怎么绕开官方客户端」分开看。现在距离 2026 年 12 月 19 日的 27 考研初试还有 20 天，大约 3 周。</p><ol><li><b>能核对的：</b>智谱在 11 月 22–23 日发布 GLM-5.4，已对 GLM Coding Plan 全量用户开放，周限额用户额度提到 1.5 倍，API 仍待安全评估。Google 在 11 月 18 日发布 Gemini 4 Neon，API 标价为每百万 token 输入 3 美元、缓存输入 0.15 美元、输出 15 美元，上下文 100 万 token；官方还写，默认 High 档单任务成本比 Carbon 低 32%。</li><li><b>仍是厂家自报的：</b>GLM-5.4「智能达到 2-3T 级」「最强国产」和内部 200 项评测，以及 Neon 在各榜单上的名次、比竞品低 50%–80% 的成本，都还没有被这篇分析独立复算。</li><li><b>不要照做的：</b>把 Google 订阅经 magpie 接到 Claude Desktop，是非官方中转。作者写明旧版直连已因封号风险下架。分析里不提供配置步骤。</li><li><b>对你：</b>考前不必换模型，也不必改本机网关。现有的 Cursor / Grok Bot 足够支撑这 3 周。考后若要试新模型，走官方产品或官方 API 即可。</li></ol>
+            </div>
+          </section>
+          <section class="study-sec" id="s-2026-w48-official-vs-workaround-s2" data-spy>
+            <h2>GLM-5.4：官方架构稿，不是独立评测</h2>
+            <div class="study-body">
+<p>智谱微信和官网是同一篇发布稿。它把 GLM-5.4 写成首个 Loop Transformer 旗舰：对已有 GLM-5 基座里的 28 层做两轮循环，并按 750B 规模介绍门控更新、共享 KV 和索引复用。这些是厂家对自家架构的说明，能帮助你理解他们在赌「更深的计算」而不是只堆参数，但 30B 上「约 10% 额外训练计算就有提升」、输出缩短 10%–14%，以及 200 token/s 的速度，都还没有独立评测包可以复核。</p><p>对使用者更有用的是开放范围：Coding Plan 现已可用来试用，API 和权重都还没到。在 API 没开放、权重没开源之前，不宜把「2-3T 级」写进自己的选型结论。官方也承认模型容易进入过长思考；如果考后真要用，需要自己观察超时和 token，而不是只看演示。</p>
+            </div>
+          </section>
+          <section class="study-sec" id="s-2026-w48-official-vs-workaround-s3" data-spy>
+            <h2>Neon 的标价是真的，「邪修」不是推荐路径</h2>
+            <div class="study-body">
+<p>鱼皮这篇文章的前半，几乎是在复述 Google 已经公开的价格和定位，这些可以对上官方博客和 AI Studio 文档。后半则转向：既然觉得官方 Antigravity 不好用，就把模型接到 Claude Desktop 里。magpie 这个本地网关的仓库是存在的，许可证也是 MIT；但这不能把非官方中转变成官方支持的用法。</p><p>值得单独记下的是作者自己写的那句：早期直连 Antigravity 账号，因为容易触发 Google 封号，已经下架新安装入口。改走本机官方 CLI，并不自动等于没有条款风险，更不等于考前值得花一晚去配。上一周已经出现过论坛里的「日区低价账号」；这一周的差别是，它至少还站在「用自己的官方订阅」这一侧，但接入方式仍然不该跟。</p>
+            </div>
+          </section>
+          <section class="study-sec" id="s-2026-w48-official-vs-workaround-s4" data-spy>
+            <h2>对你的可执行安排</h2>
+            <div class="study-body">
+<p>新模型可以看，不必跟，更不必改作息。</p><ol><li><b>考前：</b>继续用已经在用的 Cursor / Grok Bot。不要为 GLM-5.4 或 Neon 去开通新套餐、改网关或装中转。</li><li><b>如果只想记住两句官方事实：</b>GLM-5.4 现在走官方 Coding Plan，API 未开放；Neon 的官方 API 标价是 3 / 0.15 / 15 美元每百万 token。</li><li><b>考后如果要试：</b>GLM 等官方 API 或权重，再在自己的任务上看超时和额度；Neon 只走 Google 官方产品或官方 API，并以当时标价为准。</li><li><b>不要做的事：</b>按照「邪修玩法」去改 Claude Desktop；把「2-3T」「编程榜第一」或一次个人体验写成自己的选型依据。</li></ol>
+            </div>
+          </section>
+          <section class="study-related" id="s-2026-w48-official-vs-workaround-related" data-spy>
+            <h2>串起的收藏</h2>
+            <ul>
+              <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1">GLM-5.4：瞄向泛Coding，首个Loop Transformer带来的惊喜</a><span class="badge cred cred-B">可信度 B</span></li>
+              <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1">Google 又杀回来了！一个 Gemini 4 Neon 的邪修玩法</a><span class="badge cred cred-B">可信度 B</span></li>
+            </ul>
+          </section>
+          <section class="study-sources" id="s-2026-w48-official-vs-workaround-sources" data-spy>
+            <h2>来源</h2>
+            <ol>
+              <li><a href="https://www.zhipuai.cn/zh/news/164" target="_blank" rel="noopener noreferrer">GLM-5.4：瞄向泛Coding，首个Loop Transformer带来的惊喜</a><span class="src">智谱官网，2026-11-22</span></li>
+              <li><a href="https://docs.bigmodel.cn/cn/guide/models/glm-5.4" target="_blank" rel="noopener noreferrer">GLM-5.4</a><span class="src">智谱开放平台，2026-11-23</span></li>
+              <li><a href="https://docs.bigmodel.cn/cn/update/new-releases" target="_blank" rel="noopener noreferrer">模型与产品发布记录</a><span class="src">智谱开放平台，2026-11-23</span></li>
+              <li><a href="https://mp.weixin.qq.com/s?__biz=MzkyMzI3NzQ0Mg==&amp;mid=2247494345&amp;idx=1&amp;sn=0ea26a769f134fefec42e33d59558c73" target="_blank" rel="noopener noreferrer">GLM-5.4：瞄向泛Coding，首个Loop Transformer带来的惊喜</a><span class="src">智谱，2026-11-23</span></li>
+              <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener noreferrer">Introducing Gemini 4 Neon</a><span class="src">Google，2026-11-18</span></li>
+              <li><a href="https://aistudio.google.com/docs/models/gemini-4-neon" target="_blank" rel="noopener noreferrer">Gemini 4 Neon</a><span class="src">Google AI Studio</span></li>
+              <li><a href="https://mp.weixin.qq.com/s?__biz=MzI1NDczNTAwMA==&amp;mid=2247594468&amp;idx=1&amp;sn=d70eceb638ca62722c85cbe4a0c4e992" target="_blank" rel="noopener noreferrer">Google 又杀回来了！一个 Gemini 4 Neon 的邪修玩法</a><span class="src">程序员鱼皮，2026-11-23</span></li>
+              <li><a href="https://github.com/yetone/magpie" target="_blank" rel="noopener noreferrer">yetone/magpie</a><span class="src">GitHub，2026-11-29</span></li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </div>
+  </article>
+
   <article class="essay study" id="s-2026-w47-kaoyan-politics" data-id="s-2026-w47-kaoyan-politics" tabindex="-1">
     <div class="readbar">
       <a class="back" href="#top">← 返回面板</a>
@@ -942,6 +1013,489 @@
               <li><a href="https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf" target="_blank" rel="noopener noreferrer">AI Index Report 2026, Chapter 2: Technical Performance (PDF)</a><span class="src">Stanford HAI，2026</span></li>
             </ol>
           </section>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1" data-id="wx:MzE5OTI3MDk5Nw:2247683413:1" data-cat="hw" tabindex="-1" data-task="6b0793b8e4b0cd3a8327af9c">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">数码</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-h0">推文和工程不是同一天的事</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-h1">能核对的硬件轮廓</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-h2">许可证和成本</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1-h3">文末在做什么</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">柒 数码科技 · 立创开源硬件平台 · 原文 11-26 · 采集 11-26</p>
+          <h1>这个键盘，卖1000我都认了，结果它开源了……</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「立创开源硬件平台」全文（2026-11-26 10:00），并对照开源工程页 https://oshwhub.com/leo2542029230/project_hrxosjyd 与 GitHub 仓库 ZhiFun/FunModularKeyboard（2026-11-29 查询）。未核算 BOM，也未实际打板或编译固件。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-thesis" data-spy>这是一篇<b>平台推广转载</b>：FunModularKeyboard 的工程页和 GitHub 仓库能对上，作者自报复刻成本约 500 元；标题里的「值 1000」没有依据。开源页写 GPL 3.0，仓库许可证是 AGPL-3.0，要以仓库为准。</p>
+          <section class="an an-lead" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>立创开源硬件平台转载并推广 zhifun 的 <b>FunModularKeyboard</b> 磁吸模块化宏键盘：工程页和 GitHub 能对上，作者自报复刻成本约 500 元；标题里的「值 1000」没有比价依据。文末是星火计划拉票和打板券，开源页写 GPL 3.0，GitHub 许可证是 AGPL-3.0。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>微信稿发布于 2026-11-26 10:00，工程名为「FunModularKeyboard磁吸模块化宏键盘」，作者写作 zhifun。对应开源页创建于 2026-05-16 15:37:37，更新于 2026-09-23 09:45:06，并标明参加「星火计划2026」<span class="src"><a href="https://oshwhub.com/leo2542029230/project_hrxosjyd" target="_blank" rel="noopener noreferrer">立创开源工程页与微信原文</a>，2026-11-26<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&amp;mid=2247683413&amp;idx=1&amp;sn=77a0dd13c6bf2e39f960b65c9bf14ee9" target="_blank" rel="noopener noreferrer">公众号「立创开源硬件平台」原文</a></span></li>
+              <li>开源页与 GitHub 仓库均写明：主控为 ESP32-S3，带 TFT、旋转编码器和 16 键；模块 A 为 stm8s103f3（3 旋钮 + 2 滑杆）；模块 B 基于 SmartKnob 改编。GitHub 仓库在 2026-11-29 查询时有 cad、electronics、firmware、software、doc 目录，许可证为 AGPL-3.0，53 个 star，创建于 2026-07-22，最后一次 push 为 2026-08-13T16:50:11Z<span class="src"><a href="https://github.com/ZhiFun/FunModularKeyboard" target="_blank" rel="noopener noreferrer">GitHub ZhiFun/FunModularKeyboard</a>，2026-11-29<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://oshwhub.com/leo2542029230/project_hrxosjyd" target="_blank" rel="noopener noreferrer">立创开源工程页</a></span></li>
+              <li>开源页写「复刻成本：￥ 500」，与微信「制作成本预计 500 元」一致；这是作者自报，页上本次抓取未见可用 BOM，我未做独立核算。文中「网络上这样质感和功能的客制化键盘起码值千元」没有给出对照商品或价格来源<span class="src"><a href="https://oshwhub.com/leo2542029230/project_hrxosjyd" target="_blank" rel="noopener noreferrer">立创开源工程页与微信原文</a>，2026-11-26<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-C">可信度 C</span><span>中：宣传、自荐或未经独立验证</span></p>
+            <p>主体是开源平台为星火计划做的转载推广，文末在拉票和发券；工程本身能在开源页和 GitHub 对上，但「值 1000」无法核实，两个平台的许可证还不一致。</p>
+            <ul class="crit">
+              <li>标题把「卖 1000 我都认了」写成既成判断，正文里没有可比价格，只有作者预计的 500 元成本</li>
+              <li>开源页写 GPL 3.0，GitHub 为 AGPL-3.0。要使用应先读仓库 LICENSE，不要只看推文</li>
+              <li>本次打开的开源页中 BOM、3D、附件表为「暂无数据」；文件在 GitHub 目录里可以看到，但需要自己下载确认</li>
+              <li>仓库最后一次 push 在 8 月，推文在 11 月，活动文案不能证明项目仍在积极维护</li>
+              <li>「预留 Home Assistant 接入」在已读材料里是能力声明，不是已经演示过的接入结果</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>立创开源硬件平台上的这类稿件，常见结构是介绍工程、公布一个作者报价，再转到打板券和年度活动。硬件是否真能按图做出来，要看仓库文件和你自己的装配</li>
+              <li>AGPL-3.0 对通过网络提供服务的改作有额外的源码公开义务，复刻或二次分发前应读原文</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>机器人工程 / 嵌入式</dt><dd>这是 ESP32-S3 宏键盘和磁吸扩展，不是平衡车或运动控制。考后若想看板级开源、上位机和固件，可以当参考工程，但不是毕设方向的直接材料</dd>
+              <dt>考研 · 成大复试</dt><dd>考前不必为打板券或活动投票分神，更不必下单做键盘</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前把这篇当作不必跟进的推广稿即可</li>
+              <li>考后若真想了解这个工程，直接看 GitHub 仓库和 LICENSE，不要只凭微信或开源页摘要下单打板</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>工程能对上：</b>开源页与 GitHub 仓库 <code>ZhiFun/FunModularKeyboard</code> 都写明主控 ESP32-S3、16 键加编码器、模块 A 为 stm8s103f3、模块 B 基于 SmartKnob</li>
+            <li><b>这是推广稿：</b>微信发布于 2026-11-26 10:00，文末为星火计划拉票并附打板券；工程页创建于 2026-05-16，更新于 2026-09-23</li>
+            <li><b>许可证不一致：</b>开源页写 GPL 3.0，GitHub 仓库为 AGPL-3.0；2026-11-29 查询时仓库 53 个 star，最后一次 push 在 2026-08-13</li>
+            <li><b>「值 1000」未核实：</b>文中「起码值千元」没有对照商品或单据；500 元是作者自报的预计制作成本，开源页也写「复刻成本：￥ 500」</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-deep" data-spy>
+          <h2>深入讲解 · 先确认仓库和许可证，再看要不要复刻；标题里的「1000」不是标价</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-h0" data-spy>推文和工程不是同一天的事</h4><div>微信稿由立创开源硬件平台在 2026 年 11 月 26 日 10:00 发布，正文转载用户工程，并写明「描述可能有所删改，或并非最新版本，具体请以立创开源硬件平台具体对应项目描述为准」。对应工程页创建于 2026-05-16，更新于 2026-09-23，参加的是「星火计划 2026」。这不是 11 月底才出现的全新键盘，而是平台把已有开源工程拿来做活动传播。</div><h4 id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-h1" data-spy>能核对的硬件轮廓</h4><div>开源页与 GitHub 仓库说明一致的部分包括：主控板用 ESP32-S3，带 TFT、一只旋转编码器和 16 个按键，以及扬声器、麦克风、锂电池和磁吸接口；模块 A 用 stm8s103f3，带 3 只旋钮和 2 个滑杆；模块 B 用 ESP32-S3，改编自 SmartKnob，去掉 TFT，经 I2C 磁吸连接。文中「16 键共计可自定义 128 个功能（1 个按键 / 8 功能）」与仓库所写「最多 8 套键位映射」是同一数量级的说法，但具体要以你下载到的上位机和固件为准。GitHub 仓库可见 <code>cad</code>、<code>electronics</code>、<code>firmware</code>、<code>software</code> 和 <code>doc</code> 目录，所以「软件、外壳、电路都已开源」至少在仓库结构上站得住。本次打开的开源页里，BOM、3D 模型和附件表格显示「暂无数据」，复刻前应直接下载仓库文件并自己清点。</div><h4 id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-h2" data-spy>许可证和成本</h4><div>开源页写的是 GPL 3.0，GitHub 显示的许可证是 AGPL-3.0。若要使用或改作，应以仓库 <code>LICENSE</code> 为准。作者公布「制作成本预计 500 元」，开源页同样写「复刻成本：￥ 500」；这是作者报价，不是按 BOM 核算的结果。标题和正文里的「卖 1000 我都认了」「起码值千元」，没有列出对照商品或成交价，不能当成市场行情。</div><h4 id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-h3" data-spy>文末在做什么</h4><div>文末是星火计划的拉票和领券：点赞收藏被写成评奖依据之一，并附上 PCB 免单券和 3D 打样券，活动页还出现「最高 2W 耗材 + 100 万现金奖励」。这些是平台活动口径，我没有核对奖金规则是否仍有效。仓库最后一次 push 在 2026-08-13，如果考后真想复刻，先看仓库文件和固件能否编译，而不是先去投票领券。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&amp;mid=2247683413&amp;idx=1&amp;sn=77a0dd13c6bf2e39f960b65c9bf14ee9" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1" data-id="wx:MzU4Mjg3MDAyMQ:2247640891:1" data-cat="ai" tabindex="-1" data-task="6b06b0a6e4b0dfa9bef44017">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">AI 工具</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-h0">微信和官网是同一篇介绍</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-h1">仓库和发布包</a></li>
+            <li><a href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1-h2">它做什么，不做什么</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">壹 AI 工具前沿 · 少数派 · 原文 11-16 · 采集 11-25</p>
+          <h1>Dalibre：让 AI Agent 帮你管理电子书</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了少数派这篇微信全文（页面可见 Collected in 2026-11-25），并对照官网同题《派评》https://sspai.com/post/119148/（2026-11-16）、官网 https://dalibre.randynamic.org/ 、MCP 文档，以及 GitHub 仓库 djyde/dalibre 与 v0.8.0 发布包（2026-11-29 查询）。未实际安装或接入 MCP。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-thesis" data-spy>这是一篇产品介绍，不是评测。<b>Dalibre</b> 确实是可直接打开 calibre 书库、并带本地 MCP 的早期开源客户端；「约 10 MB」的安装包大小能对上，但格式转换尚未内置，不能写成已经可以完全替代 calibre。</p>
+          <section class="an an-lead" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>少数派 @ElijahLee 对 <b>Dalibre</b> 的介绍：这是一个可直接打开 calibre 书库、并带本地 MCP 的早期开源客户端。macOS 安装包「约 10 MB」能对上 GitHub 发布包大小；官方说明格式转换尚未内置，不宜写成已经可以完全替代 calibre。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>少数派官网 2026-11-16 的《派评》第一节与这篇微信标题、作者署名（@ElijahLee）和主体介绍一致；微信页可见 Collected in「值得关注的 App」、Nov 25，并给出官网 https://dalibre.randynamic.org/<span class="src"><a href="https://sspai.com/post/119148/" target="_blank" rel="noopener noreferrer">少数派《派评》与微信原文</a>，2026-11-16<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&amp;mid=2247640891&amp;idx=1&amp;sn=8fd2a8bda6db3c83e6bae3fd5146350f" target="_blank" rel="noopener noreferrer">少数派微信原文</a></span></li>
+              <li>GitHub 仓库 djyde/dalibre 在 2026-11-29 查询时许可证为 GPL-3.0，语言为 Go，创建于 2026-11-08T09:56:44Z，主页为 https://dalibre.randynamic.org ，当时 429 个 star、24 个 fork；最新正式版 v0.8.0 发布于 2026-11-22T06:09:38Z。该版本 macOS arm64 dmg 为 9,862,140 字节（约 9.4 MiB），amd64 dmg 为 11,539,452 字节（约 11.0 MiB）<span class="src"><a href="https://github.com/djyde/dalibre" target="_blank" rel="noopener noreferrer">GitHub djyde/dalibre 与 Releases</a>，2026-11-29<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://github.com/djyde/dalibre/releases/tag/v0.8.0" target="_blank" rel="noopener noreferrer">v0.8.0 发布页</a></span></li>
+              <li>官方说明：Dalibre 读写 calibre 的 metadata.db 与 metadata.opf，不必迁移书库；MCP 监听 127.0.0.1，需 token，也可改为只读；格式转换「暂时还不能」，官网称「我们正在开发中」。这些是产品文档中的功能边界，不是我实际跑通后的测试结果<span class="src"><a href="https://dalibre.randynamic.org/zh/" target="_blank" rel="noopener noreferrer">Dalibre 官网与 MCP 文档</a>，2026-11-29<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://dalibre.randynamic.org/docs/mcp/" target="_blank" rel="noopener noreferrer">Dalibre MCP 文档</a></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>少数派介绍可以和官网、GitHub 发布包对上，安装包体积也符合「约 10 MB」；不过这仍是产品介绍而非评测，「小 40×」、实际整理效果和插件质量都没有第三方复现。</p>
+            <ul class="crit">
+              <li>文中没有提供安装后体积、内存占用或和 calibre 的对照测试；官方「小 40×」是宣传口径，我未测量</li>
+              <li>项目创建于 2026-11-08，到这篇微信可见日期还不到三周，属于早期软件，接口和功能仍可能变</li>
+              <li>把书库交给 Agent 批量改元数据或删除重复项，有误操作风险；官方虽然提供只读开关和操作可见，但默认仍是可写的</li>
+              <li>我没有安装软件，也没有验证它能否正确打开带中文路径的书库（官网评论区有人问过这一点，文中未回答）</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>你平时用微信读书较多。Dalibre 管理的是本地 calibre 书库，和微信读书云书架不是同一件事，不能把它当成微信读书的替代</li>
+              <li>MCP 只监听本机回环地址，这比把书库暴露到公网更克制；即便如此，token 和可写工具仍然相当于把书库控制权交给本机上的 Agent</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>智能体与产品能力</dt><dd>若考后想在 Cursor 或 Claude 里试「Agent 整理本地书库」，这是一个边界相对清楚的本地 MCP 例子，可先开只读再决定是否授权写入</dd>
+              <dt>AI 编程工具</dt><dd>仓库是 Go 原生客户端，不是网页套壳。若只是想用，走官网或 GitHub Releases 即可，不必现在读源码</dd>
+              <dt>考研 · 成大复试</dt><dd>考前不必迁移书库或调试 MCP。现有阅读工具已经够用</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必安装或接入</li>
+              <li>考后若要试，从官网或 GitHub 下载 v0.8.0 及以后的版本，先只开只读 MCP，并继续保留 calibre 处理格式转换</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>来源：</b>微信是少数派「值得关注的 App」中的一篇，页面可见 Collected in Nov 25；同题段落已出现在 2026-11-16 的官网《派评》https://sspai.com/post/119148/</li>
+            <li><b>项目能对上：</b>官网 https://dalibre.randynamic.org/ ，仓库 <code>djyde/dalibre</code>，许可证 GPL-3.0，用 Go 编写，支持 macOS / Windows / Linux</li>
+            <li><b>已核对的体积：</b>2026-11-29 查询，v0.8.0 的 macOS arm64 dmg 为 9,862,140 字节（约 9.4 MiB），amd64 dmg 为 11,539,452 字节（约 11.0 MiB），与文中「约 10 MB」相符</li>
+            <li><b>官方边界：</b>内置 MCP 默认只监听 127.0.0.1 并需要 token；格式转换「暂时还不能」，需继续用 calibre 或让 Agent 调用 <code>ebook-convert</code></li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-deep" data-spy>
+          <h2>深入讲解 · 这是早期开源书库客户端的介绍，不是「已经可以丢掉 calibre」的评测</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-h0" data-spy>微信和官网是同一篇介绍</h4><div>微信页作者署名为 @ElijahLee，平台为少数派，页面写有 Collected in「值得关注的 App」、Nov 25。少数派官网 2026 年 11 月 16 日的《派评 | 近期值得关注的 App》里，第一节标题同为「Dalibre：让 AI Agent 帮你管理电子书」，主体表述一致。微信正文比官网略短，例如官网写了「安装后的应用体积约 32 MB」，微信可见正文里没有出现这个数字，我也不把它写成已核对事实。文中给出的官网地址是 https://dalibre.randynamic.org/ 。</div><h4 id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-h1" data-spy>仓库和发布包</h4><div>GitHub 仓库 <code>djyde/dalibre</code> 在 2026-11-29 查询时：描述为 A lightweight Calibre alternative，许可证 GPL-3.0，语言 Go，创建于 2026-11-08T09:56:44Z，最新正式版 v0.8.0 发布于 2026-11-22T06:09:38Z，当时为 429 个 star、24 个 fork。同日发布页上的 macOS 安装包大小如上，和「约 10 MB」相符。我没有安装后测量应用体积，因此不引用「32 MB」或官方所说「小 40×」作为已核实数据。</div><h4 id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-h2" data-spy>它做什么，不做什么</h4><div>官网和文档写得很清楚：Dalibre 直接读写 calibre 的 <code>metadata.db</code>、文件夹结构和 <code>metadata.opf</code>，不必迁移书库，也可以和 calibre 轮流打开同一书库。MCP 在 0.2.0 及之后提供，服务监听 <code>http://127.0.0.1:8765/mcp</code>，需要 bearer token；也可将 Agent 限制为只读。官方 FAQ 写明：格式转换还在开发，calibre 的电子书编辑器不在计划内。少数派文也把 MCP、插件市场和 OPDS（KOReader、Moon+ Reader 等）当作主要卖点，并指出它仍处早期、更适合作为补充工具。这些产品能力我是对照官方说明核对的，不是自己把全部功能跑通后的测试结论。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&amp;mid=2247640891&amp;idx=1&amp;sn=8fd2a8bda6db3c83e6bae3fd5146350f" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1" data-id="wx:MzkzMDU2Nzg3MQ:2247493560:1" data-cat="ai" tabindex="-1" data-task="6b058e76e4b0bdda8be9e7ab">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">AI 工具</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-h0">这篇在教什么</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-h1">能核对的研究数字</a></li>
+            <li><a href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1-h2">Humanizer 和文里的产品</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">壹 AI 工具前沿 · 秋芝2046 · 原文 11-24 · 采集 11-24</p>
+          <h1>像高手一样做自己的 Skill！【小白教程】</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「秋芝2046」全文（2026-11-24 20:10）。SkillsBench 数字对照了 https://www.skillsbench.ai/blogs/skillsbench-1-1 与 arXiv:2602.12670 的公开摘要；Humanizer 对照了 GitHub 仓库 blader/humanizer（2026-11-29 查询）。未下载文末分享包，也未核验 Kiro Crew 或云服务赠额。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-thesis" data-spy>教程的方法主线是清楚的：先裸跑，再用自己的样本把现成 Skill 改成自己的标准。SkillsBench 的方向能对上公开基准；文中的工作台赠额、200 美元云额度，以及文末分享包，都还没有被独立核实，不应直接当成可以照装的东西。</p>
+          <section class="an an-lead" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>秋芝2046 用七步讲如何做自己的 Skill，方法主线（先裸跑、用现成底子、用自己的样本提炼标准、再对比测试）说得清楚。SkillsBench 里「自己写的 Skill 可能更差、人工打磨的有提升」这一方向能对上公开基准；文中的 Kiro Crew 赠额、云服务 200 美元，以及文末分享包，我都没有独立核实。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>公众号「秋芝2046」于 2026-11-24 20:10 发布这篇标为 Original 的教程，以「去 AI 味」为练习，把做法写成七步，并把 Skill 解释为一个以 SKILL.md 为核心的文件夹<span class="src"><a href="https://mp.weixin.qq.com/s?__biz=MzkzMDU2Nzg3MQ==&amp;mid=2247493560&amp;idx=1&amp;sn=325b85068d81ebe9f628719739576b43" target="_blank" rel="noopener noreferrer">公众号「秋芝2046」原文</a>，2026-11-24<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+              <li>SkillsBench 1.1 的公开说明写：在 18 个模型–harness 配置上，专家编写的 Skill 把平均任务完成率从 33.9% 提到 50.5%，即 +16.6 个百分点；由 Agent 自己生成的 Skill，在测试过的配置里会比不用 Skill 低 8.1 到 11.5 个百分点。这与文中「平均涨 16.6 个点」「差 8 到 12 个点」的方向和 16.6 这个数字相符，文中的 8–12 是简化表述。文中「网上热门 Skill 大半装了跟没装一样」未作为已交叉验证的事实<span class="src"><a href="https://www.skillsbench.ai/blogs/skillsbench-1-1" target="_blank" rel="noopener noreferrer">SkillsBench 1.1 发布说明</a>，2026<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://arxiv.org/abs/2602.12670" target="_blank" rel="noopener noreferrer">arXiv:2602.12670</a></span></li>
+              <li>GitHub 仓库 blader/humanizer 在 2026-11-29 查询时许可证为 MIT，有 74,824 个 star，最近一次 push 为 2026-11-19T18:53:14Z。这与文中「7 万星」「几天前还在更新」的量级相符。文中「归纳了 6 种常见的 AI 腔」我未在仓库文件里逐条核对，不作为已核实数字<span class="src"><a href="https://github.com/blader/humanizer" target="_blank" rel="noopener noreferrer">GitHub blader/humanizer</a>，2026-11-29<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-C">可信度 C</span><span>中：宣传、自荐或未经独立验证</span></p>
+            <p>这是一篇夹带产品介绍的方法教程。Skill 工作方式和 SkillsBench 的方向可以核对，但演示环境的赠额、云服务 200 美元和文末分享包都未核实；「6 种 AI 腔」也没有被我逐条数过。</p>
+            <ul class="crit">
+              <li>Kiro Crew 的免费额度和「最高 200 美元」是推广信息，可能有地区、新用户或时效限制，文中没有给出可核对的活动页条款</li>
+              <li>把网上现成 Skill 直接下载进项目，本身就有供应链和提示词注入风险。作者提醒看更新时间是对的，但文末仍给了一个我未打开的分享包</li>
+              <li>对照测试用的是作者自己做的盲评，不能外推成对所有人和所有模型都有 16.6 个百分点的提升</li>
+              <li>「去 AI 味」如果变成掩饰自己没有写过的文本，和「写得像自己」不是同一件事；教程没有讨论这一边界</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>Agent Skill 的常见结构确实是短的 SKILL.md 加 references / scripts。这和许多官方文档的写法一致，并不依赖某一个工作台</li>
+              <li>你已经在用 Cursor / Grok Bot 的 skill。更值得做的是给自己的高频任务写短、可验证的说明，而不是先换一套新的工作台去领额度</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>智能体与产品能力</dt><dd>方法部分（裸跑、自己的样本、对照测试、用规律代替禁令）可以直接用在你现有的 agent 工作流里</dd>
+              <dt>AI 编程工具</dt><dd>考后若要为自己的开发流程写 skill，优先用真实失败案例和验收命令，而不是先追求「去 AI 味」</dd>
+              <dt>考研 · 成大复试</dt><dd>考前不必为了做一条去 AI 味 skill 去注册新的云服务或安装来路未核过的分享包</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>不要下载或安装文末那个未核验的分享包，也不要为了赠额去注册新平台</li>
+              <li>如果以后要写自己的 skill，用现有工具按「裸跑—样本—对照」做一条真实任务即可，不必现在跟做</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>方法主线：</b>Skill 被写成「一个文件夹 + <code>SKILL.md</code>」；步骤是先不装 Skill 裸跑、找现成底子、用自己的样本提炼标准、边改边教、再把有效做法写回去并做对照测试</li>
+            <li><b>SkillsBench 能对上方向：</b>公开基准写过，专家编写的 Skill 平均提升 16.6 个百分点，由模型自己生成的 Skill 会比不用 Skill 差约 8.1 到 11.5 个百分点；文中「差 8 到 12 个点」「平均涨 16.6 个点」是同一组结果的简化表述</li>
+            <li><b>Humanizer 仓库存在：</b>2026-11-29 查询 <code>blader/humanizer</code> 为 MIT 许可，74,824 个 star，最近 push 在 2026-11-19；文中「7 万星」「几天前还在更新」量级能对上，但文中「归纳了 6 种常见的 AI 腔」我未在仓库里逐条核对</li>
+            <li><b>推广和附件未核实：</b>Kiro Crew「每月 50 免费额度 / 首次升级 Pro 再送 500」、亚马逊云科技新用户「最高 200 美元」，以及文末 luzi.top 分享链接，均未独立核实，也不应直接当安装来源</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-deep" data-spy>
+          <h2>深入讲解 · 方法可以记，赠额和现成分享包不要直接当真</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-h0" data-spy>这篇在教什么</h4><div>公众号「秋芝2046」于 2026 年 11 月 24 日 20:10 发布这篇原创教程，练习任务是「去 AI 味」。作者把 Skill 说成一个文件夹，核心是 <code>SKILL.md</code>：上面写什么时候用，下面写整体怎么干，细节放到附件。七步可以收成一条链：先挑高频且 AI 直接做不好的任务并裸跑一次；再找现成底子（或官方 skill-creator）；用 10 篇以上自己的文本提炼风格标准；带着清单改一篇并逐句批改；把有效做法写进新 Skill 并删掉多余内容、把长材料拆到 <code>references</code> 和 <code>scripts</code>；用同一提示词做对照测试；最后在使用中用规律代替越来越多的「不要」。这条工作方式本身说得清楚，也不依赖必须使用文中的某一个产品。</div><h4 id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-h1" data-spy>能核对的研究数字</h4><div>作者引用 SkillsBench：只让 AI 凭空写的 Skill，用了会比不用还差 8 到 12 个点；人结合真实任务磨出来的，平均能涨 16.6 个点。SkillsBench 1.1 的公开说明里，专家编写的 Skill 把平均任务完成率从 33.9% 提到 50.5%，即 +16.6 个百分点；由 Agent 自己生成的 Skill，在测试过的配置里会比不用 Skill 低 8.1 到 11.5 个百分点。方向和 16.6 这个数字能对上，文中的「8 到 12」是四舍五入。文中「网上的热门 Skill，也有大半装了跟没装一样」这一句，我没有在该基准说明里逐条对上，不能当成已交叉验证。另外还有后续讨论「skill lift 到底量的是什么」的分析文章，我没有把它当作对这篇教程的判决，只是说明 16.6 不应当成可以无条件外推的保证。</div><h4 id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-h2" data-spy>Humanizer 和文里的产品</h4><div>作者把 blader 的 Humanizer 当作「去 AI 味最火的现成 Skill」，称已有 7 万星、几天前还在更新，并说翻译后看到它归纳了 6 种常见 AI 腔。2026-11-29 查询仓库 <code>blader/humanizer</code>：许可证 MIT，74,824 个 star，最近一次 push 在 2026-11-19T18:53:14Z，与「7 万星」「几天前还在更新」的量级相符。我没有把 <code>SKILL.md</code> 里的条目逐条数完，因此不把「6 种」写成已核对事实。文中用来演示的工作台是亚马逊云科技的 Kiro Crew，并给出每月 50 免费额度、首次升级 Pro 当月免费再送 500 额度，以及用官方部署 Skill「新用户最高能领 200 美元」。这些是文中的推广口径，我没有核对自己的账户或活动页是否仍适用。文末分享链接指向 https://app.luzi.top/publication-share#lzps_J9voEsxR-hYLddawwa_WhcY0RhTBwzIsCDXfq__VV6E ，我没有下载或打开这个包，也不建议在没看内容之前把它装进自己的 Agent。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzkzMDU2Nzg3MQ==&amp;mid=2247493560&amp;idx=1&amp;sn=325b85068d81ebe9f628719739576b43" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzI1NDczNTAwMA-2247594468-1" data-id="wx:MzI1NDczNTAwMA:2247594468:1" data-cat="ai" tabindex="-1" data-task="6b045082e4b0d16c2ab1882c">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">AI 工具</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-h0">官方说明里能核对的部分</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-h1">哪些是作者侧的判断</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594468-1-h2">后半篇的接入方式</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">壹 AI 工具前沿 · 程序员鱼皮 · 原文 11-23 · 采集 11-23</p>
+          <h1>Google 又杀回来了！一个 Gemini 4 Neon 的邪修玩法</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「程序员鱼皮」全文（2026-11-23 22:13，署名单柏）。API 价格、发布日期和官方成本对比对照了 Google 博客 https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/ 与 Google AI Studio 模型页。magpie 对照了 GitHub 仓库 yetone/magpie（2026-11-29 查询）。文中「使用注意」在配图里，可复制正文未展开。人人都是产品经理有同作者转载，分析以微信原文和官方页为准。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzI1NDczNTAwMA-2247594468-1-thesis" data-spy>Neon 的发布日期、100 万上下文和 API 标价能对上官方说明；文章真正要教的「邪修」是把 Google 订阅经非官方网关接到 Claude Desktop。作者自己也写了旧版直连因容易封号已下架。官方事实可以记，这套接入方式不应照做。</p>
+          <section class="an an-lead" id="e-wx-MzI1NDczNTAwMA-2247594468-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>程序员鱼皮（署名松柏）介绍 Gemini 4 Neon：发布日期、100 万上下文和 API 标价能对上 Google 官方说明。后半篇是把 Google 订阅经 <b>magpie</b> 接到 Claude Desktop 的非官方用法；作者自己也写了，旧版直连因容易触发封号已下架。分析里不重复配置步骤。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzI1NDczNTAwMA-2247594468-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>Google 官方博客 Introducing Gemini 4 Neon 发布于 2026-11-18（页面还显示 Last updated November 23, 2026）。API 定价为每百万 token 输入 3 美元、缓存输入 0.15 美元、输出 15 美元，上下文窗口为 100 万 token。Google AI Studio 的 Gemini 4 Neon 页给出同一组付费档价格，并写明该模型不在免费档<span class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener noreferrer">Google 官方博客 Introducing Gemini 4 Neon</a>，2026-11-18<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://aistudio.google.com/docs/models/gemini-4-neon" target="_blank" rel="noopener noreferrer">Google AI Studio · Gemini 4 Neon</a></span></li>
+              <li>同一篇官方博客写：在默认 high 思考档下，单任务成本比自家 Carbon 低 32%；在 Vals Index 和 Agent Arena 的 high 档上，单任务花费比头部竞品低大约 50% 到 80%。这些是 Google 对第三方基准成本的自述，不是我重新计算的结果<span class="src"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener noreferrer">Google 官方博客 Introducing Gemini 4 Neon</a>，2026-11-18<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+              <li>GitHub 仓库 yetone/magpie 在 2026-11-29 查询时许可证为 MIT，主页为 https://usemagpie.ai ，描述为把已付费的各类套餐汇总到本地网关、供不同 Agent 使用。微信原文写：早期直连 Antigravity 账号的插件因容易触发 Google 封号，已下架新安装入口，改走本机官方 agy CLI。后一句只有作者文章这一侧来源<span class="src"><a href="https://github.com/yetone/magpie" target="_blank" rel="noopener noreferrer">GitHub yetone/magpie 与微信原文</a>，2026-11-29<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzI1NDczNTAwMA-2247594468-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>模型发布日期和 API 标价能在 Google 官方页对上，magpie 仓库也存在；但文章的核心建议是非官方中转，作者已记录过封号风险，客户端体验和「额度掉得很快」都只是个人或社区感受。</p>
+            <ul class="crit">
+              <li>「主流编程榜都刷了一遍」「编程榜第一」比官方按具体指数逐项给出的名次更满，不宜直接当总冠军口号</li>
+              <li>作者把产品线写成三档，官方材料里还有 Argon 等名称，不能当成完整对照表</li>
+              <li>Pro 套餐额度消耗、像素画耗时费用，以及 Antigravity「浑身难受」，都没有可复核的测试说明</li>
+              <li>旧版直连已被作者自己标成有封号风险；改走官方 CLI 并不自动等于新做法就合规或安全</li>
+              <li>「使用注意」写在图里，分析不能把没进入正文的截图文字当成已核对步骤</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzI1NDczNTAwMA-2247594468-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>你已经在用 Cursor / Grok Bot。若以后要用 Gemini 4 Neon，官方路径是 Gemini API、Gemini 应用，或付费 Google AI Pro / Ultra 下的官方 Antigravity，而不是改另一个客户端的网关</li>
+              <li>上一周的 linux.do「日区 30 元」是来路不明的账号讨论；这篇至少还是在用自己的官方订阅，但接入方式仍然是非官方的，不能因为「走的是官方 CLI」就忽略条款和封号风险</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzI1NDczNTAwMA-2247594468-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>AI 编程工具</dt><dd>API 价格和官方成本对比可以留作以后选型参考；不要为了在 Claude Desktop 里看到 Neon，去改网关或装中转</dd>
+              <dt>智能体与产品能力</dt><dd>把一个订阅接到另一个厂商的桌面端，会同时碰到两套条款和排障成本。官方客户端不好用，优先等官方改进，或改用官方 API / 已在用的 Cursor</dd>
+              <dt>考研 · 成大复试</dt><dd>离初试约 3 周，不必为了换模型界面去改本机网关，更不必为此承担封号风险</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzI1NDczNTAwMA-2247594468-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>不要按照这篇去改装 Claude Desktop 或安装中转网关</li>
+              <li>若考后确实想试 Neon，只走 Google 官方产品或官方 API，并以当时的官方标价为准</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzI1NDczNTAwMA-2247594468-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>官方能对上：</b>Google 于 2026-11-18 介绍 Gemini 4 Neon；API 定价为每百万 token 输入 3 美元、缓存输入 0.15 美元、输出 15 美元，上下文 100 万 token</li>
+            <li><b>官方也写了成本对比：</b>默认 High 思考档下，单任务成本比自家 Carbon 低 32%；在 Vals Index 和 Agent Arena 上，官方称单任务花费比头部竞品低约 50% 到 80%</li>
+            <li><b>中转是非官方的：</b>文中推荐用 yetone 的 magpie（MIT，仓库存在）把官方 agy CLI 接到 Claude Desktop。作者写明早期直连插件因容易触发 Google 封号，已下架新安装入口</li>
+            <li><b>分析边界：</b>「使用注意」小节的细节在配图里，可复制正文只有引导句。这里不抄配置命令，也不把这套中转写成推荐做法</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzI1NDczNTAwMA-2247594468-1-deep" data-spy>
+          <h2>深入讲解 · 官方标价可以记，邪修接入不要照做</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzI1NDczNTAwMA-2247594468-1-h0" data-spy>官方说明里能核对的部分</h4><div>微信发布于 2026 年 11 月 23 日 22:13，公众号为程序员鱼皮，文末说明由团队的松柏撰写。Google 官方博客 <i>Introducing Gemini 4 Neon</i> 日期为 2026 年 11 月 18 日，与文中「11 月 18 号 Google 刚发出来」相符。官方给出的 API 价格是每百万 token 输入 3 美元、缓存输入 0.15 美元、输出 15 美元，并写明 100 万 token 上下文；Google AI Studio 的模型页是同一组数字，且写明不在免费档。官方还写：在默认 high 思考档下，单任务成本比 Carbon 低 32%；在 Vals Index 和 Agent Arena 的 high 档上，单任务成本比头部竞品低大约 50% 到 80%。这些句子可以回到官方页复核。作者把 Gemini 4 主力写成 Carbon、Hydrogen、Neon 三档；官方博客里还出现了 Argon，三档是简化说法，不是完整产品线清单。</div><h4 id="e-wx-MzI1NDczNTAwMA-2247594468-1-h1" data-spy>哪些是作者侧的判断</h4><div>「模型很能打、Antigravity 客户端 harness 拖后腿」「已经足够挤进主力名单」，以及「订阅版 Pro 全程拉满最高思考、5 小时额度掉得很快」、某次像素画实测的耗时和费用，都是作者或社区转述，不是官方规格。文中「把几个主流编程榜和 Agent 榜刷了一遍」「编程榜第一」也比官方表述更满。官方写的是：在 Artificial Analysis Coding Agent Index 上总体第 1（58.6），Artificial Analysis Intelligence Index 在 xhigh 档为 61、总体第 3，Vals Index 第 2（70.9%），Agent Arena Index 第 2（1336）。要把「第几」说准确，得回到这些具体榜单，而不是一句「主流榜都第一」。</div><h4 id="e-wx-MzI1NDczNTAwMA-2247594468-1-h2" data-spy>后半篇的接入方式</h4><div>文章后半把 magpie 写成把 Google 订阅接到 Claude Desktop 的「翻译官」，并给出安装 agy CLI、安装 magpie、加社区插件、把 Claude Desktop 改到第三方网关或另做一个独立应用的步骤。仓库 <code>yetone/magpie</code> 在 2026-11-29 查询时许可证为 MIT，主页为 https://usemagpie.ai 。作者写得清楚：早期 magpie 支持直接登录 Antigravity 账号，「因为第三方直连容易触发 Google 封号」，旧版直连插件的新安装入口已经下架；现在改走本机已登录的官方 CLI。这说明作者也知道这不是官方支持的用法，而且已经出现过封号风险。把订阅额度经第三方网关转给另一个客户端，还可能同时触及 Google 和 Anthropic 的服务条款。本文只指出风险，不重复配置步骤或命令。「使用注意」的细节在配图中，可复制正文没有展开，我也不根据截图去补步骤。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzI1NDczNTAwMA==&amp;mid=2247594468&amp;idx=1&amp;sn=d70eceb638ca62722c85cbe4a0c4e992" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1" data-id="wx:MzkyMzI3NzQ0Mg:2247494345:1" data-cat="ai" tabindex="-1" data-task="6b04323ae4b008b81c012e8b">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">AI 工具</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-h0">微信和官网是同一篇稿</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-h1">Loop 架构他们怎么说</a></li>
+            <li><a href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1-h2">「泛 Coding」和还没交付的部分</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">壹 AI 工具前沿 · 智谱 · 原文 11-23 · 采集 11-23</p>
+          <h1>GLM-5.4：瞄向泛Coding，首个Loop Transformer带来的惊喜</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「智谱」全文（2026-11-23 17:42），并对照官网同题稿 https://www.zhipuai.cn/zh/news/164（2026/11/22 16:00）、https://docs.bigmodel.cn/cn/guide/models/glm-5.4 与 https://docs.bigmodel.cn/cn/update/new-releases（2026-11-23 条目）。未实际调用 GLM-5.4，也未核对其内部 200 项评测或速度数字。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-thesis" data-spy>这是智谱官方发布稿：GLM-5.4 用 Loop Transformer 对已有基座做两轮循环，Coding Plan 现已开放，但 API 和权重都还没到。「2-3T 级」和「最强国产」是官方自我定位，不是独立评测。</p>
+          <section class="an an-lead" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>智谱官方发布稿：<b>GLM-5.4</b> 是把 GLM-5 基座中 28 层做两轮循环的 Loop Transformer 旗舰模型。现已对 GLM Coding Plan 全量用户开放，V2/V3/团队版额度提到 1.5 倍；API 还要等安全评估，权重也只是「计划开源」。「智能达到 2-3T 级」和「最强国产」是官方自我定位，不是独立评测。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>微信稿与智谱官网同题文章标题、正文一致。官网标注时间为 2026/11/22 16:00，微信发布时间为 2026-11-23 17:42。docs.bigmodel.cn 的发布记录在 2026-11-23 宣布 GLM-5.4 上线<span class="src"><a href="https://www.zhipuai.cn/zh/news/164" target="_blank" rel="noopener noreferrer">智谱官网与产品发布记录</a>，2026-11-23<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzkyMzI3NzQ0Mg==&amp;mid=2247494345&amp;idx=1&amp;sn=0ea26a769f134fefec42e33d59558c73" target="_blank" rel="noopener noreferrer">公众号「智谱」原文</a>；<a href="https://docs.bigmodel.cn/cn/update/new-releases" target="_blank" rel="noopener noreferrer">智谱开放平台发布记录</a></span></li>
+              <li>官方产品说明与发布稿均写：GLM-5.4 已向 GLM Coding Plan 全量用户开放；有周限额的用户使用该模型时，额度提升至 GLM-5.3 的 1.5 倍；模型 API 将在完成安全评估后开放。发布稿还写，模型权重计划以负责任的方式开源，并同步上线 ZCode、Trae、WorkBuddy、Qoder 等编码平台<span class="src"><a href="https://docs.bigmodel.cn/cn/guide/models/glm-5.4" target="_blank" rel="noopener noreferrer">智谱开放平台 GLM-5.4 说明</a>，2026-11-23<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://www.zhipuai.cn/zh/news/164" target="_blank" rel="noopener noreferrer">智谱官网发布稿</a></span></li>
+              <li>官方把 GLM-5.4 写成首款 Loop Transformer 旗舰：对 GLM-5 基座中的 28 层做两轮循环，并按 750B 规模介绍三项改动。文中「智能水平达到 2-3T 级模型」、内部 200 个真实场景评测中「Coding 体感最强的国产模型」，以及非高峰最高 200 token/s、高峰 70-80 token/s，都是官方自报，未见独立评测或可下载的评测包来复核<span class="src"><a href="https://www.zhipuai.cn/zh/news/164" target="_blank" rel="noopener noreferrer">智谱官网发布稿</a>，2026-11-22<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>这是官方一手发布稿，产品开放范围可以在文档里对上；但「2-3T 级」「最强国产」和速度、内部评测都还没有独立复核，权重也尚未开源。</p>
+            <ul class="crit">
+              <li>「达到 2-3T 级模型」没有给出对照的具体模型、基准和设置，不能当成已经对齐某个公开旗舰的结论</li>
+              <li>200 个真实场景评测是内部实战，题目、对照模型和评分标准都未公开</li>
+              <li>API 尚未开放、权重只是计划开源，现在无法从源码或第三方 API 报表去验证架构和速度数字</li>
+              <li>官方自己也提到容易进入过长思考。第三方有评测观察到长任务耗时和 token 消耗偏高，那是另一篇实测，不能反过写进这篇官方稿，但足够提醒：发布会演示不能代表你自己的排队和费用</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>Loop / recurrent depth 并不是全新想法，官方自己也追溯到 2018 年的 Universal Transformer，并承认从头预训练的循环模型在同等预训练计算下往往不如不共享权重的模型，所以他们选择改造已有基座</li>
+              <li>文中的 FreeCAD 机械臂演示属于官方「泛 Coding」样例，不是一份可以当作你毕设起点的开源工程说明</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>AI 编程工具</dt><dd>考后若要用国产模型和官方额度，应走 GLM Coding Plan 或等待官方 API，并以当时文档为准，不要把「2-3T」当选型依据</dd>
+              <dt>智能体与产品能力</dt><dd>官方把长程任务和工具调用写成目标，同时也承认会「大思考」。如果以后接入，需要自己看超时、token 和能否在中途停下来</dd>
+              <dt>机器人工程 / 嵌入式</dt><dd>FreeCAD + Blender 的机械臂演示只能说明官方想把代码接到工程软件，不能说明它已经适合做实车控制或毕设主方案</dd>
+              <dt>考研 · 成大复试</dt><dd>离初试约 3 周，不必为新旗舰换日常工具，也不必去看内部评测里的演示视频</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必申请新的 Coding Plan，也不必把日常工具换成 GLM-5.4</li>
+              <li>考后若要评估，只看当时是否已开放 API 或权重，以及你自己的真实任务，不把这篇发布稿里的内部评测当结论</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>同题官网：</b>微信发布于 2026-11-23 17:42，与官网稿 https://www.zhipuai.cn/zh/news/164（标注 2026/11/22 16:00）标题和正文一致；docs.bigmodel.cn 在 2026-11-23 的发布记录中也宣布上线</li>
+            <li><b>架构自述：</b>对 GLM-5 基座的 28 层做两轮循环，规模按 750B 讨论，并写了门控渐进更新、跨轮共享 KV 加滑窗、复用稀疏注意力索引三项改动</li>
+            <li><b>可用性：</b>即日起向 GLM Coding Plan 全量用户开放，并同步上线 ZCode、Trae、WorkBuddy、Qoder 等；API「将在完成安全评估后开放」，模型权重「计划以负责任的方式开源」</li>
+            <li><b>未独立核实：</b>「智能水平达到 2-3T 级模型」、内部 200 个真实场景评测「最强国产」，以及非高峰最高 200 token/s、高峰 70-80 token/s，都是官方自报</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-deep" data-spy>
+          <h2>深入讲解 · 这是官方发布稿：架构思路可以看，能力数字仍是厂家自报</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-h0" data-spy>微信和官网是同一篇稿</h4><div>公众号「智谱」于 2026 年 11 月 23 日 17:42 发布此文，标题为「GLM-5.4：瞄向泛Coding，首个Loop Transformer带来的惊喜」。智谱官网同题稿标注时间为 2026/11/22 16:00，正文一致。docs.bigmodel.cn 的「模型与产品发布记录」在 2026-11-23 列出「GLM-5.4 新一代旗舰模型上线」，产品说明页也写：已向 GLM Coding Plan 全量用户开放，有周限额的用户使用 GLM-5.4 时额度提升至 GLM-5.3 的 1.5 倍，模型 API 将在完成安全评估后开放。这些产品开放范围可以在官方文档里复核。</div><h4 id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-h1" data-spy>Loop 架构他们怎么说</h4><div>官方把 Loop Transformer 写成：一组共享权重的层循环执行多轮，以在不增加参数量的前提下加深推理。GLM-5.4 的做法不是从头预训练循环模型，而是把已经预训练好的 GLM-5 基座再训练成 Loop：对其中 28 层做两轮循环，并按 750B 规模写了三项工程改动——门控渐进更新、KV cache 全局共享加滑窗独立、第二轮复用第一轮的稀疏注意力索引。文中还说，他们在 1B、4B、30B 直到 750B 上做过逐级验证；在与 750B 架构相同的 30B 模型上，参数量不变、训练计算量约增 10% 时，Loop 版本相对基线有提升；在 GPQA、MMLU-Pro 等基准上，平均输出长度下降 10%–14%。这些都是官方实验叙述，我没有看到独立论文或可复现的评测包来复核数字。官方也承认模型容易进入他们称为「雷霆大思考」的过长思考，并把它解释成长程任务里的自我修正。</div><h4 id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-h2" data-spy>「泛 Coding」和还没交付的部分</h4><div>「泛 Coding」在官方定义里是把编程延伸到视频、游戏、3D 建模和机械设计，文中举了前端代码画 MV、GLSL 观鸟和 FreeCAD 六轴机械臂再导入 Blender 的演示。内部 200 个真实场景评测，以及「依旧是 Coding 体感最强的国产模型」「智能水平达到 2-3T 级模型」，都是厂家自评，不能当成已经交叉验证的排名。可用性方面，Coding Plan 和若干编码平台被写成即日可体验；API 尚未开放，权重也只是计划开源。非高峰最高 200 token/s、高峰 70-80 token/s 同样是官方自报。对使用者来说，现在能核对的是「计划里哪些已经开放、哪些还没有」，而不是把演示和内部评测当成自己的日常成绩。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzkyMzI3NzQ0Mg==&amp;mid=2247494345&amp;idx=1&amp;sn=0ea26a769f134fefec42e33d59558c73" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
         </div>
       </div>
     </div>
@@ -6849,21 +7403,21 @@
     <div>
       <p class="kicker">微信采集 × 调研分析 · 个人学习面板</p>
       <h1>收藏即所学<br>不止读过，<br>要读<em>懂</em></h1>
-      <p class="sub">收藏只是入口，这里的重点是调研和分析：每周一篇专题把相关文章串成趋势，单篇卡片给出核心观点、核实过的事实、批判性判断、延伸背景，以及和你的专业、复试、兴趣有什么关系。共 72 条，其中 51 条有完整分析，采集于 10 月 5 日至 11 月 22 日。</p>
+      <p class="sub">收藏只是入口，这里的重点是调研和分析：每周一篇专题把相关文章串成趋势，单篇卡片给出核心观点、核实过的事实、批判性判断、延伸背景，以及和你的专业、复试、兴趣有什么关系。共 77 条，其中 56 条有完整分析，采集于 10 月 5 日至 11 月 26 日。</p>
     </div>
     <div class="seal" aria-hidden="true">上岸</div>
   </div>
   <div class="wrap">
     <p class="stats">
-      <span class="m-hide"><b>72</b> 条收藏</span><span class="sep" aria-hidden="true">/</span>
+      <span class="m-hide"><b>77</b> 条收藏</span><span class="sep" aria-hidden="true">/</span>
       <span class="m-hide"><b>8</b> 大板块</span><span class="sep" aria-hidden="true">/</span>
-      <span class="m-hide"><b>10/05–11/22</b> 采集</span><span class="sep" aria-hidden="true">/</span>
-      <span><b>5</b> 篇专题</span><span class="sep" aria-hidden="true">/</span>
-      <span><b>51</b> 条完整分析</span><span class="sep" aria-hidden="true">/</span>
-      <span class="m-hide"><b>49</b> 篇含深入讲解</span><span class="sep" aria-hidden="true">/</span>
+      <span class="m-hide"><b>10/05–11/26</b> 采集</span><span class="sep" aria-hidden="true">/</span>
+      <span><b>6</b> 篇专题</span><span class="sep" aria-hidden="true">/</span>
+      <span><b>56</b> 条完整分析</span><span class="sep" aria-hidden="true">/</span>
+      <span class="m-hide"><b>54</b> 篇含深入讲解</span><span class="sep" aria-hidden="true">/</span>
       <span class="hot" id="countdown"><b>--</b> 天距离 27 考研初试</span>
     </p>
-    <details class="howto"><summary>怎么读这个面板</summary><p>先读最上面的专题。卡片上的「观点」是一句话结论，「可信度」是我对来源的评级，「已读原文核实」和「仅按标题」说明分析的依据；事实后面的「已交叉验证」表示除原文外还用一手来源（仓库、官方文档、数据手册、登记数据）或独立来源复核过，「单一来源」表示只有原文这一处。点卡片看完整分析，手机上左右滑动翻卡片。较早的收藏只有摘要和要点，没有分析层。最近一批（11 月 22 日，1 条）：开了日区GeminiPro30元，可续费4年。另有 13 条正文抓取失败，只收录了标题：腿姐预测APEC考点‼️【含必背内容+题目】、为什么政治大题对于大部分来说“肖四”是归宿？、既要随身阅读，又要自由折腾？这台墨水屏开发板有点特别、鱼香ROS二手严选上线!只为让更多人玩得起机器人!、极客圈最大的消费陷阱，可能就是“为了省事买了个树莓派，结果买配件买到破产”、考研政治大题焚决8式第二期——启示类、Kiro 与 Devin：从 AI coding 到 agentic engineering（仅标题）、Hi Bro！元宝搜索、算法大赛-天池大赛-阿里云的赛制、代充小店营业额接近8W了...、成都面包节感觉有一亿人!!接下来还有……、DeepSeek Harness 团队的文字分享、TRAE 官方训练营开启报名：手把手教你开发并上线产品。</p>
+    <details class="howto"><summary>怎么读这个面板</summary><p>先读最上面的专题。卡片上的「观点」是一句话结论，「可信度」是我对来源的评级，「已读原文核实」和「仅按标题」说明分析的依据；事实后面的「已交叉验证」表示除原文外还用一手来源（仓库、官方文档、数据手册、登记数据）或独立来源复核过，「单一来源」表示只有原文这一处。点卡片看完整分析，手机上左右滑动翻卡片。较早的收藏只有摘要和要点，没有分析层。最近一批（11 月 26 日，1 条）：这个键盘，卖1000我都认了，结果它开源了……。另有 13 条正文抓取失败，只收录了标题：腿姐预测APEC考点‼️【含必背内容+题目】、为什么政治大题对于大部分来说“肖四”是归宿？、既要随身阅读，又要自由折腾？这台墨水屏开发板有点特别、鱼香ROS二手严选上线!只为让更多人玩得起机器人!、极客圈最大的消费陷阱，可能就是“为了省事买了个树莓派，结果买配件买到破产”、考研政治大题焚决8式第二期——启示类、Kiro 与 Devin：从 AI coding 到 agentic engineering（仅标题）、Hi Bro！元宝搜索、算法大赛-天池大赛-阿里云的赛制、代充小店营业额接近8W了...、成都面包节感觉有一亿人!!接下来还有……、DeepSeek Harness 团队的文字分享、TRAE 官方训练营开启报名：手把手教你开发并上线产品。</p>
       <p><b>可信度怎么评：</b></p>
       <dl class="cred-key">
         <dt><span class="badge cred cred-A">A</span></dt><dd>一手材料（论文、官方数据、源码、标准文档、登记数据），关键数字能独立复核，作者没有明显的利益冲突</dd>
@@ -6896,20 +7450,21 @@
 <main class="catalog wrap" id="catalog">
 <section class="feature" aria-labelledby="feature-title">
   <div class="feature-in">
-    <p class="feature-kicker">最新专题 · 2026-11-22</p>
-    <h2 id="feature-title"><a href="#s-2026-w47-kaoyan-politics">离 27 考研初试约 4 周：政治大题别被「焚决」和押题带着跑</a></h2>
-    <p class="feature-dek">本周政治相关的 4 篇收藏，只有「焚决」第一期读到了原文：它是自编方法示范，不是阅卷标准。第二期、「腿姐预测 APEC」和「肖四是归宿」都没打开正文。离 2026 年 12 月 19 日初试还有 27 天，现在要守住已经决定的安排，而不是再接一套新话术。</p>
+    <p class="feature-kicker">最新专题 · 2026-11-29</p>
+    <h2 id="feature-title"><a href="#s-2026-w48-official-vs-workaround">离 27 考研初试约 3 周：新模型可以看官方说明，不必为了换客户端去走邪修</a></h2>
+    <p class="feature-dek">本周和模型有关的两篇收藏里，GLM-5.4 的架构说明与开放范围、Gemini 4 Neon 的发布日期和 API 标价，都能在官方页对上。鱼皮后半篇把 Google 订阅接到 Claude Desktop 的做法不是官方路径，作者自己也写了旧版直连因容易封号已下架。距离初试大约还有 3 周，这两件事都可以只看、不跟。</p>
     <ol class="feature-toc">
-      <li><a href="#s-2026-w47-kaoyan-politics-s1">结论先说</a></li>
-      <li><a href="#s-2026-w47-kaoyan-politics-s2">读到的那一篇「焚决」，实际只示范了第四式</a></li>
-      <li><a href="#s-2026-w47-kaoyan-politics-s3">没打开的三篇，标题不能当结论</a></li>
-      <li><a href="#s-2026-w47-kaoyan-politics-s4">对你的可执行安排</a></li>
+      <li><a href="#s-2026-w48-official-vs-workaround-s1">结论先说</a></li>
+      <li><a href="#s-2026-w48-official-vs-workaround-s2">GLM-5.4：官方架构稿，不是独立评测</a></li>
+      <li><a href="#s-2026-w48-official-vs-workaround-s3">Neon 的标价是真的，「邪修」不是推荐路径</a></li>
+      <li><a href="#s-2026-w48-official-vs-workaround-s4">对你的可执行安排</a></li>
     </ol>
-    <p class="feature-foot"><span>串起 4 篇收藏 · 2 个来源</span><a class="feature-cta" href="#s-2026-w47-kaoyan-politics">读专题 <span aria-hidden="true">→</span></a></p>
+    <p class="feature-foot"><span>串起 2 篇收藏 · 8 个来源</span><a class="feature-cta" href="#s-2026-w48-official-vs-workaround">读专题 <span aria-hidden="true">→</span></a></p>
   </div>
     <div class="feature-older">
       <p class="feature-older-label">往期专题</p>
       <ul>
+        <li><a href="#s-2026-w47-kaoyan-politics">离 27 考研初试约 4 周：政治大题别被「焚决」和押题带着跑</a><span>2026-11-22</span></li>
         <li><a href="#s-2026-w47-verify-tools">官方标价能对上，效果和「省钱渠道」还是要分开看</a><span>2026-11-22</span></li>
         <li><a href="#s-2026-w46-kaoyan-sprint">离 27 考研初试约 5 周：准考证只写了「考前十天左右」，政治和报名人数都不要被培训话术带着跑</a><span>2026-11-15</span></li>
         <li><a href="#s-2026-w46-open-embedded">仓库在不在、许可是什么、演示能不能复现：开源嵌入式和 AI 硬件该怎么核对</a><span>2026-11-15</span></li>
@@ -6917,6 +7472,71 @@
       </ul>
     </div>
 </section>
+  <div class="batch" data-batch="2026-11-26">
+    <div class="batch-head"><h2>11 月 26 日</h2><span class="year">2026</span><span class="cnt">1 条</span></div>
+    <div class="grid">
+    <a class="card has-analysis" href="#e-wx-MzE5OTI3MDk5Nw-2247683413-1" data-id="wx:MzE5OTI3MDk5Nw:2247683413:1" data-cat="hw" data-k="FunModularKeyboard 立创 开源键盘 ESP32-S3 SmartKnob 星火计划 AGPL" aria-labelledby="e-wx-MzE5OTI3MDk5Nw-2247683413-1-card-title" aria-describedby="e-wx-MzE5OTI3MDk5Nw-2247683413-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">柒</span><span>数码</span><span class="when">11-26</span></span>
+      <h3 id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-card-title">这个键盘，卖1000我都认了，结果它开源了……</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-C" title="中：宣传、自荐或未经独立验证">可信度 C</span></span>
+      <p class="excerpt thesis" id="e-wx-MzE5OTI3MDk5Nw-2247683413-1-card-sum"><span class="thesis-label">观点</span>这是一篇<b>平台推广转载</b>：FunModularKeyboard 的工程页和 GitHub 仓库能对上，作者自报复刻成本约 500 元；标题里的「值 1000」没有依据。开源页写 GPL 3.0，仓库许可证是 AGPL-3.0，要以仓库为准。</p>
+      <span class="card-foot"><span>分析 · 3 条事实（2 条交叉验证） · 5 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+    </div>
+  </div>
+
+  <div class="batch" data-batch="2026-11-25">
+    <div class="batch-head"><h2>11 月 25 日</h2><span class="year">2026</span><span class="cnt">1 条</span></div>
+    <div class="grid">
+    <a class="card has-analysis" href="#e-wx-MzU4Mjg3MDAyMQ-2247640891-1" data-id="wx:MzU4Mjg3MDAyMQ:2247640891:1" data-cat="ai" data-k="Dalibre calibre MCP 电子书 djyde GPL Cursor Claude" aria-labelledby="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-card-title" aria-describedby="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">壹</span><span>AI 工具</span><span class="when">11-25</span></span>
+      <h3 id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-card-title">Dalibre：让 AI Agent 帮你管理电子书</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzU4Mjg3MDAyMQ-2247640891-1-card-sum"><span class="thesis-label">观点</span>这是一篇产品介绍，不是评测。<b>Dalibre</b> 确实是可直接打开 calibre 书库、并带本地 MCP 的早期开源客户端；「约 10 MB」的安装包大小能对上，但格式转换尚未内置，不能写成已经可以完全替代 calibre。</p>
+      <span class="card-foot"><span>分析 · 3 条事实（3 条交叉验证） · 4 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+    </div>
+  </div>
+
+  <div class="batch" data-batch="2026-11-24">
+    <div class="batch-head"><h2>11 月 24 日</h2><span class="year">2026</span><span class="cnt">1 条</span></div>
+    <div class="grid">
+    <a class="card has-analysis" href="#e-wx-MzkzMDU2Nzg3MQ-2247493560-1" data-id="wx:MzkzMDU2Nzg3MQ:2247493560:1" data-cat="ai" data-k="Skill SKILL.md SkillsBench Humanizer 秋芝2046 Kiro Crew skill-creator" aria-labelledby="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-card-title" aria-describedby="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">壹</span><span>AI 工具</span><span class="when">11-24</span></span>
+      <h3 id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-card-title">像高手一样做自己的 Skill！【小白教程】</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-C" title="中：宣传、自荐或未经独立验证">可信度 C</span></span>
+      <p class="excerpt thesis" id="e-wx-MzkzMDU2Nzg3MQ-2247493560-1-card-sum"><span class="thesis-label">观点</span>教程的方法主线是清楚的：先裸跑，再用自己的样本把现成 Skill 改成自己的标准。SkillsBench 的方向能对上公开基准；文中的工作台赠额、200 美元云额度，以及文末分享包，都还没有被独立核实，不应直接当成可以照装的东西。</p>
+      <span class="card-foot"><span>分析 · 3 条事实（1 条交叉验证） · 4 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+    </div>
+  </div>
+
+  <div class="batch" data-batch="2026-11-23">
+    <div class="batch-head"><h2>11 月 23 日</h2><span class="year">2026</span><span class="cnt">2 条</span></div>
+    <div class="grid">
+    <a class="card has-analysis" href="#e-wx-MzI1NDczNTAwMA-2247594468-1" data-id="wx:MzI1NDczNTAwMA:2247594468:1" data-cat="ai" data-k="Gemini 4 Neon magpie Antigravity Claude Desktop 程序员鱼皮 API定价" aria-labelledby="e-wx-MzI1NDczNTAwMA-2247594468-1-card-title" aria-describedby="e-wx-MzI1NDczNTAwMA-2247594468-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">壹</span><span>AI 工具</span><span class="when">11-23</span></span>
+      <h3 id="e-wx-MzI1NDczNTAwMA-2247594468-1-card-title">Google 又杀回来了！一个 Gemini 4 Neon 的邪修玩法</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzI1NDczNTAwMA-2247594468-1-card-sum"><span class="thesis-label">观点</span>Neon 的发布日期、100 万上下文和 API 标价能对上官方说明；文章真正要教的「邪修」是把 Google 订阅经非官方网关接到 Claude Desktop。作者自己也写了旧版直连因容易封号已下架。官方事实可以记，这套接入方式不应照做。</p>
+      <span class="card-foot"><span>分析 · 3 条事实（1 条交叉验证） · 5 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+
+    <a class="card has-analysis" href="#e-wx-MzkyMzI3NzQ0Mg-2247494345-1" data-id="wx:MzkyMzI3NzQ0Mg:2247494345:1" data-cat="ai" data-k="GLM-5.4 Loop Transformer 泛Coding 智谱 ZCode Coding Plan" aria-labelledby="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-card-title" aria-describedby="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">壹</span><span>AI 工具</span><span class="when">11-23</span></span>
+      <h3 id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-card-title">GLM-5.4：瞄向泛Coding，首个Loop Transformer带来的惊喜</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzkyMzI3NzQ0Mg-2247494345-1-card-sum"><span class="thesis-label">观点</span>这是智谱官方发布稿：GLM-5.4 用 Loop Transformer 对已有基座做两轮循环，Coding Plan 现已开放，但 API 和权重都还没到。「2-3T 级」和「最强国产」是官方自我定位，不是独立评测。</p>
+      <span class="card-foot"><span>分析 · 3 条事实（2 条交叉验证） · 4 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+    </div>
+  </div>
+
   <div class="batch" data-batch="2026-11-22">
     <div class="batch-head"><h2>11 月 22 日</h2><span class="year">2026</span><span class="cnt">1 条</span></div>
     <div class="grid">
@@ -7694,7 +8314,7 @@
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <b>关于本页</b>：由 <code>data/articles.json</code> 构建的调研与分析阅读面板，共 72 条收藏、5 篇专题，采集于 2026-10-05 至 2026-11-22。分析只写核实过的事实，查不到就写查不到；可信度是主观评级，细节以原文为准。不加载任何外部字体或 CDN，国内可直接打开，单文件 HTML 可离线阅读。
+    <b>关于本页</b>：由 <code>data/articles.json</code> 构建的调研与分析阅读面板，共 77 条收藏、6 篇专题，采集于 2026-10-05 至 2026-11-26。分析只写核实过的事实，查不到就写查不到；可信度是主观评级，细节以原文为准。不加载任何外部字体或 CDN，国内可直接打开，单文件 HTML 可离线阅读。
     <br>早期整页由 Mac 上的 didaMind / wxdigest 重写并推送。那条流水线已停用；现在只往数据文件追加条目，再构建这一页。
     <br>归档时记下的后续事项：① 新版 VPN 第一阶段只开放 100 个账号，想用就赶在 11 月 15 日前申请，并在 12 月 30 日旧版停服前完成切换 ② 用 DeepSeek API 跑 Agent 的话，留意 11 月 1 日 Search/Fetch 开始计费 ③ 三岔湖红嘴鸥预计 11 月集体抵达，复习累了可以去湖边走走 ④ 中端新机均为爆料，等发布会再决定，别按爆料下单 ⑤ 「TRAE 训练营」与「Harness 团队的文字分享」仍只有标题，后者的后续长文 Super-agent 已收录并做了完整分析 ⑥ 11 月 8 日新增 2 条分析：立创开发板双十一促销、JackCui 的 DSH 入门教程。两条主题不同，本周没有另写专题 ⑦ 立创开发板双十一活动写到 11 月 15 日结束，券后价以活动页和下单页为准，会变
   </div>
