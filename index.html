@@ -410,6 +410,153 @@
 <!-- Generated from data/articles.json by scripts/build.js. Edit the data, then rebuild. -->
 
 <div class="library">
+  <article class="essay study" id="s-2026-w49-open-hardware" data-id="s-2026-w49-open-hardware" tabindex="-1">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回面板</a>
+      <span class="readbar-kicker">专题研究</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本专题目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#s-2026-w49-open-hardware-s1">结论先说</a></li>
+            <li><a href="#s-2026-w49-open-hardware-s2">仓库在，不等于「已经在你要的那一层跑起来了」</a></li>
+            <li><a href="#s-2026-w49-open-hardware-s3">立创的三篇：页能打开，协议和标价要逐条看</a></li>
+            <li><a href="#s-2026-w49-open-hardware-s4">对你的可执行安排</a></li>
+            <li><a href="#s-2026-w49-open-hardware-related">串起的收藏</a></li>
+            <li><a href="#s-2026-w49-open-hardware-sources">来源</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">专题研究 · 第 49 周 · 2026-12-06</p>
+          <h1>离 27 考研初试约 13 天：开源硬件先核对仓库和边界，考前不必开工</h1>
+          <p class="dek">本周和开源硬件有关的收藏里，Sensor Watch、ArduBot、NeurBand、YareLampGo、追光向日葵和泰山派 4M 的仓库或工程页都能打开。需要分开的是：ArduBot 的导航跑在远程 PC 上；NeurBand 没有许可证，分离度是仿真；泰山派的协议是 CC BY-NC-SA 4.0，「原厂评估」仍是立创自述。离 2026 年 12 月 19 日初试还有 13 天，这些项目都可以只看、不买、不焊。</p>
+          <section class="study-sec" id="s-2026-w49-open-hardware-s1" data-spy>
+            <h2>结论先说</h2>
+            <div class="study-body">
+<p>从今天（2026 年 12 月 6 日）到初试首日 12 月 19 日还有 13 天。本周几篇开源硬件收藏，共同的读法是：先看仓库或工程页在不在，再看标题有没有把边界写清楚。</p><ol><li><b>能核对的：</b>Sensor Watch、ArduBot、NeurBand、YareLampGo、追光向日葵和泰山派 4M 都有可打开的仓库或立创工程页。RK3588 的 6 TOPS NPU 和 8K 编解码能在瑞芯微产品页对上；泰山派产品页宣传文案中的两档售价与正文一致；YareLampGo 开源页写复刻成本 ￥650，与「600 多」数量级一致。</li><li><b>标题容易读过头的：</b>ArduBot 的建图和 Nav2 在远程 PC 上，树莓派主要负责采集和通信。NeurBand 读的是表面肌电，不是神经信号；「98–100% 分离度」来自作者仿真。追光向日葵工程页写「10 元」，正文 BOM 约 14.4 元，套件和成品更贵。</li><li><b>仍是厂商或作者自述的：</b>泰山派「瑞芯微原厂 37 页评估、改了 50 多处」没有公开评估文件；开源协议是 CC BY-NC-SA 4.0，和「创业团队改完就能产」不是同一句话。Sensor Watch 这篇文章只编译到了模拟器和 UF2，没有装实体表。</li><li><b>对你：</b>你有树莓派 5，也打算在考后做机械相关的个人项目，但现在不必攒件。官方课题目前是仿真。把仓库地址留下，考后再读架构和许可证。</li></ol>
+            </div>
+          </section>
+          <section class="study-sec" id="s-2026-w49-open-hardware-s2" data-spy>
+            <h2>仓库在，不等于「已经在你要的那一层跑起来了」</h2>
+            <div class="study-body">
+<p>ArduBot 最容易被标题带偏。仓库 README 把三层写得很清楚：Arduino 管电机和传感器，树莓派采集 ToF 并通信，ROS 2 Humble 的建图和 Nav2 在 PC 上。文章也写了「尚未完全下放到本体」。2026-12-06 查询该仓库只有 7 个 star，更像一份紧凑的源码发布，而不是已经被广泛复现的套件。</p><p>Sensor Watch 则是另一种「只做到一半」：官方站和拥有两千余 star 的仓库都能对上，项目本身是换主板而不是破解原表；但本周这篇只在 Docker 和浏览器模拟器里编过 Movement 固件，作者写明没有拆装实体表，也没有测续航或防水。能核对的是项目存在，不是这篇文章完成了一次实机验证。</p><p>NeurBand 的仓库和 ADS1298、BLE 传流、2026-11-28 的外壳日期能对上，作者也提醒这不是医疗设备、贴肤时不能接 USB。需要单独记下的是：仓库没有 LICENSE；分离度数字来自仿真；公众号表格写 20–150Hz，README 写 20–850Hz，两边不一致。</p>
+            </div>
+          </section>
+          <section class="study-sec" id="s-2026-w49-open-hardware-s3" data-spy>
+            <h2>立创的三篇：页能打开，协议和标价要逐条看</h2>
+            <div class="study-body">
+<p>追光向日葵、YareLampGo 和泰山派 4M 都来自立创开源硬件平台的转载或发布。工程页都可以打开，这也是本周这几篇比纯营销稿更值得留下地址的原因。</p><p>追光摆件的原理并不复杂，而且文中自己写了 TDA2822 当电机驱动的限制。真正要分开的是价格：工程页和标题靠近「10 元」，正文 BOM 是约 14.4 元，套件 28.8 元、成品 39.8 元。YareLampGo 把「600 多」和页上的 ￥650、GitHub 仓库对上了，协议为 GPL-3.0；功能上的「会听会看」仍是项目演示，仓库在查询当天只有 4 个 star。</p><p>泰山派 4M 的图纸开源是一件可以记下的事，产品页也写出了 8+64G 原价 1999、首发 1799 元和 0+0 裸板原价 899、首发 799 元。芯片规格能回到瑞芯微产品页。但不能把「官方评估」写成已经公开的原厂背书，也不能把 CC BY-NC-SA 4.0 读成可以自由商用量产。0+0 版还写明需要 BGA 焊接、暂不退换，尤其不适合当成考前冲动消费。</p>
+            </div>
+          </section>
+          <section class="study-sec" id="s-2026-w49-open-hardware-s4" data-spy>
+            <h2>对你的可执行安排</h2>
+            <div class="study-body">
+<p>现在到初试只剩约 13 天。这些仓库以后都找得到，没有一项需要在考前开始。</p><ol><li><b>现在：</b>不要下单泰山派，不要买 F-91W 改板，也不要开始焊向日葵或台灯。如果只想留资料，记下仓库地址即可。</li><li><b>考后如果做小车或导航：</b>先读 ArduBot 的架构说明，分清板端和 PC 端；不要默认树莓派 5 已经能单独跑完 Nav2。官方课题仍以仿真为主，个人实物项目可以另排。</li><li><b>考后如果只是学开源硬件：</b>Sensor Watch 和 NeurBand 都适合先看许可证和安全边界，再决定要不要做；泰山派先看 CC BY-NC-SA 4.0，再谈「裁剪做产品」。</li><li><b>不要做的事：</b>按「10 元」预算去买追光套件；把「原厂评估」或「98–100% 分离度」写进自己的笔记当已核实事实；为了机器狗或 8K NAS 的设想，在考前买一块 RK3588。</li></ol>
+            </div>
+          </section>
+          <section class="study-related" id="s-2026-w49-open-hardware-related" data-spy>
+            <h2>串起的收藏</h2>
+            <ul>
+              <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1">打磨一年多、经瑞芯微官方评估！我们把一块“商业级”RK3588彻底开源了</a><span class="badge cred cred-B">可信度 B</span></li>
+              <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1">Github上硬核嵌入式项目之——能读肌肉信号的 8 通道手环</a><span class="badge cred cred-B">可信度 B</span></li>
+              <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1">巴掌大的树莓派开源机器人，竟然能自主导航，还能构建 3D 地图！</a><span class="badge cred cred-B">可信度 B</span></li>
+              <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1">给 Casio F-91W 换颗 ARM 芯片，老电子表也能装自己的程序</a><span class="badge cred cred-B">可信度 B</span></li>
+              <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1">疯了！他花600多就做了个台灯？！看完后，我真香了……</a><span class="badge cred cred-B">可信度 B</span></li>
+              <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1">这么简单？！小伙用几个器件，做了个自动追光玩具……</a><span class="badge cred cred-B">可信度 B</span></li>
+            </ul>
+          </section>
+          <section class="study-sources" id="s-2026-w49-open-hardware-sources" data-spy>
+            <h2>来源</h2>
+            <ol>
+              <li><a href="https://github.com/jled12/ArduBot-ToF-SLAM" target="_blank" rel="noopener noreferrer">ArduBot-ToF-SLAM</a><span class="src">GitHub jled12</span></li>
+              <li><a href="https://github.com/joeycastillo/Sensor-Watch" target="_blank" rel="noopener noreferrer">Sensor Watch</a><span class="src">GitHub joeycastillo</span></li>
+              <li><a href="https://github.com/jlcjak/neurband" target="_blank" rel="noopener noreferrer">neurband</a><span class="src">GitHub jlcjak，2026-12-06</span></li>
+              <li><a href="https://oshwhub.com/eda_wbgvlqyi/project_rimxldmp" target="_blank" rel="noopener noreferrer">YareLampGo</a><span class="src">立创开源硬件平台</span></li>
+              <li><a href="https://oshwhub.com/zhangyanze/project_dssvphvk" target="_blank" rel="noopener noreferrer">DIY自动追光向日葵</a><span class="src">立创开源硬件平台</span></li>
+              <li><a href="https://oshwhub.com/li-chuang-kai-fa-ban/project_milnigbx" target="_blank" rel="noopener noreferrer">立创.泰山派4M（RK3588）开发板</a><span class="src">立创开源硬件平台，2026-12-02</span></li>
+              <li><a href="https://www.rock-chips.com/a/en/products/RK35_Series/2022/0926/1660.html" target="_blank" rel="noopener noreferrer">RK3588 产品页</a><span class="src">Rockchip</span></li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay study" id="s-2026-w49-agent-tools" data-id="s-2026-w49-agent-tools" tabindex="-1">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回面板</a>
+      <span class="readbar-kicker">专题研究</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本专题目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#s-2026-w49-agent-tools-s1">结论先说</a></li>
+            <li><a href="#s-2026-w49-agent-tools-s2">官方插件、自建投票、个人演示，不要混着读</a></li>
+            <li><a href="#s-2026-w49-agent-tools-s3">打着 AI 算力旗号的主机，和这些工具不是一类事</a></li>
+            <li><a href="#s-2026-w49-agent-tools-s4">对你的可执行安排</a></li>
+            <li><a href="#s-2026-w49-agent-tools-related">串起的收藏</a></li>
+            <li><a href="#s-2026-w49-agent-tools-sources">来源</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">专题研究 · 第 49 周 · 2026-12-06</p>
+          <h1>Agent 可以写固件、做网页，但投票榜和演示不能当成效果证明</h1>
+          <p class="dek">本周和智能体、编程工具有关的收藏里，Google 的 Android CLI 官方插件能在开发者文档和仓库对上；鱼皮的 VibeFather 排行榜页也能打开，但那是作者自己站点上的投票，11 月 30 日还只有几十人。两篇 WorkBuddy 都是个人演示，没有可复核的成品仓库。同周差评对「宝妈创业 AI 主机」的拆机，则是另一件事：打着算力旗号的设备，连模型都没有在跑。</p>
+          <section class="study-sec" id="s-2026-w49-agent-tools-s1" data-spy>
+            <h2>结论先说</h2>
+            <div class="study-body">
+<p>工具类收藏同样要分成三层：官方已经写进文档的能力、某个站点上的用户投票，以及个人演示。</p><ol><li><b>能回到官方页的：</b>Android CLI 可以作为官方插件装到 Antigravity、Claude Code 和 Codex，开发者文档和 android/android-cli-plugin 仓库都能对上。这是产品说明，不是一次应用开发的效果评测，考前也不必安装。</li><li><b>能打开、但不能当评测的：</b>鱼皮在 VibeFather 上线的投票榜，11 月 30 日的文章写当时只有几十位认证用户；2026-12-06 页面已写成 239 人和 159+ 款。票数在变，样本来自作者自己的用户，首次投票还赠积分兑换模板。</li><li><b>只有作者侧的：</b>JackCui 的 GTA 6 攻略站和 ALENG 的 ESP32 温湿度计，都是 WorkBuddy 使用记录。前者没有公开网址，后者作者自己写「完整程序甚至都没有见过」。</li><li><b>另一边：</b>差评拆过的「宝妈创业主机」不是编码工具。屏幕在演、CPU 几乎空转，却显示过收益，预装软件还能 root 云控。不要把它和正规 API 或代理工具放在一起理解。</li></ol>
+            </div>
+          </section>
+          <section class="study-sec" id="s-2026-w49-agent-tools-s2" data-spy>
+            <h2>官方插件、自建投票、个人演示，不要混着读</h2>
+            <div class="study-body">
+<p>Android 这一条在滴答里甚至没有微信链接，是一封开发者计划邮件。核对时应走官方文档：智能体需要工具、上下文和检查手段，Android CLI 把这些平台能力接到终端和编码智能体。安装命令写在文档和官方插件仓库里，仓库还说明自己不含 CLI 本体。对你来说，这是考后如果做 Android 才需要打开的说明书。</p><p>鱼皮的榜单则是另一种「页能打开」。结构上把模型、工具和组合拆开，并提醒早期样本量很小，这些是清楚的。需要保持的是：11 月 30 日的「几十人、95 款以上」和 12 月 6 日页面上的 239 人、159+ 款是两个时间点的数据；无论哪一天的名次，都只是该站认证用户的偏好，不是独立基准测试。DeepSeek 在编程赛道靠前，更接近「这群读者在用什么」。</p><p>两篇 WorkBuddy 可以说明这个工具已经被用来做网站和烧录开发板，但都缺少可复核的成品。JackCui 提到的 yichen-unified-search 能在 GitHub 找到同名 skill，它是通用检索编排，不能自动等同于「三平台视频无 Key 同搜并转写口播」。ESP32 那篇里，作者把「下午来验收、自己没看过源码」写成进步，对联网且可远程重启的设备来说，这恰好是风险。</p>
+            </div>
+          </section>
+          <section class="study-sec" id="s-2026-w49-agent-tools-s3" data-spy>
+            <h2>打着 AI 算力旗号的主机，和这些工具不是一类事</h2>
+            <div class="study-body">
+<p>差评花 2780 元买回的「宝妈创业 AI 主机」，拆出来是 2015 年的 i3-4170，屏幕上的算力是动画，产生「收益」时 CPU 约 0.8%。36 氪授权转载了同题全文，芯片年代也能在 Intel 产品页对上。作者判断收益多半是货款回流，而定稿时小程序已经连不上。更值得记下的，是预装程序以 root 运行并支持云控热更新。</p><p>它看起来和本周的投票榜、WorkBuddy 演示同处「AI」话题下，其实不是同一类材料。正规工具至少还有文档、仓库或你自己的客户端可以核对；这种插电赚钱的设备，连「正在跑模型」这一步都对不上。</p>
+            </div>
+          </section>
+          <section class="study-sec" id="s-2026-w49-agent-tools-s4" data-spy>
+            <h2>对你的可执行安排</h2>
+            <div class="study-body">
+<p>离初试约 13 天，这些工具都可以等。</p><ol><li><b>现在：</b>不要安装 Android CLI，不要为 VibeFather 的投票或模板花时间，也不要跟着做攻略站或温湿度计。</li><li><b>如果家人问到「AI 算力主机」或插电赚钱：</b>可以直接把差评这篇和 Intel 的 i3-4170 规格页一并给看，不要微信转账购买。</li><li><b>考后如果要用代理写代码或烧板：</b>官方插件走 Android 文档；WorkBuddy 这类工具以你自己的客户端说明为准，并且把工程留在本地仓库里再上电或联网。</li><li><b>不要做的事：</b>把投票榜第一名当成换模型的理由；在没看过固件的情况下把设备接到家里的网络；把「宝妈主机」理解成云 API 或本地大模型的平替。</li></ol>
+            </div>
+          </section>
+          <section class="study-related" id="s-2026-w49-agent-tools-related" data-spy>
+            <h2>串起的收藏</h2>
+            <ul>
+              <li><a href="#e-url-c5a7ee0a129cfa080e69">Google 上线 Android 智能体开发者中心：官方 CLI 插件接到 Antigravity、Claude Code 和 Codex</a><span class="badge cred cred-A">可信度 A</span></li>
+              <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1">为了弄清楚哪个 AI 最好用，我搞了件大事！</a><span class="badge cred cred-B">可信度 B</span></li>
+              <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1">WorkBuddy又进化了！我用它搓了个GTA 6攻略站！</a><span class="badge cred cred-C">可信度 C</span></li>
+              <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1">用WorkBuddy做了一个基于ESP32的温湿度监测器</a><span class="badge cred cred-C">可信度 C</span></li>
+              <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1">买了宝妈同款的创业主机后，我被人当傻子了。。。</a><span class="badge cred cred-B">可信度 B</span></li>
+            </ul>
+          </section>
+          <section class="study-sources" id="s-2026-w49-agent-tools-sources" data-spy>
+            <h2>来源</h2>
+            <ol>
+              <li><a href="https://developer.android.com/tools/agents" target="_blank" rel="noopener noreferrer">Build Android apps with AI agents</a><span class="src">Android Developers</span></li>
+              <li><a href="https://developer.android.com/tools/agents/android-cli/agent-plugins" target="_blank" rel="noopener noreferrer">Agent plugins</a><span class="src">Android Developers</span></li>
+              <li><a href="https://github.com/android/android-cli-plugin" target="_blank" rel="noopener noreferrer">android-cli-plugin</a><span class="src">GitHub android</span></li>
+              <li><a href="https://ai.codefather.cn/post/2127405275882196993" target="_blank" rel="noopener noreferrer">为了弄清楚哪个 AI 最好用，我搞了件大事！</a><span class="src">鱼皮AI导航，2026-11-30</span></li>
+              <li><a href="https://vibefather.ai/zh/picks" target="_blank" rel="noopener noreferrer">AI 模型和工具排行榜</a><span class="src">VibeFather，2026-12-06</span></li>
+              <li><a href="https://www.36kr.com/p/4091451062925954" target="_blank" rel="noopener noreferrer">买了宝妈同款的创业AI主机后，我被人当傻子了</a><span class="src">36氪（授权转载差评），2026-11-30</span></li>
+              <li><a href="https://www.intel.com/content/www/us/en/products/sku/77490/intel-core-i34170-processor-3m-cache-3-70-ghz/specifications.html" target="_blank" rel="noopener noreferrer">Intel Core i3-4170 Specifications</a><span class="src">Intel</span></li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </div>
+  </article>
+
   <article class="essay study" id="s-2026-w48-official-vs-workaround" data-id="s-2026-w48-official-vs-workaround" tabindex="-1">
     <div class="readbar">
       <a class="back" href="#top">← 返回面板</a>
@@ -1013,6 +1160,1114 @@
               <li><a href="https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf" target="_blank" rel="noopener noreferrer">AI Index Report 2026, Chapter 2: Technical Performance (PDF)</a><span class="src">Stanford HAI，2026</span></li>
             </ol>
           </section>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-url-c5a7ee0a129cfa080e69" data-id="url:c5a7ee0a129cfa080e69" data-cat="ai" tabindex="-1" data-task="6b13bc58e4b0ecf0bc137f9f">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">AI 工具</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-thesis">核心观点</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-lead">原文在说什么</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-facts">关键事实与数据</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-critique">批判性判断</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-context">延伸背景</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-relevance">与你的关联</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-next">可以做的下一步</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-points">原文要点</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-deep">深入讲解</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-h0">为什么没有微信原文</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-h1">官方页实际写了什么</a></li>
+            <li><a href="#e-url-c5a7ee0a129cfa080e69-h2">插件仓库</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">壹 AI 工具前沿 · Android Developers · 原文 12-05 · 采集 12-05</p>
+          <h1>Google 上线 Android 智能体开发者中心：官方 CLI 插件接到 Antigravity、Claude Code 和 Codex</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>滴答条目没有微信链接。对照了 2026-12-06 查阅的官方文档 https://developer.android.com/tools/agents、https://developer.android.com/cli、https://developer.android.com/tools/agents/android-cli、https://developer.android.com/tools/agents/android-cli/agent-plugins，以及仓库 https://github.com/android/android-cli-plugin（当时 13 个 star）。未实际安装插件。</span></p>
+          <p class="lede drop thesis-lede" id="e-url-c5a7ee0a129cfa080e69-thesis" data-spy>Google 已经把 Android CLI 和官方插件写进开发者文档，并接到 Antigravity、Claude Code 和 Codex。这是可以核对的产品说明，不是效果评测；考前不必安装。</p>
+          <section class="an an-lead" id="e-url-c5a7ee0a129cfa080e69-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>滴答里这条没有微信链接，是一封 Google 开发者计划邮件的摘要。官方页可以打开：<b>Android CLI</b> 能给终端和编码智能体提供创建项目、管理虚拟设备、检查界面和检索文档等能力；官方插件已支持 Antigravity、Claude Code 和 Codex。这是文档说明，不是效果评测。</p>
+          </section>
+          <section class="an an-facts" id="e-url-c5a7ee0a129cfa080e69-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>Android Developers 的 Agent plugins 页写明：Android CLI 可作为官方插件安装到 Antigravity、Claude Code 和 OpenAI Codex，并加入 android-cli skill<span class="src"><a href="https://developer.android.com/tools/agents/android-cli/agent-plugins" target="_blank" rel="noopener noreferrer">Android Developers Agent plugins</a>，2026-12-06<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://github.com/android/android-cli-plugin" target="_blank" rel="noopener noreferrer">android/android-cli-plugin README</a>；<a href="https://developer.android.com/tools/agents/android-cli" target="_blank" rel="noopener noreferrer">Android CLI 概览</a></span></li>
+              <li>2026-12-06 查询时，GitHub 仓库 android/android-cli-plugin 存在；README 写明该仓库只含插件、不含 Android CLI 本体；当时显示 13 个 star<span class="src"><a href="https://github.com/android/android-cli-plugin" target="_blank" rel="noopener noreferrer">GitHub android/android-cli-plugin</a>，2026-12-06<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-url-c5a7ee0a129cfa080e69-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-A">可信度 A</span><span>高：一手材料，可复核</span></p>
+            <p>一手官方文档和官方插件仓库，安装范围和命令能对上。未实测安装与远程真机，也不把邮件里的宣传句写成已经兑现的效果。</p>
+            <ul class="crit">
+              <li>邮件是推广摘要，含「几分钟即可完成安装」等句子；安装时间和设备实验室体验未实测</li>
+              <li>官方文档解释的是能力清单，不是某次应用开发的成功率或速度</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-url-c5a7ee0a129cfa080e69-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>Android CLI 与 Android Studio 里的智能体工作流是同一栏目下的工具说明，并不替代 Android Studio 本身。</li>
+              <li>插件仓库和 CLI 本体分开维护，安装插件并不等于已经装好了 Android SDK。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-url-c5a7ee0a129cfa080e69-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>智能体与产品能力</dt><dd>如果考后要在 Antigravity、Claude Code 或 Codex 里做 Android 项目，应先看官方插件说明，而不是只凭一封开发者邮件。</dd>
+              <dt>AI 编程工具</dt><dd>这是官方把平台工具接到编码智能体的例子，和本周 WorkBuddy 个人演示不是同一类材料。</dd>
+              <dt>考研 · 成大复试</dt><dd>离 2026 年 12 月 19 日初试还有约 13 天，现在不必安装或学习这套工具。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-url-c5a7ee0a129cfa080e69-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必操作。</li>
+              <li>考后若要做 Android，再按官方文档安装 CLI 或对应插件，并自己跑一遍创建项目和启动模拟器。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-url-c5a7ee0a129cfa080e69-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>来源：</b>任务备注是 Google 开发者计划邮件文本，没有公众号链接。分析以 2026-12-06 查阅的官方文档为准，不把邮件里的营销句子当成已经核实的产品承诺</li>
+            <li><b>能对上的：</b>developer.android.com/cli、/tools/agents 与 agent-plugins 页写明可下载 Android CLI，并以官方插件形式加入 Antigravity、Claude Code 和 OpenAI Codex，插件会加入 <code>android-cli</code> skill</li>
+            <li><b>仓库：</b>https://github.com/android/android-cli-plugin 在 2026-12-06 查询时存在，README 写明本仓库只含插件、不含 Android CLI 本体；当时显示 13 个 star</li>
+            <li><b>未实测：</b>没有在本机执行安装命令，也不核实「几分钟完成安装」或远程真机实验室</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-url-c5a7ee0a129cfa080e69-deep" data-spy>
+          <h2>深入讲解 · 这是官方文档，不是评测；考前不必装</h2>
+          <div class="deep-body">
+<h4 id="e-url-c5a7ee0a129cfa080e69-h0" data-spy>为什么没有微信原文</h4><div>滴答条目标题是「探索全新智能体开发者中心、工具和指南」，备注是一封 Google 开发者计划邮件的纯文本，没有可打开的微信文章链接。因此这条不按公众号稿来写，只根据官方开发者站点核对邮件里提到的产品。</div><h4 id="e-url-c5a7ee0a129cfa080e69-h1" data-spy>官方页实际写了什么</h4><div>「Build Android apps with AI agents」把智能体解释为：大模型本身只能生成文本，要靠一层 harness 提供工具、上下文和检查手段，才能改文件、跑构建。同一栏目下的 Android CLI 概览和下载页写：可把终端接到 Android Studio 的代码智能和平台工具，也可把同样的命令交给编码智能体。Agent plugins 页写明：Android CLI 可作为官方插件安装到 Antigravity、Claude Code 和 OpenAI 的 Codex，插件会加入 <code>android-cli</code> skill，使智能体能够创建项目、管理虚拟设备、检查实时界面、使用 Journeys，以及检索 Android 知识库。</div><h4 id="e-url-c5a7ee0a129cfa080e69-h2" data-spy>插件仓库</h4><div>2026-12-06 查询 https://github.com/android/android-cli-plugin ，仓库存在，创建于 2026-10-16，当时显示 13 个 star。README 与文档中的安装命令一致，并强调该仓库只包含插件，不含 Android CLI 本身。未在本机执行这些安装命令。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://developer.android.com/tools/agents" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1" data-id="wx:MzE5OTI3MDk5Nw:2247683531:1" data-cat="emb" tabindex="-1" data-task="6b1377d8e4b0511b11b9a229">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">嵌入式</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-h0">开源页和售价</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-h1">芯片规格与「官方评估」</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1-h2">协议和「改完就能产」</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">贰 嵌入式硬核 · 立创开源硬件平台 · 原文 12-05 · 采集 12-05</p>
+          <h1>打磨一年多、经瑞芯微官方评估！我们把一块“商业级”RK3588彻底开源了</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「立创开源硬件平台」全文（2026-12-05），并对照开源工程页、产品页宣传文案，以及瑞芯微 RK3588 产品页 https://www.rock-chips.com/a/en/products/RK35_Series/2022/0926/1660.html。wiki.lckfb.com 本次未能打开。未购买或上电测试该板。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-thesis" data-spy>泰山派 4M 的开源页和两档标价能对上，RK3588 的 6 TOPS 和 8K 也能在瑞芯微产品页对上。但「原厂评估」仍是立创自述，开源协议是 CC BY-NC-SA 4.0，不能读成已经可以自由商用的量产底板。</p>
+          <section class="an an-lead" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>立创开发板宣布<b>泰山派 4M-RK3588</b> 开源原理图、PCB、BOM 和 SDK。开源工程页和产品页都在；产品页宣传文案写出 8+64G 原价 1999、首发 1799 元，0+0 裸板原价 899、首发 799 元。芯片的 6 TOPS NPU 和 8K 编解码能在瑞芯微产品页对上。「原厂 37 页评估、改了 50 多处」只有立创自述。开源协议是 <b>CC BY-NC-SA 4.0</b>，不能直接按「改完就能商用量产」来读。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>2026-12-06 查阅时，立创开源硬件平台工程页「立创.泰山派4M（RK3588）开发板」可打开，创建时间为 2026-12-02，协议为 CC BY-NC-SA 4.0<span class="src"><a href="https://oshwhub.com/li-chuang-kai-fa-ban/project_milnigbx" target="_blank" rel="noopener noreferrer">立创开源硬件平台</a>，2026-12-06<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&amp;mid=2247683531&amp;idx=1&amp;sn=e70d40cfa8682166b2ab539280da57b2" target="_blank" rel="noopener noreferrer">公众号原文</a></span></li>
+              <li>立创开发板产品页分享文案写明：8+64G 成品版原价 1999 元、首发 1799 元；0+0 裸板版原价 899 元、首发 799 元。页面接口中 8+64 版本 selling_price 为 1999 元<span class="src"><a href="https://lckfb.com/project/detail/tspi4m-rk3588?param=baseInfo" target="_blank" rel="noopener noreferrer">立创开发板产品页</a>，2026-12-06<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&amp;mid=2247683531&amp;idx=1&amp;sn=e70d40cfa8682166b2ab539280da57b2" target="_blank" rel="noopener noreferrer">公众号原文中的售价表</a></span></li>
+              <li>瑞芯微 RK3588 产品页写明 NPU 为 6 TOPS，视频解码最高 8K@60fps，H.264/H.265 编码最高 8K@30fps，CPU 为四核 Cortex-A76 + 四核 Cortex-A55<span class="src"><a href="https://www.rock-chips.com/a/en/products/RK35_Series/2022/0926/1660.html" target="_blank" rel="noopener noreferrer">Rockchip RK3588 产品页</a>，2022<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>开源页、产品页售价和芯片规格能对上；「原厂 37 页评估、改 50 多处」以及板级稳定性只有厂商自述。协议是非商业共享，和「改完就能产」的营销句要分开。</p>
+            <ul class="crit">
+              <li>「业内首款全套开源」是自我定位，本文没有做全市场穷尽比较</li>
+              <li>0+0 裸板「去掉存储后只要 700 多」是成本叙述，不是第三方拆解 BOM</li>
+              <li>文档站点本次未能打开，软件镜像和教程完整度未复核</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>RK3588 是 2022 年发布的旗舰应用处理器，开发板开源图纸并不等于已经验证过你的具体外设和电源设计。</li>
+              <li>CC BY-NC-SA 4.0 允许学习、非商业改编并同样共享，商业产品通常需要另获许可。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>机器人工程 / 嵌入式</dt><dd>文中把 4 路 MIPI CSI 和双 CAN 写成机器狗或具身智能「大脑」，这是接口设想。若考后做小车，这块板的算力和接口远超树莓派，但也更贵、更重，不是考前该买的东西。</dd>
+              <dt>考研 · 成大复试</dt><dd>离初试约 13 天，不必下单，更不要为 0+0 版去学 BGA 焊接。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必购买。</li>
+              <li>考后如果只是学习高速板设计，先看开源工程和协议；若要商用，先确认授权，不要只看宣传句。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>转载：</b>公众号「立创开源硬件平台」2026-12-05 转发立创开发板的发布稿</li>
+            <li><b>能对上的：</b>开源工程 https://oshwhub.com/li-chuang-kai-fa-ban/project_milnigbx 在 2026-12-06 可打开，创建时间为 2026-12-02，协议为 CC BY-NC-SA 4.0；产品页宣传文案中的两档售价与正文一致</li>
+            <li><b>芯片规格：</b>瑞芯微 RK3588 产品页写明 4×Cortex-A76 + 4×Cortex-A55、6 TOPS NPU、最高 8K@60 解码 / 8K@30 编码。文中「八核 2.4GHz、6TOPS、8K」与芯片规格相符，不是板级实测</li>
+            <li><b>未独立核实：</b>「瑞芯微原厂 37 页评估意见」「改了 50 多处」只有立创叙述；wiki.lckfb.com 本次未能打开</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-deep" data-spy>
+          <h2>深入讲解 · 图纸和售价能对上，但协议限制商用，「官方评估」仍是厂商自述</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-h0" data-spy>开源页和售价</h4><div>文章把「立创·泰山派4M-RK3588」写成业内首款把原理图、PCB 和软件生态全套开源的 RK3588 开发板。2026-12-06 打开立创开源硬件平台工程页，项目存在，创建时间为 2026-12-02 15:11:58，协议为 CC BY-NC-SA 4.0。产品页分享文案写：8+64G 成品版原价 1999 元、首发 1799 元；0+0 裸板版原价 899 元、首发 799 元，与正文一致。页面接口区当时能查到 8+64 版本售价 1999 元。0+0 版正文写明需自备 BGA 焊接能力，售出暂不支持退换。文档站点 wiki.lckfb.com 本次请求超时，教程和镜像是否完整，不能仅凭文章断言。</div><h4 id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-h1" data-spy>芯片规格与「官方评估」</h4><div>瑞芯微官网 RK3588 产品页写明：8nm、四核 Cortex-A76 + 四核 Cortex-A55，NPU 为 6 TOPS，视频解码最高 8K@60、H.264/H.265 编码最高 8K@30，并支持多屏和 HDMI 输入等接口。文中「八核 2.4GHz、双通道 LPDDR5、6TOPS、8K」里，算力和 8K 能与芯片规格对上；2.4GHz 和板载 LPDDR5 是板级配置，本文没有另做板级实测。「把板子送到瑞芯微原厂评估，收到 37 页意见、改了 50 多处」只有立创自己的叙述，评估文件并未公开，不能写成已经交叉验证的原厂背书。</div><h4 id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-h2" data-spy>协议和「改完就能产」</h4><div>正文把开源工程写成在校生的教材，也写成创业团队「研发周期直接砍半，快速推向产品落地」。工程页的协议是 CC BY-NC-SA 4.0，也就是非商业使用并需以相同方式共享。商用裁剪或量产，不能只看宣传句，要以协议和立创的另行授权为准。具身智能、机器狗、8K NAS 等是应用设想，不是这块板已经交付的项目结果。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&amp;mid=2247683531&amp;idx=1&amp;sn=e70d40cfa8682166b2ab539280da57b2" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1" data-id="wx:MjM5MzIwMDk5OQ:2463836766:1" data-cat="emb" tabindex="-1" data-task="6b12798ee4b011c1217a5784">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">嵌入式</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-h0">项目本身</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-h1">「自己没看过源码」</a></li>
+            <li><a href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1-h2">文中的名人引语</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">贰 嵌入式硬核 · ALENG博客 · 原文 12-03 · 采集 12-04</p>
+          <h1>用WorkBuddy做了一个基于ESP32的温湿度监测器</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「ALENG博客」全文（2026-12-03）。未找到对应的开源仓库，也未核对该公网页、巴法云限额或文中名人讲话的原始出处。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-thesis" data-spy>这是一篇 WorkBuddy 做 ESP32 小项目的个人记录，过程写得很具体，但没有仓库，作者自己也说没看过完整源码。它能说明工具已经可以编译上传，不能当成可复现方案或安全范例。</p>
+          <section class="an an-lead" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>作者用 <b>WorkBuddy</b> 在 ESP32-C3 上做温湿度监测和公网页，外壳交给 DeepSeek Harness，IoT 平台从 Easy IoT 换到巴法云。这是个人教学案例，文中<b>没有给出仓库</b>；作者还写自己甚至没看过完整源码。不能把它写成已经可复现的开源项目，也不能把文中引用的行业人物讲话当成已经核对过的原文。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>文章写明硬件为 ESP32-C3 mini、扩展板、DFRobot DHT11 和 0.96 寸 OLED，板载程序由 WorkBuddy 编写并经 USB 编译上传；文中没有给出 GitHub、立创工程或其他源码链接<span class="src"><a href="https://mp.weixin.qq.com/s?__biz=MjM5MzIwMDk5OQ==&amp;mid=2463836766&amp;idx=1&amp;sn=2abb3f1a94dc60849abed8badffae990" target="_blank" rel="noopener noreferrer">公众号「ALENG博客」原文</a>，2026-12-03<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-C">可信度 C</span><span>中：宣传、自荐或未经独立验证</span></p>
+            <p>个人教学案例，关键结果无法在仓库或第三方处复核；作者明确写自己没看过完整源码。文中平台限额、花费和名人引语均未独立核对。</p>
+            <ul class="crit">
+              <li>没有开源地址，无法确认固件、配网方式和远程重启的实现</li>
+              <li>「花费约 5 元」「两个多小时、改了 3 轮」以及 Easy IoT「最多 10000 条」都是作者陈述</li>
+              <li>黄仁勋、马斯克的句子未给出可核对的原始出处</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>把编译和上传交给代理，不等于设备已经适合在无人看管的家用场景里长期联网。</li>
+              <li>本周另一篇 JackCui 的 WorkBuddy 文章同样是个人演示，也都没有可公开访问的成品仓库。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>AI 编程工具</dt><dd>可以看作「代理直接烧录开发板」的个案，但缺少源码审查，不宜直接搬到自己的板上。</dd>
+              <dt>机器人工程 / 嵌入式</dt><dd>若考后做环境监测或小车外设，仍应自己保存和阅读固件，不要停留在「下午来验收」。</dd>
+              <dt>考研 · 成大复试</dt><dd>考前不必跟做。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必跟做。</li>
+              <li>考后如果要用类似思路，先要求代理把工程放到本地仓库，自己读完上传和远程接口再接到真实网络。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>硬件自述：</b>ESP32-C3 mini、扩展板、DFRobot DHT11、0.96 寸 OLED；功能写为实时上报、低温预警和远程重启</li>
+            <li><b>工具分工：</b>板载程序和公网页由 WorkBuddy 完成，外壳称 DeepSeek Harness 改了 3 轮、约两小时、花费约 5 元，USB 口位置后来手工修正</li>
+            <li><b>平台：</b>作者称 DFRobot Easy IoT 最多存 10000 条数据，后按豆包建议改用巴法云。这些限额和适用性未单独向平台文档核对</li>
+            <li><b>缺仓库：</b>没有 GitHub 或立创工程链接；「完整程序我甚至都没有见过」是作者自己写下的风险</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-deep" data-spy>
+          <h2>深入讲解 · 这是个人演示，没有可复核的源码仓库</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-h0" data-spy>项目本身</h4><div>公众号「ALENG博客」2026-12-03 的文章，文末署名 ALENG，原创栏写作「平中造物」。作者说担心老家卫生间过冷冻坏水管，于是做了这个监测器。硬件和功能都是作者自述：程序由 WorkBuddy 经 USB 直接编译上传，公网页可看温湿度并对设备远程重启、配网初始化；外壳由 DeepSeek Harness 设计，花费约 5 元，USB 口位置不合适后手工修正，器件用热熔胶固定。文中没有仓库、原理图或固件附件，因此这些功能只能当成作者的使用记录，不能在外部复现。</div><h4 id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-h1" data-spy>「自己没看过源码」</h4><div>作者把「一年前还要把 AI 代码拷进 IDE」和现在「对 WorkBuddy 说剩下的你做，下午我来验收」对比，作为科创教育变化的例子。他自己写：完整程序甚至都没有见过。对一个要长期放在无人看管环境、还能远程重启的联网设备来说，这不是可忽略的细节。远程页面和云平台如果配置不当，风险在设备，不在演示是否成功。</div><h4 id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-h2" data-spy>文中的名人引语</h4><div>文中转述黄仁勋在迪拜世界政府峰会关于「人人都是程序员」的讲话，以及马斯克关于「未来连编程语言都多余、AI 可直接输出二进制」的说法。这两句在本文中没有给出可核对的演讲出处，分析里不把它们当成已核实引文。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MjM5MzIwMDk5OQ==&amp;mid=2463836766&amp;idx=1&amp;sn=2abb3f1a94dc60849abed8badffae990" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzI2MjIyMTQxMw-2247489431-1" data-id="wx:MzI2MjIyMTQxMw:2247489431:1" data-cat="emb" tabindex="-1" data-task="6b1144aae4b059c371ee376b">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">嵌入式</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-h0">仓库和实物进度</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-h1">能对上的规格，和一处对不上的带宽</a></li>
+            <li><a href="#e-wx-MzI2MjIyMTQxMw-2247489431-1-h2">仿真不是实机准确率</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">贰 嵌入式硬核 · 嵌入式杂谈 · 原文 11-30 · 采集 12-03</p>
+          <h1>Github上硬核嵌入式项目之——能读肌肉信号的 8 通道手环</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「嵌入式杂谈」全文（2026-11-30），并对照 https://github.com/jlcjak/neurband 的 README（2026-12-06 查询，220 个 star）。确认仓库根目录无 LICENSE。未制作或佩戴该手环，也未复核仿真。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzI2MjIyMTQxMw-2247489431-1-thesis" data-spy>NeurBand 的仓库和主要硬件规格能对上，而且作者承认这是表面肌电、不是医疗设备。但仓库没有许可证，分离度数字来自仿真，公众号和 README 对噪声带宽的写法还不一致。</p>
+          <section class="an an-lead" id="e-wx-MzI2MjIyMTQxMw-2247489431-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>介绍开源 sEMG 手环 <b>NeurBand</b>（jlcjak/neurband）：8 路表面肌电，不是「读神经」。2026-12-06 查询仓库存在，当时 220 个 star，README 写明 rev C 板已运行、rev C2 外壳于 2026-11-28 打印并在佩戴。仓库<b>没有 LICENSE 文件</b>。文中「8 通道对单块肌肉分离度 98–100%」来自作者仿真；前端噪声带宽在微信稿写 20–150Hz，仓库 README 写 20–850Hz，两者不一致。这不是医疗设备。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzI2MjIyMTQxMw-2247489431-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>2026-12-06 查询时，GitHub 仓库 jlcjak/neurband 存在，当时显示 220 个 star；README 写明 rev C 板已运行，rev C2 外壳于 2026-11-28 打印并在佩戴，lug 拉力和弹簧片长期佩戴尚未测试<span class="src"><a href="https://github.com/jlcjak/neurband" target="_blank" rel="noopener noreferrer">GitHub jlcjak/neurband README</a>，2026-12-06<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzI2MjIyMTQxMw==&amp;mid=2247489431&amp;idx=1&amp;sn=577d5561dce68fecad18a500483249fd" target="_blank" rel="noopener noreferrer">公众号「嵌入式杂谈」原文</a></span></li>
+              <li>2026-12-06 查询时，该仓库根目录没有 LICENSE 文件<span class="src"><a href="https://github.com/jlcjak/neurband" target="_blank" rel="noopener noreferrer">GitHub jlcjak/neurband 目录</a>，2026-12-06<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzI2MjIyMTQxMw-2247489431-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>仓库和多数硬件规格能对上，作者对非医疗、仅电池供电的限制写得很清楚。分离度是仿真，噪声带宽在两个来源里写法不同，且没有开源许可证。</p>
+            <ul class="crit">
+              <li>「98–100% 分离度」不是公开评测或临床试验结果</li>
+              <li>微信稿写 20–150Hz，README 写 20–850Hz，未在原文中解释差异</li>
+              <li>无 LICENSE，二次制作和分发的权利并不明确</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzI2MjIyMTQxMw-2247489431-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>表面肌电手环和消费级「神经手环」宣传经常被混用；本文和仓库都把对象写成 sEMG。</li>
+              <li>贴肤电极工程里，安全边界（不接 USB、非医疗）比手势演示更值得先看。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzI2MjIyMTQxMw-2247489431-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>机器人工程 / 嵌入式</dt><dd>如果考后对可穿戴采集或手势接口感兴趣，可以把这个仓库当硬件参考，但先弄清许可证，也不要把仿真数字写进自己的报告。</dd>
+              <dt>考研 · 成大复试</dt><dd>考前不必制作。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzI2MjIyMTQxMw-2247489431-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必跟做。</li>
+              <li>考后若要复刻，先向作者确认许可，并自己看 README 与公众号在带宽等细节上的差异。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzI2MjIyMTQxMw-2247489431-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>对象：</b>读的是前臂表面肌电（sEMG），文章自己也提醒不要写成神经信号</li>
+            <li><b>仓库能对上：</b>https://github.com/jlcjak/neurband 在 2026-12-06 存在，当时 220 个 star；README 与文中的 ADS1298、nRF52832、LSM6DSL、8 通道和 2026-11-28 外壳日期相符</li>
+            <li><b>许可证：</b>仓库根目录没有 LICENSE 文件，默认版权仍在作者，不能当成可以任意复制的开源许可</li>
+            <li><b>需分开的数字：</b>「分离度 98–100%」是作者有限差分仿真；噪声带宽在公众号表格写 20–150Hz，README 写约 1.2 µVrms（20–850Hz）</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzI2MjIyMTQxMw-2247489431-1-deep" data-spy>
+          <h2>深入讲解 · 仓库和硬件规格大体能对上，许可证和仿真数字要单独看</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzI2MjIyMTQxMw-2247489431-1-h0" data-spy>仓库和实物进度</h4><div>公众号「嵌入式杂谈」2026-11-30 介绍 jlcjak 的 NeurBand。2026-12-06 查询 https://github.com/jlcjak/neurband ，仓库存在，创建于 2026-10-26，当时 220 个 star。README 写：当前版本是 rev C 板加 rev C2 外壳；rev C 板已构建并运行；rev C2 外壳于 2026-11-28 打印并正在佩戴，但 lug 拉力和打印弹簧片的长期佩戴尚未测试。这些进度与文章一致。仓库根目录没有 LICENSE 文件，文章也写明默认版权仍在作者，并且只能电池供电，贴肤时不可接充电器、USB 或调试器，也不是医疗设备。</div><h4 id="e-wx-MzI2MjIyMTQxMw-2247489431-1-h1" data-spy>能对上的规格，和一处对不上的带宽</h4><div>微信稿与 README 都写出：8 个双极通道，P–N 间距 20mm，TI ADS1298（24 bit、gain 6、4kSPS），nRF52832 经 BLE 5 2M PHY 以 2kSPS×8ch、16 bit 传流，IMU 为 LSM6DSL（208Hz）。模块尺寸 31×36mm、lugs 间距 44.4mm、电极面到顶 11.75mm、22mm 表带等，也能对上。需要标出的分歧是噪声带宽：微信表格写「约 1.2µVrms（20–150Hz）」，README 写「~1.2 µVrms (20–850 Hz)」。在没有作者说明的情况下，不以其中一方为准，只记录不一致。</div><h4 id="e-wx-MzI2MjIyMTQxMw-2247489431-1-h2" data-spy>仿真不是实机准确率</h4><div>文章称用 3D 有限差分前臂模型计算 lead field，8 通道对单块肌肉分离度 98–100%，并据此选定 20mm 间距。这是作者的仿真结论，不是公开数据集上的手势识别准确率，也不能当成已经在人体试验中复核的医疗指标。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzI2MjIyMTQxMw==&amp;mid=2247489431&amp;idx=1&amp;sn=577d5561dce68fecad18a500483249fd" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzkzMjQzOTE1NA-2247497980-1" data-id="wx:MzkzMjQzOTE1NA:2247497980:1" data-cat="emb" tabindex="-1" data-task="6b110872e4b01b8a8ad70017">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">嵌入式</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-h0">这不是「板端自己导航」</a></li>
+            <li><a href="#e-wx-MzkzMjQzOTE1NA-2247497980-1-h1">仓库现状</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">贰 嵌入式硬核 · 树莓派开发者 · 原文 10-28 · 采集 12-03</p>
+          <h1>巴掌大的树莓派开源机器人，竟然能自主导航，还能构建 3D 地图！</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「树莓派开发者」全文（2026-10-28），并对照 https://github.com/jled12/ArduBot-ToF-SLAM 的 README 与 LICENSE（2026-12-06 查询，7 个 star，GPL-3.0）。未组装实车，也未运行 Nav2。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzkzMjQzOTE1NA-2247497980-1-thesis" data-spy>ArduBot 的仓库是存在的，也确实同时做 2D 导航实验和 3D 建图；但建图和 Nav2 跑在远程 PC 上，树莓派主要负责采集和通信。标题里的「树莓派能自主导航」容易读过头。</p>
+          <section class="an an-lead" id="e-wx-MzkzMjQzOTE1NA-2247497980-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>介绍开源微型差速车 <b>ArduBot</b>（约 100×100×50 mm）：树莓派采集 ToF 深度，<b>建图和 Nav2 导航跑在远程 PC</b> 上。仓库 jled12/ArduBot-ToF-SLAM 在 2026-12-06 查询时存在，许可证为 GPL-3.0，当时 7 个 star。标题容易读成「树莓派自己就能完成自主导航」，仓库和正文都不是这个意思。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzkzMjQzOTE1NA-2247497980-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>2026-12-06 查询时，仓库 jled12/ArduBot-ToF-SLAM 存在，许可证为 GPL-3.0，当时显示 7 个 star。README 写明：Arduino 负责电机与传感器，树莓派采集 ToF 并通信，PC 运行 ROS 2 Humble 进行建图、可视化和 Nav2 导航<span class="src"><a href="https://github.com/jled12/ArduBot-ToF-SLAM" target="_blank" rel="noopener noreferrer">GitHub jled12/ArduBot-ToF-SLAM README</a>，2026-12-06<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzkzMjQzOTE1NA==&amp;mid=2247497980&amp;idx=1&amp;sn=7527729e30254279e11c65c3a6d34a59" target="_blank" rel="noopener noreferrer">公众号「树莓派开发者」原文</a></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzkzMjQzOTE1NA-2247497980-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>仓库、许可证和分布式架构都能对上。标题把能力集中到「树莓派」上，容易造成误解；项目 star 很少，没有第三方复现记录。</p>
+            <ul class="crit">
+              <li>标题未标明导航在远程 PC 上完成</li>
+              <li>2026-12-06 查询时只有 7 个 star，不能当成已经广泛验证的套件</li>
+              <li>文章发布于 10 月 28 日，本周才收藏，仓库此后是否有重大更新需以当时提交为准</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzkzMjQzOTE1NA-2247497980-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>小型差速车上用 ToF 冒充 2D 激光，再另建 OctoMap，是常见的教学写法；两张地图是否共用，要看配置，而不是看标题。</li>
+              <li>若要在板端完成导航，需要另外确认计算量、传感器视野和定位是否真能离开 PC。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzkzMjQzOTE1NA-2247497980-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>机器人工程 / 嵌入式</dt><dd>你有树莓派 5，并计划在初试后做自平衡小车。这篇更适合考后当「ToF + ROS 2 分布式导航」的参考，但不要默认导航已经能完全在树莓派上跑；官方课题目前也只要求仿真。</dd>
+              <dt>考研 · 成大复试</dt><dd>离初试约 13 天，现在不要开始攒件或装 ROS。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzkzMjQzOTE1NA-2247497980-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不要开工。</li>
+              <li>考后若要参考，先读仓库的 Architecture 和 Current status，分清板端和 PC 端，再决定要不要按它的物料去做。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzkzMjQzOTE1NA-2247497980-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>采集日晚于发布日：</b>微信发布于 2026-10-28，滴答条目创建于 2026-12-03</li>
+            <li><b>仓库能对上：</b>https://github.com/jled12/ArduBot-ToF-SLAM 创建于 2026-10-22，许可证 GPL-3.0；2026-12-06 查询时 7 个 star</li>
+            <li><b>关键边界：</b>README 写明三层结构——Arduino 管电机与传感器，树莓派采集并发布话题，ROS 2 Humble 的建图、定位和 Nav2 在 PC 上运行</li>
+            <li><b>传感器：</b>Arducam ToF、轮式编码器、BNO055；二维用类 LaserScan + SLAM Toolbox，三维用点云 + OctoMap，两者不是同一张给 Nav2 用的地图</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzkzMjQzOTE1NA-2247497980-1-deep" data-spy>
+          <h2>深入讲解 · 仓库在，但自主导航并不在树莓派本机上完成</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzkzMjQzOTE1NA-2247497980-1-h0" data-spy>这不是「板端自己导航」</h4><div>公众号「树莓派开发者」2026-10-28 的文章，标题强调「巴掌大的树莓派开源机器人」能够自主导航并构建 3D 地图。打开仓库 README 后，架构写得很明确：Arduino 负责电机、编码器和 IMU；树莓派采集 Arducam ToF 深度并发布 ROS 2 话题；里程计、建图、可视化和 Nav2 在运行 ROS 2 Humble 的远程 PC 上完成。树莓派与 PC 之间经 Wi-Fi 通信，并用 Chrony 对时。文章也写了「尚未完全下放到本体」。因此，不能把标题理解成导航栈已经全部跑在树莓派上。</div><h4 id="e-wx-MzkzMjQzOTE1NA-2247497980-1-h1" data-spy>仓库现状</h4><div>2026-12-06 查询 https://github.com/jled12/ArduBot-ToF-SLAM ，仓库存在，创建于 2026-10-22，许可证为 GNU GPL v3.0，当时 7 个 star。外形 100×100×50 mm、ToF 转 2D 扫描、OctoMap 三维占据，以及投影占据栅格与 Nav2 所用二维地图是两条流程，这些都能在 README 里对上。star 数量很少，说明它更像一份紧凑的源码发布，而不是已经被广泛复现的套件。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzkzMjQzOTE1NA==&amp;mid=2247497980&amp;idx=1&amp;sn=7527729e30254279e11c65c3a6d34a59" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzA4MzE3NTcxMA-2651334656-1" data-id="wx:MzA4MzE3NTcxMA:2651334656:1" data-cat="emb" tabindex="-1" data-task="6b101d06e4b011e98b269663">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">嵌入式</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-h0">项目本身</a></li>
+            <li><a href="#e-wx-MzA4MzE3NTcxMA-2651334656-1-h1">作者复核到哪一步</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">贰 嵌入式硬核 · arduino · 原文 11-30 · 采集 12-02</p>
+          <h1>给 Casio F-91W 换颗 ARM 芯片，老电子表也能装自己的程序</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了全文（2026-11-30），并对照 https://www.sensorwatch.net/ 与 https://github.com/joeycastillo/Sensor-Watch（2026-12-06 查询，2120 个 star）及 LICENSE.md。未购买或烧录实体板。作者文中已说明只做了模拟器编译。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzA4MzE3NTcxMA-2651334656-1-thesis" data-spy>Sensor Watch 是可以核对的成熟开源项目：换的是主板，不是破解原表。但这篇文章只把固件编译到了模拟器和 UF2，没有装到实体表上，不能当成一份完整的实机评测。</p>
+          <section class="an an-lead" id="e-wx-MzA4MzE3NTcxMA-2651334656-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>介绍 <b>Sensor Watch</b>：保留 Casio F-91W 表壳和段码屏，换成带 SAM L22（Cortex-M0+）的开源主板。官方站和仓库 joeycastillo/Sensor-Watch 在 2026-12-06 查询时存在，当时 2120 个 star；许可证按仓库 LICENSE.md，程序库多为 MIT，PCB 设计走 Creative Commons。作者只在 Docker 里编译了 Movement 固件和浏览器模拟器，<b>没有拆装实体表</b>，也没有测续航或防水。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzA4MzE3NTcxMA-2651334656-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>2026-12-06 查询时，官方站 sensorwatch.net 与 GitHub 仓库 joeycastillo/Sensor-Watch 均把项目写成 Casio F-91W 的开源主板替换，主控为 Microchip SAM L22；仓库当时显示 2120 个 star，创建于 2021-04-10<span class="src"><a href="https://github.com/joeycastillo/Sensor-Watch" target="_blank" rel="noopener noreferrer">Sensor Watch 官方站与 GitHub 仓库</a>，2026-12-06<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://www.sensorwatch.net/" target="_blank" rel="noopener noreferrer">Sensor Watch 官方站</a>；<a href="https://mp.weixin.qq.com/s?__biz=MzA4MzE3NTcxMA==&amp;mid=2651334656&amp;idx=1&amp;sn=a72a4920787de5d564ed7e8fcdee67b0" target="_blank" rel="noopener noreferrer">公众号原文</a></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzA4MzE3NTcxMA-2651334656-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>项目来源是一手开源仓库和官方站，关键描述能对上。文章本身是编译和模拟器记录，不是实机评测；续航、防水和走时都未测。</p>
+            <ul class="crit">
+              <li>作者没有拆装实体表，也没有完成 UF2 烧录</li>
+              <li>公众号显示名为「arduino」，容易被误认为 Arduino 官方，文末实际引导的是 GitStar</li>
+              <li>未给出当时可购买的整机或主板价格</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzA4MzE3NTcxMA-2651334656-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>F-91W 改板在创客圈里已存在多年，Sensor Watch 是其中较完整的方案，固件以 watch face 组织。</li>
+              <li>基础板不自动包含全部传感器，温度或运动功能要看具体硬件版本。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzA4MzE3NTcxMA-2651334656-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>机器人工程 / 嵌入式</dt><dd>这是「保留原结构和显示、只换主板和固件」的例子，对以后做可穿戴或小装置有参考，但和自平衡小车不是同一类项目。</dd>
+              <dt>考研 · 成大复试</dt><dd>考前不必买表或动手焊接。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzA4MzE3NTcxMA-2651334656-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必操作。</li>
+              <li>考后如果只想了解，先看官方站和仓库 LICENSE；若要制作，再按文档准备主板和烧录步骤，不要只停留在浏览器模拟器。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzA4MzE3NTcxMA-2651334656-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>不是刷原厂芯片：</b>这是换主板。官方页 https://www.sensorwatch.net/ 与仓库描述一致</li>
+            <li><b>仓库：</b>2026-12-06 查询 joeycastillo/Sensor-Watch 存在，创建于 2021-04-10，当时 2120 个 star</li>
+            <li><b>作者实际做了什么：</b>在 Ubuntu 24.04、Emscripten 3.1.6、ARM GCC 13.2.1 下编译，得到 watch.html 和 220160 字节的 watch.uf2，源码钉在提交 5e1fcbf6cc4032631f99cf364a366595a20cdcc8；秒表和倒计时只在模拟器里看过</li>
+            <li><b>限制：</b>未在实物上复制 UF2；温度、运动等功能取决于具体传感器板，不能假定基础板带齐全部传感器</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzA4MzE3NTcxMA-2651334656-1-deep" data-spy>
+          <h2>深入讲解 · 项目是成熟开源板，但这篇文章是模拟器里的编译记录</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzA4MzE3NTcxMA-2651334656-1-h0" data-spy>项目本身</h4><div>页面作者栏为 GitStar，文末引导关注「GitStar」，公众号显示为「arduino」，发布于 2026-11-30。Sensor Watch 由 Joey Castillo 与社区设计：保留 F-91W 的壳和段码液晶，主板主控为带段码液晶控制器的 Microchip SAM L22。2026-12-06 打开 https://www.sensorwatch.net/ 与 https://github.com/joeycastillo/Sensor-Watch ，两者都把项目写成 F-91W 的板级替换，仓库当时显示 2120 个 star。LICENSE.md 写明不同部件许可证不同：程序库大多为 MIT，PCB 设计使用 Creative Commons，并允许商业使用，派生设计需按该文件的要求署名或共享。</div><h4 id="e-wx-MzA4MzE3NTcxMA-2651334656-1-h1" data-spy>作者复核到哪一步</h4><div>作者明确写：在 Docker 里编译了上游 Movement 固件和浏览器模拟器，切换过界面并启动/暂停计时，但没有拆装实体表，也未测续航、防水或走时误差。构建环境为 Ubuntu 24.04，Emscripten 3.1.6，ARM GCC 13.2.1；源码钉在提交 5e1fcbf6cc4032631f99cf364a366595a20cdcc8。模拟器用 <code>emmake make -j2 COLOR=RED</code>，作者说明 COLOR=RED 是板型参数不是皮肤色。秒表用上游 stopwatch_face，截图到 3 秒，不显示小数秒；倒计时默认 3 分钟，截图停在 2 分 56 秒，未等到响铃。ARM 工具链得到 220160 字节的 watch.uf2。烧录需双击 Reset 出现 WATCHBOOT 后再复制 UF2，本文未在实物上操作。资料核对日期写的是 2026-11-28，未给出整机现价。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzA4MzE3NTcxMA==&amp;mid=2651334656&amp;idx=1&amp;sn=a72a4920787de5d564ed7e8fcdee67b0" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1" data-id="wx:MzE5OTI3MDk5Nw:2247683501:1" data-cat="emb" tabindex="-1" data-task="6b10195ce4b00d7dacecb503">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">嵌入式</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-h0">开源地址和成本</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1-h1">硬件和软件怎么写</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">贰 嵌入式硬核 · 立创开源硬件平台 · 原文 12-02 · 采集 12-02</p>
+          <h1>疯了！他花600多就做了个台灯？！看完后，我真香了……</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「立创开源硬件平台」全文（2026-12-02），并对照开源工程页与 https://github.com/ninsmiracle/YareLampGo（2026-12-06 查询，4 个 star，GPL-3.0）。未组装或上电测试。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-thesis" data-spy>YareLampGo 的开源页、GitHub 仓库和「约 650 元」的成本数量级能对上，软件上也确实把运动写成带安全检查的 skill。不过功能效果仍是项目自述，仓库 star 很少，不能当成已经广泛复现的成品。</p>
+          <section class="an an-lead" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>立创转载作者 ai-maker 的 <b>YareLampGo</b>：造价约 600 多元的桌面机械台灯，带 5 自由度舵机、ESP32-S3/C6、点阵灯和 PC 上的 LampGo 程序。开源页写复刻成本 <b>￥650</b>，协议 GPL 3.0；GitHub 仓库 ninsmiracle/YareLampGo 在 2026-12-06 查询时存在，当时 4 个 star。功能演示和「会听会看」是项目自述，不是第三方评测。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>2026-12-06 查阅时，立创开源页写明 YareLampGo 复刻成本为 ￥650，协议为 GPL 3.0，并给出 GitHub 仓库 ninsmiracle/YareLampGo；该仓库同样为 GPL-3.0，当时显示 4 个 star<span class="src"><a href="https://oshwhub.com/eda_wbgvlqyi/project_rimxldmp" target="_blank" rel="noopener noreferrer">立创开源硬件平台与 GitHub 仓库</a>，2026-12-06<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://github.com/ninsmiracle/YareLampGo" target="_blank" rel="noopener noreferrer">GitHub ninsmiracle/YareLampGo</a>；<a href="https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&amp;mid=2247683501&amp;idx=1&amp;sn=29dd1a719d99233680ca5c870b201a61" target="_blank" rel="noopener noreferrer">公众号原文</a></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>开源页、许可证和仓库能对上，「600 多」与页上 650 元一致。语音、视觉和机械臂效果没有第三方复核，仓库 star 很少，文末带打板优惠券。</p>
+            <ul class="crit">
+              <li>复刻成本是作者自报</li>
+              <li>「会听、会看、会交互」是功能清单和演示，不是实测指标</li>
+              <li>正文也承认「600 多做个台灯从性价比来说是挺贵」</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>这类桌面机械台灯把运动、灯光和表情做成 skill，方便复用，但也把安全边界放在上位机的检查逻辑上，第一次通 12V 前应按文档逐步确认。</li>
+              <li>GPL-3.0 对衍生发行有 copyleft 要求，商用或闭源集成前要先看许可。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>机器人工程 / 嵌入式</dt><dd>5 轴舵机、安全限位和 skill 调度对以后做桌面机构有参考；和自平衡小车不是同一套问题。</dd>
+              <dt>智能体与产品能力</dt><dd>工程页把 Codex skill 用于装机和排障，并在危险步骤前停下来确认，这一点可以看，但未实测。</dd>
+              <dt>考研 · 成大复试</dt><dd>考前不要下单或开始焊接。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必复刻。</li>
+              <li>考后若感兴趣，先看仓库和开源页的安装说明，再决定是否按 650 元预算备料。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>开源页能对上：</b>https://oshwhub.com/eda_wbgvlqyi/project_rimxldmp 写明复刻成本 ￥650、协议 GPL 3.0，并给出代码仓库和组装视频</li>
+            <li><b>仓库：</b>https://github.com/ninsmiracle/YareLampGo 在 2026-12-06 查询时存在，许可证为 GPL-3.0，当时 4 个 star；仓库创建时间为 2026-11-17</li>
+            <li><b>架构：</b>PC 常驻 Python 程序 LampGo 集中语音、视觉和运动；ESP32 负责设备端；MotionRuntime 以 50 Hz 更新，写入前经 SafetyKernel 检查限位、速度、加速度和急停</li>
+            <li><b>推广：</b>文末有嘉立创 PCB 和 3D 打样券；「600 多」与开源页 650 元一致，但是作者自报成本</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-deep" data-spy>
+          <h2>深入讲解 · 仓库和成本数量级能对上，演示效果仍是项目自述</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-h0" data-spy>开源地址和成本</h4><div>公众号「立创开源硬件平台」2026-12-02 转载用户 ai-maker 的 YareLampGo。2026-12-06 打开工程页，复刻成本写为 ￥650，协议为 GPL 3.0，并给出 https://github.com/ninsmiracle/YareLampGo 和 B 站组装视频。同日查询该 GitHub 仓库存在，许可证为 GPL-3.0，当时 4 个 star，创建于 2026-11-17。微信标题里的「600 多」与工程页 650 元数量级一致，但都是作者自报，不是独立核算的 BOM。</div><h4 id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-h1" data-spy>硬件和软件怎么写</h4><div>文章写了两块嘉立创 EDA 板：166×30mm 四层 RGB 点阵板，原理图上有 447 颗可寻址灯珠，由 ESP32-S3 单 GPIO 级联；双层灯控主板用 ESP32-S3 管摄像头、音频、网络和点阵，经 UART 与 ESP32-C6 屏模块通信，经 I²S 和 MAX98357A 推喇叭，并引出舵机侧 12V。软件是「PC 上位机 + ESP32 设备端」：LampGo 把技能注册到 SkillRegistry，由 SkillExecutor 调度；MotionRuntime 按 50 Hz（约 20ms）更新关节，SafetyKernel 在写入前检查限位、速度、加速度和急停。工程页还给出 Codex skill 的安装命令，并写明写舵机 ID、烧录、首次接通 12V、校准和第一次真实运动前会停下来确认。这些是文档和转载文中的设计说明，本文没有实机复核语音唤醒、人脸检测或逗猫追踪的效果。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&amp;mid=2247683501&amp;idx=1&amp;sn=29dd1a719d99233680ca5c870b201a61" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1" data-id="wx:MzE5OTI3MDk5Nw:2247683465:1" data-cat="emb" tabindex="-1" data-task="6b0f741ae4b06b934b15ab6b">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">嵌入式</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-h0">项目和原理</a></li>
+            <li><a href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1-h1">成本和改进建议</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">贰 嵌入式硬核 · 立创开源硬件平台 · 原文 12-01 · 采集 12-02</p>
+          <h1>这么简单？！小伙用几个器件，做了个自动追光玩具……</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「立创开源硬件平台」全文（2026-12-01），并对照开源工程页 https://oshwhub.com/zhangyanze/project_dssvphvk（2026-12-06）。未焊接或实测追光效果，也未下单套件。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-thesis" data-spy>这个追光摆件的开源页和「光敏电阻 + TDA2822 + N20、不用单片机」的原理能对上。但标题和工程页上的「10 元」低于正文 BOM 的 14.4 元，更低于套件和成品价，不能按 10 元去预算。</p>
+          <section class="an an-lead" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>立创转载「泽逸造物」的纯模拟电路追光向日葵：两只光敏电阻加 <b>TDA2822</b> 驱动 N20 电机，不用单片机。开源页在，协议 GPL 3.0，页上复刻成本写 <b>￥10</b>；正文 BOM 约 14.4 元，套件 28.8 元，成品 39.8 元。标题里的「10 元」和完整落地成本不是一回事。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>2026-12-06 查阅时，开源工程页存在，协议为 GPL 3.0，页上写复刻成本 ￥10；原理写为双路光敏检测经 TDA2822 驱动 N20 电机，无需单片机编程<span class="src"><a href="https://oshwhub.com/zhangyanze/project_dssvphvk" target="_blank" rel="noopener noreferrer">立创开源硬件平台工程页</a>，2026-12-06<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&amp;mid=2247683465&amp;idx=1&amp;sn=790bdaf7d3eac725ac18c0fe4b21ae58" target="_blank" rel="noopener noreferrer">公众号原文</a></span></li>
+              <li>公众号正文把作者 BOM 写成约 14.4 元，嘉立创优选套件 28.8 元，成品 39.8 元。这些价格未在商城下单复核<span class="src"><a href="https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&amp;mid=2247683465&amp;idx=1&amp;sn=790bdaf7d3eac725ac18c0fe4b21ae58" target="_blank" rel="noopener noreferrer">公众号「立创开源硬件平台」原文</a>，2026-12-01<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>开源页存在，原理描述一致。标题「10 元」与 BOM、套件和成品价不一致；续航和追光效果是作者自述，文末带平台优惠券。</p>
+            <ul class="crit">
+              <li>「10 元」是工程页营销口径，完整落地成本要以 BOM 或套件价另算</li>
+              <li>「充满一次电，半个月都没事」未核实</li>
+              <li>TDA2822 当电机驱动是巧用，文章自己也写了发热和稳定性限制</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>用模拟差分驱动电机做向日葵，是常见的入门模拟电路演示，优点是不用写程序，缺点是临界点容易抖动。</li>
+              <li>若只是理解光敏和运放/功放，不必把套件当成必须购买的东西。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>机器人工程 / 嵌入式</dt><dd>原理适合入门看光敏和电机正反转；要更稳的追光或以后接到小车上，应按文中建议换成比较器加专用驱动，而不是直接复用音频功放。</dd>
+              <dt>考研 · 成大复试</dt><dd>考前不必焊接。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必下单。</li>
+              <li>如果只想弄懂原理，看开源页的原理图即可；若考后要做，按 BOM 或套件价做预算，不要按标题的 10 元估算。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>开源页：</b>https://oshwhub.com/zhangyanze/project_dssvphvk 可打开，协议 GPL 3.0，创建于 2026-10-07，页上写复刻成本 ￥10</li>
+            <li><b>原理：</b>两只 GL5528 检测左右光照，分压中点偏移后由 TDA2822 驱动 N20 正反转，两侧平衡后停转——公众号与工程页一致</li>
+            <li><b>成本要分开：</b>作者 BOM 约 14.4 元；嘉立创优选套件 28.8 元、成品 39.8 元。工程页标题写 10 元，和 BOM、套件价不一致</li>
+            <li><b>文中也指出限制：</b>TDA2822 本职是音频功放，高强度使用可能发热；若要更稳可改 LM393 + DRV8833，或上 ESP32</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-deep" data-spy>
+          <h2>深入讲解 · 原理和开源页能对上，但「10 元」不是套件或成品价</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-h0" data-spy>项目和原理</h4><div>公众号「立创开源硬件平台」2026-12-01 转载用户泽逸造物的「DIY自动追光向日葵」。2026-12-06 打开 https://oshwhub.com/zhangyanze/project_dssvphvk ，项目存在，协议为 GPL 3.0，页上复刻成本写 ￥10。原理在公众号和工程页一致：不用单片机，两只 GL5528 分测左右光照，经 TDA2822 驱动 N20 减速电机，两侧光照平衡后停止，并随新的偏差继续跟随。文中给出的关键器件包括 TDA2822 (LX)、HCZZ0295-2 针座、10kΩ 电阻、GL5528、测试环、N20、锂电池和自锁开关。</div><h4 id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-h1" data-spy>成本和改进建议</h4><div>正文把 DIY BOM 写成约 14.4 元，套件 28.8 元，成品 39.8 元。工程页标题和「复刻成本」仍写 10 元，还写「充满一次电，半个月都没事」——后一句是作者自述，未独立核实。文章也承认 TDA2822 不是专门的电机驱动，高强度使用可能发热、输出下降，并建议更稳的方案改用 LM393 判断光照差、DRV8833 驱电机，必要时再上 ESP32 做 PWM。文末有打板和 3D 打样券，并声明以平台项目页为准。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&amp;mid=2247683465&amp;idx=1&amp;sn=790bdaf7d3eac725ac18c0fe4b21ae58" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1" data-id="wx:MzA5NDc1NzQ4MA:2654711169:1" data-cat="hw" tabindex="-1" data-task="6b0fb574e4b011e98b1d7a31">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">数码</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-h0">买到的是什么</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-h1">屏幕在演，钱却发过</a></li>
+            <li><a href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1-h2">比跑路更值得注意的</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">柒 数码科技 · 差评X.PIN · 原文 11-28 · 采集 12-02</p>
+          <h1>买了宝妈同款的创业主机后，我被人当傻子了。。。</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「差评X.PIN」全文（2026-11-28，撰文 Levi），并对照 36 氪授权转载 https://www.36kr.com/p/4091451062925954（2026-11-30）以及 Intel 官方产品页 https://www.intel.com/content/www/us/en/products/sku/77490/intel-core-i34170-processor-3m-cache-3-70-ghz/specifications.html。未购买该设备，也未复核其抓包原始数据。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-thesis" data-spy>这台「AI 算力主机」对不上大模型计算：芯片是 2015 年的 i3-4170，屏幕上的算力是动画，机器几乎空转却显示过收益。更值得警惕的是预装软件以 root 运行并可云控更新。不要买，也不要把它接入家里的网络。</p>
+          <section class="an an-lead" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>差评编辑部花 <b>2780 元</b>买回「宝妈创业 AI 算力主机」，拆机、做硬盘镜像并抓包：里面是 2015 年的 <b>i3-4170</b>，屏幕上的「算力」是动画，CPU 长期约 0.8%，却能按 0.43 元/小时显示收益并提现。更关键的是预装 Go 程序以 <b>root 运行并支持云控热更新</b>。36 氪于 2026-11-30 授权转载了同题全文。不要买，也不要把它插在家里长期联网。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>Intel 产品页写明 Core i3-4170 属于第四代 Core i3 桌面处理器，2 核 4 线程，基频 3.70 GHz，内存类型为 DDR3-1333/1600 与 DDR3L，Launch Date 为 Q1'15，目前已停产<span class="src"><a href="https://www.intel.com/content/www/us/en/products/sku/77490/intel-core-i34170-processor-3m-cache-3-70-ghz/specifications.html" target="_blank" rel="noopener noreferrer">Intel Product Specifications</a>，2015<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654711169&amp;idx=1&amp;sn=7d23870800d8c8cde88d8c4c1ddb68d1" target="_blank" rel="noopener noreferrer">差评原文中的拆机型号</a></span></li>
+              <li>36 氪于 2026-11-30 08:45 发布同题文章，文末写明来自微信公众号「差评X.PIN」，作者 Levi，编辑米罗，经授权发布；文中 2780 元、i3-4170、动画屏、0.43 元/小时、CPU 约 0.8% 以及 root 云控等关键叙述与微信稿一致<span class="src"><a href="https://www.36kr.com/p/4091451062925954" target="_blank" rel="noopener noreferrer">36氪授权转载</a>，2026-11-30<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654711169&amp;idx=1&amp;sn=7d23870800d8c8cde88d8c4c1ddb68d1" target="_blank" rel="noopener noreferrer">公众号「差评X.PIN」原文</a></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>这是新闻室的一手拆机和抓包，36 氪授权转载了同题全文，i3-4170 的年代和内存代数能在 Intel 产品页对上。但抓包原始数据并未公开；1266 元比价和「约 9 个月回本」是估算；把云控能力外推成已经发生的黑产用途，仍是风险判断。</p>
+            <ul class="crit">
+              <li>36 氪是同一稿的授权转载，不是另一家独立复现的拆机</li>
+              <li>同类机器约 1266 元、每天 10 元则约 9 个月回本，都是文中估算</li>
+              <li>「会被改成 PCDN 或攻击跳板」是基于 root 云控能力的推断，文中同时写明抓包当时不像 PCDN</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>「插电就能靠 AI 赚钱」和早期的兼职打字、流量农场话术类似，收益往往来自货款循环，而不是设备真的在提供算力。</li>
+              <li>家用网络里长期开机、可被远程改写的盒子，风险不限于 2780 元货款，还包括带宽和这台机器所在网络的安全。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>智能体与产品能力</dt><dd>这和正规的编码智能体或云 API 不是一类东西。不要把「AI 算力」宣传当成已经在跑模型。</dd>
+              <dt>考研 · 成大复试</dt><dd>考前不必为这类设备花时间。如果家人看到类似项目，可以把差评这篇和 Intel 规格页一并给看。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>不要购买，也不要帮助他人微信转账购买。</li>
+              <li>若已经买过同类设备，应停止接入家庭网络，并视情况在正规渠道寻求退款或报警咨询，而不是继续开机「等收益」。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>一手调查：</b>微信稿 2026-11-28 发布；36 氪 2026-11-30 08:45 以「差评」名义授权转载，标题和主要证据一致</li>
+            <li><b>能交叉验证的芯片年代：</b>Intel 产品页写明 Core i3-4170 为第四代 Haswell 桌面处理器，2 核 4 线程、3.70 GHz，内存类型为 DDR3/DDR3L，Launch Date 为 Q1'15</li>
+            <li><b>调查结论（单一新闻室）：</b>无矿工或本地模型，流量以下行为主，当时不像 PCDN；余额按 0.43 元/小时增加并曾提现；随后小程序公告「迁移机房」并在定稿时连不上后台</li>
+            <li><b>风险推断要分开：</b>root 云控热更新是作者逆向结果；「可能被改成 PCDN、刷量或攻击跳板」是风险判断，不是已经抓到的二次行为</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-deep" data-spy>
+          <h2>深入讲解 · 拆机证据清楚，收益模型说不通，真正要防的是 root 云控</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-h0" data-spy>买到的是什么</h4><div>差评编辑部按网上热传的「宝妈创业 AI 算力主机」联系卖家，交易方式是微信转账发货，价格 2780 元。到货后包装和做工被写成三无产品。宣传口径里出现过「八代 i5」一类说法，拆开是 2015 年的 i3-4170，配 8GB DDR3 和 64GB SSD。Intel 产品页可以核对这颗芯片：第四代 Core i3，2 核 4 线程，基频 3.70 GHz，内存规格为 DDR3-1333/1600 与 DDR3L，发布窗口为 2015 年第一季度，目前已停产。用这种平台原生运行主流大模型，和卖家「插电生成 token 卖给海外聚合平台」的说法对不上。文中把同类工控机/软路由市价写成约 1266 元，这是作者随手比价，不是系统询价。</div><h4 id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-h1" data-spy>屏幕在演，钱却发过</h4><div>激活前作者先做了硬盘镜像，再分析预装软件并抓包。结论是：没有常见矿工，也没有本地模型；屏幕上滚动的 HASH、BLOCK、NODE、CALC、SYNC 等是按公式和随机数生成的动画；与服务器的通信以下行为主，当时不像 PCDN。与此同时，绑定微信小程序后余额按 0.43 元/小时增加，并且成功提现过。作者监测到产生「收益」时 CPU 长期约 0.8%。因此文章判断平台多半是把货款再发回来。即便按文中「每天稳定 10 元」估算，回本也要约 9 个月；而设备运行数日后，小程序公告「迁移机房、暂停收益」，定稿时已连不上后台。</div><h4 id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-h2" data-spy>比跑路更值得注意的</h4><div>作者逆向了若干以 root 运行的 Go 程序：一部分负责屏幕表演，一部分向厂家服务器报到并注册设备；它们还支持云控热更新，也就是平台可以下发以本机最高权限执行的指令。文章据此列出后续可能被改成 PCDN、刷量虚拟机或攻击跳板的风险。需要分开的是：抓包阶段作者认为当时没有在跑 PCDN；云控能力是逆向结果，后续被改成攻击节点是风险推断，不是已经在这篇调查里抓到的既成事实。即便如此，把一台预装不明软件、可被远程改写的机器长期插在家用网络里，风险已经足够高。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&amp;mid=2654711169&amp;idx=1&amp;sn=7d23870800d8c8cde88d8c4c1ddb68d1" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzIxODg1OTk1MA-2247553894-1" data-id="wx:MzIxODg1OTk1MA:2247553894:1" data-cat="ai" tabindex="-1" data-task="6b0d8be2e4b0a18c75111e17">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">AI 工具</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-h0">攻略站声称做了什么</a></li>
+            <li><a href="#e-wx-MzIxODg1OTk1MA-2247553894-1-h1">工具和更新</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">壹 AI 工具前沿 · JackCui · 原文 11-30 · 采集 11-30</p>
+          <h1>WorkBuddy又进化了！我用它搓了个GTA 6攻略站！</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「JackCui」全文（2026-11-30）。未打开其攻略站（文中无 URL）。查阅了 GitHub 上 mcncarl/yichen-skills 的 yichen-unified-search/SKILL.md。未核对腾讯 WorkBuddy 官方更新说明。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzIxODg1OTk1MA-2247553894-1-thesis" data-spy>这是一篇 WorkBuddy 的个人演示：把游戏攻略站和最近的产品改动写得很细，但成品站和关键数据都无法从外部复核。它适合了解作者怎么用这个工具，不适合当成「一小时就能做出现成攻略站」的证据。</p>
+          <section class="an an-lead" id="e-wx-MzIxODg1OTk1MA-2247553894-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>JackCui 用 <b>WorkBuddy</b> 做了私人 GTA 6 中文攻略站，并介绍跨设备导入、分组关联本地文件夹等更新。这是作者的使用演示：攻略站没有给出可访问的网址或仓库，「502 个收集点」等数据无法复核。文中提到的 yichen-unified-search 能在 GitHub 找到同名 skill，但它是通用检索编排，不能单独证明已经实现「三平台视频无 Key 同搜并转写口播」整套功能。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzIxODg1OTk1MA-2247553894-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>GitHub 仓库 mcncarl/yichen-skills 中存在名为 yichen-unified-search 的 skill，其 SKILL.md 把它定义为关键词驱动的统一检索编排，并限制为只读、不用于下载媒体或操纵微信客户端<span class="src"><a href="https://github.com/mcncarl/yichen-skills/blob/main/yichen-unified-search/SKILL.md" target="_blank" rel="noopener noreferrer">mcncarl/yichen-skills yichen-unified-search</a>，2026-12-06<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzIxODg1OTk1MA-2247553894-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-C">可信度 C</span><span>中：宣传、自荐或未经独立验证</span></p>
+            <p>个人使用演示，攻略站没有可访问地址或仓库；502 个收集点、选车数据和「一小时搞定」都无法复核。同名 skill 存在，但不能证明文中的整套抓取方案。产品更新未见官方对照。</p>
+            <ul class="crit">
+              <li>没有公开 URL 或仓库，无法核对站点功能和数据</li>
+              <li>yichen-unified-search 是通用检索 skill，与「三平台视频同搜并提取口播」不是自动等同</li>
+              <li>跨设备导入和 16 个文件夹等细节是作者体验，不是已核对的官方文档</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzIxODg1OTk1MA-2247553894-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>用代理做个人资料库，和发布一个面向公众的攻略站，对版权、数据来源和长期维护的要求不同。</li>
+              <li>WorkBuddy 是腾讯侧的编码/代理产品，功能以官方说明为准，个人博客可以作为使用线索。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzIxODg1OTk1MA-2247553894-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>智能体与产品能力</dt><dd>可以看出 WorkBuddy 被用来做多步骤的个人项目，并开始支持跨设备迁移；细节要以你自己的客户端为准。</dd>
+              <dt>AI 编程工具</dt><dd>「让工具自己去 GitHub 找方案」是常见用法，但仍需要核对找到的 skill 到底做什么。</dd>
+              <dt>考研 · 成大复试</dt><dd>考前不必跟着做游戏攻略站。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzIxODg1OTk1MA-2247553894-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必跟做。</li>
+              <li>若考后要用 WorkBuddy 的导入或分组功能，以客户端里的说明为准，不要只按这篇的步骤操作。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzIxODg1OTk1MA-2247553894-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>演示内容：</b>作者称站点汇总 B 站/抖音/小红书视频并可提取口播，整理论坛攻略，做选车页和 502 个收集点地图，进度云同步当时为 demo</li>
+            <li><b>技术自述：</b>专家选「高级开发工程师」，方案拆成 8 个页面；口播转写用本机 Whisper；后端为 Node.js + SQLite</li>
+            <li><b>同名 skill：</b>GitHub 上存在 mcncarl/yichen-skills 中的 yichen-unified-search，定位是关键词检索编排，不是专门的三平台视频抓取工具</li>
+            <li><b>产品更新是使用体验：</b>跨设备导入任务/对话/分组/定时任务、分组最多关联 16 个本地文件夹、辅助任务模型等，未见腾讯官方对应更新说明</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzIxODg1OTk1MA-2247553894-1-deep" data-spy>
+          <h2>深入讲解 · 这是个人演示和产品体验，攻略站本身无法打开复核</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzIxODg1OTk1MA-2247553894-1-h0" data-spy>攻略站声称做了什么</h4><div>公众号「JackCui」2026-11-30 的文章写：作者用 WorkBuddy 做了一个私人 GTA 6 中文攻略站，功能包括汇总三个平台的攻略视频并提取口播稿、按章节整理中外论坛文字攻略、针对「偷车须花钱登记」做选车页，以及把 502 个收集点标在地图上。文中有演示视频，但没有给出可访问的站点 URL 或源码仓库，因此页面是否真的包含这些数据和功能，无法从外部核对。作者称教程适合小白、一小时内可搞定，这也是自我判断。</div><h4 id="e-wx-MzIxODg1OTk1MA-2247553894-1-h1" data-spy>工具和更新</h4><div>第一版视频抓取失败后，作者让 WorkBuddy 在 GitHub 上找到 yichen-unified-search，并称无需付费 API Key 即可三平台同搜。2026-12-06 可以在 mcncarl/yichen-skills 仓库里看到同名 skill，它的说明是统一编排关键词驱动的公共网页和平台搜索，并带有明确的只读与授权边界，并不能单独证明文章里那套「视频抓取 + 口播转写」已经作为该 skill 的现成能力被实现。口播转写被写成使用本机 Whisper，后端为 Node.js + SQLite。后半篇介绍 WorkBuddy 更新：跨设备导入任务、对话、分组和定时任务（须最新版、同一账号，旧电脑保持可连接；定时任务导入后默认暂停；MCP、全局 Skill、专家和全局记忆暂不能导入），以及「空间」改称「分组」、一个分组最多关联 16 个本地文件夹等。这些是作者的使用记录，本文没有找到官方更新日志逐条对照。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzIxODg1OTk1MA==&amp;mid=2247553894&amp;idx=1&amp;sn=aa9f6fc5fae7345a679770468818efb7" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzI1NDczNTAwMA-2247594633-1" data-id="wx:MzI1NDczNTAwMA:2247594633:1" data-cat="ai" tabindex="-1" data-task="6b0d8bb8e4b05da8f270a7ff">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">AI 工具</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-h0">文章和站点是同一件事</a></li>
+            <li><a href="#e-wx-MzI1NDczNTAwMA-2247594633-1-h1">把投票看成偏好，而不是排行榜真理</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">壹 AI 工具前沿 · 程序员鱼皮 · 原文 11-30 · 采集 11-30</p>
+          <h1>为了弄清楚哪个 AI 最好用，我搞了件大事！</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「程序员鱼皮」全文（2026-11-30），并对照同题转载 https://ai.codefather.cn/post/2127405275882196993 以及 2026-12-06 的榜单页 https://vibefather.ai/zh/picks。未参与投票，也未把当天名次当作文章发表时的数据。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzI1NDczNTAwMA-2247594633-1-thesis" data-spy>VibeFather 的排行榜是真实存在的投票页，但那是作者自己产品上的用户偏好，不是独立评测。看它，只适合了解「这群认证用户当时在用什么」，不适合用来决定换模型。</p>
+          <section class="an an-lead" id="e-wx-MzI1NDczNTAwMA-2247594633-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>鱼皮在自有站点 VibeFather 上线「AI 模型和工具排行榜」。11 月 30 日的文章写当时只有几十位认证用户、收录 95 款以上；2026-12-06 打开 https://vibefather.ai/zh/picks ，页面写的是 <b>239 位认证用户、159+ 款</b>。这是作者自己的投票产品，不是独立评测；编程赛道领先只能看成该站用户的当期偏好，而且首次投票还赠积分兑换模板。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzI1NDczNTAwMA-2247594633-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>鱼皮 AI 导航同题文章标注时间为 2026-11-30 22:11，正文与微信稿一致，并给出榜单入口 https://vibefather.ai/zh/picks；文章写当时已有几十位认证用户、收录 95 款以上<span class="src"><a href="https://ai.codefather.cn/post/2127405275882196993" target="_blank" rel="noopener noreferrer">鱼皮AI导航同题转载</a>，2026-11-30<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://mp.weixin.qq.com/s?__biz=MzI1NDczNTAwMA==&amp;mid=2247594633&amp;idx=1&amp;sn=ab2ee6378d5bd5adda5d55e8fc98311e" target="_blank" rel="noopener noreferrer">公众号「程序员鱼皮」原文</a></span></li>
+              <li>2026-12-06 查阅 https://vibefather.ai/zh/picks 时，页面写明该榜基于 239 位认证用户在 12 大场景、159+ 款 AI 中的投票，并声明反映使用偏好而非单一能力强弱<span class="src"><a href="https://vibefather.ai/zh/picks" target="_blank" rel="noopener noreferrer">VibeFather 排行榜页</a>，2026-12-06<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzI1NDczNTAwMA-2247594633-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-B">可信度 B</span><span>较高：来源可靠，但有局限或利益相关</span></p>
+            <p>微信稿、作者站点转载和榜单页都能打开，产品是存在的。但投票样本来自作者自己的用户，并与赠送模板绑定，不能当成中立的模型评测。</p>
+            <ul class="crit">
+              <li>文章发表时样本量很小，作者自己也写了这一点</li>
+              <li>12 月 6 日页面上的 239 人和 159+ 款，不能倒写进 11 月 30 日的文章</li>
+              <li>首次认证投票赠积分兑换 Pro 模板，存在参与激励</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzI1NDczNTAwMA-2247594633-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>把「常用」和「最强」分开，是看这类榜单时最基本的一步。</li>
+              <li>同一模型在不同工具里体验不同，文章把工具榜和组合榜拆开，这个结构本身是清楚的，但票数仍然只是该站用户的选择。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzI1NDczNTAwMA-2247594633-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>AI 编程工具</dt><dd>考后如果只是想看看别人常用什么组合，可以打开该页；不要据此在考前换模型和工具。</dd>
+              <dt>智能体与产品能力</dt><dd>页上也把私人助理、WorkBuddy 等组合列入投票，同样只是偏好数据。</dd>
+              <dt>考研 · 成大复试</dt><dd>离初试约 13 天，不必为投票或模板花时间。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzI1NDczNTAwMA-2247594633-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>考前不必投票，也不必据此换工具。</li>
+              <li>考后若要参考，打开榜单时记下查阅日期，并把它当成该站用户的偏好，而不是评测结论。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzI1NDczNTAwMA-2247594633-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>同题转载：</b>https://ai.codefather.cn/post/2127405275882196993 标注 2026-11-30 22:11，正文与微信稿一致，并给出榜单入口 https://vibefather.ai/zh/picks</li>
+            <li><b>文章当时的口径：</b>12 个场景、95 款以上，已有几十位认证用户；编程赛道当时暂领先的是 DeepSeek V4.1 + DeepSeek Harness，并提醒样本量很小</li>
+            <li><b>一周后的页面：</b>2026-12-06 查阅该站时，写明基于 239 位认证用户、159+ 款 AI 的投票；具体名次会随投票变化，不能把当天页面倒写成 11 月 30 日文章里的数字</li>
+            <li><b>利益关系：</b>这是作者自己的网站模板库；首次认证投票赠积分，可解锁 1 套 Pro 模板和源码</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzI1NDczNTAwMA-2247594633-1-deep" data-spy>
+          <h2>深入讲解 · 站点能打开，但榜单是自建投票，不是能力评测</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzI1NDczNTAwMA-2247594633-1-h0" data-spy>文章和站点是同一件事</h4><div>公众号「程序员鱼皮」2026-11-30 介绍：在已有的 AI 网站模板库 VibeFather 上增加模型和工具排行榜，覆盖编程、私人助理、写作、绘画、视频、PPT、科研等 12 个场景，并把编程和智能体相关赛道拆成模型榜、工具榜、工具+模型组合榜。同日 22:11 的 https://ai.codefather.cn/post/2127405275882196993 与微信正文一致。文章当时写：已收录 95 款以上，已有几十位认证用户投票；早期风向是 DeepSeek V4.1 和 DeepSeek Harness 在编程赛道暂时领先，GPT-6.2 和 Claude Opus 5.5 紧随其后，ChatGPT 和即梦 AI 分别在办公绘画、AI 视频等场景靠前；同时强调写作、绘画、视频和办公往往只有几票，欢迎真实投票。</div><h4 id="e-wx-MzI1NDczNTAwMA-2247594633-1-h1" data-spy>把投票看成偏好，而不是排行榜真理</h4><div>2026-12-06 打开 https://vibefather.ai/zh/picks ，页面写的是基于 239 位认证用户、在 12 个场景、159+ 款 AI 中的投票，并声明反映的是真实使用偏好而非单一能力强弱。页上也列出了按职业筛选和「1 人 1 票、可改票、认证登录才计票」等规则。这些说明可以核对站点存在，但不能把 12 月 6 日的票数和名次写回 11 月 30 日的文章。更重要的是：投票者来自该站用户，作者本人是 AI 编程博主，首次认证投票还赠积分兑换 Pro 模板，样本既偏也有激励。DeepSeek 在编程赛道靠前，可能更接近「鱼皮的读者在用什么」，而不是「哪个模型客观最强」。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzI1NDczNTAwMA==&amp;mid=2247594633&amp;idx=1&amp;sn=ab2ee6378d5bd5adda5d55e8fc98311e" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="essay" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1" data-id="wx:MzI1MTY5Mjc0Mw:2247513148:1" data-cat="kaoyan" tabindex="-1" data-task="6b0d8198e4b05bc65fdf3ba8">
+    <div class="readbar">
+      <a class="back" href="#top">← 返回篇目</a>
+      <span class="readbar-kicker">考研</span>
+    </div>
+    <div class="essay-sheet">
+      <div class="essay-layout">
+        <nav class="toc" aria-label="本篇目录">
+          <p class="toc-label">目录</p>
+          <ol>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-thesis">核心观点</a></li>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-lead">原文在说什么</a></li>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-facts">关键事实与数据</a></li>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-critique">批判性判断</a></li>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-context">延伸背景</a></li>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-relevance">与你的关联</a></li>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-next">可以做的下一步</a></li>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-points">原文要点</a></li>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-deep">深入讲解</a></li>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-h0">他写了六条，以及一处明显笔误</a></li>
+            <li><a href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1-h1">建议本身</a></li>
+          </ol>
+        </nav>
+        <div class="essay-main">
+          <p class="eyebrow">叁 考研政治 · 数学汤家凤 · 原文 11-30 · 采集 11-30</p>
+          <h1>最后19天，考研数学还能抢多少分？</h1>
+
+          <p class="verify v-original"><b>已读原文核实</b><span>在浏览器中通过微信验证后阅读了公众号「数学汤家凤」全文（2026-11-30）。对照教育部 2027 年研考安排中的初试时间 2026 年 12 月 19 日至 20 日（见教育部通知与新华社报道）。未对照 2027 年考试大纲原文，也未核对其余培训话术。</span></p>
+          <p class="lede drop thesis-lede" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-thesis" data-spy>冲刺阶段限时做选填、重做错题、按考试时段做套卷，这些安排并不新奇，也可以用。但要把进考场的日期改按官方的 12 月 19–20 日来读，数学在 20 日上午；不要被「这个月 19、20 号」或「还能抢多少分」带偏。</p>
+          <section class="an an-lead" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-lead" data-spy>
+            <h2>原文在说什么</h2>
+            <p><b>一句话：</b>汤家凤在 2026-11-30 写数学冲刺六条：限时练选填、一天一两道综合题、每天练计算、按 8:30–11:30 做两三套真题、重做错题、先稳住选填和大题前三道。这些是培训教师的经验建议，不是考试中心文件。文中把进考场写成「<b>这个月 19 号、20 号</b>」，与当天已是 11 月 30 日不符；官方初试日期是 <b>2026 年 12 月 19 日至 20 日</b>，数学科目在 20 日上午。不要按「最后押题」改计划，也不要被这处笔误带偏日期。</p>
+          </section>
+          <section class="an an-facts" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-facts" data-spy>
+            <h2>关键事实与数据</h2>
+            <ol class="facts">
+              <li>教育部部署 2027 年全国硕士研究生考试招生工作时明确：初试时间为 2026 年 12 月 19 日至 20 日。新华社报道与湖北省等地方提示也写：19 日上午 8:30–11:30 考思想政治理论或管理类综合能力，20 日上午 8:30–11:30 考业务课（一）或专业基础综合<span class="src"><a href="https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202609/t20260924_1451846.html" target="_blank" rel="noopener noreferrer">教育部与新华社公开报道</a>，2026-09<span class="xv xv-yes" title="除原文外，已用一手来源或独立来源复核">已交叉验证</span></span><span class="also">另见：<a href="https://www.xinhuanet.com/20260924/8cd76910a0154e30945718fc5beaf534/c.html" target="_blank" rel="noopener noreferrer">新华社：2027年全国硕士研究生招生初试时间确定</a></span></li>
+              <li>公众号原文在 2026-11-30 既写「离考试还有不到二十天」，又写「这个月19号、20号，你们就要进考场了」<span class="src"><a href="https://mp.weixin.qq.com/s?__biz=MzI1MTY5Mjc0Mw==&amp;mid=2247513148&amp;idx=1&amp;sn=6fb858621357766d01a7ac8a8a439606" target="_blank" rel="noopener noreferrer">公众号「数学汤家凤」原文</a>，2026-11-30<span class="xv xv-no" title="只有这一个来源，没有找到独立复核">单一来源</span></span></li>
+            </ol>
+          </section>
+          <section class="an an-critique" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-critique" data-spy>
+            <h2>批判性判断</h2>
+            <p class="cred-line"><span class="badge cred cred-C">可信度 C</span><span>中：宣传、自荐或未经独立验证</span></p>
+            <p>这是培训教师的冲刺建议，不是考试中心文件；进考场日期写成「这个月 19、20 号」与 11 月 30 日及官方 12 月日程冲突。大纲「更偏综合应用」未对照原文。部分做题安排本身常见，但不能因此把它当成官方指导。</p>
+            <ul class="crit">
+              <li>「这个月 19 号、20 号进考场」是明显笔误，必须按 12 月 19–20 日来读</li>
+              <li>标题问「还能抢多少分」，正文没有给出可核对的分数区间</li>
+              <li>「2027 年大纲更偏综合应用」以及数一、数三的具体变化，未与官方大纲核对</li>
+            </ul>
+          </section>
+          <section class="an an-context" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-context" data-spy>
+            <h2>延伸背景</h2>
+            <ul class="ctx">
+              <li>从今天（2026-12-06）到初试首日还有 13 天，数学在 12 月 20 日上午。现在更需要守住已经决定的安排，而不是再接一套新话术。</li>
+              <li>「不要信最后押题」这句和作者自己的冲刺建议并不矛盾：建议可以当节奏提醒，清单不能当必考范围。</li>
+            </ul>
+          </section>
+          <section class="an an-relevance" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-relevance" data-spy>
+            <h2>与你的关联</h2>
+            <dl class="rel">
+              <dt>考研 · 成大复试</dt><dd>对正在准备 27 考研数学二的考生，限时选填、错题和按 8:30–11:30 做套卷可以继续用；日期以官方为准，不必为新「抢分」方法改计划。</dd>
+            </dl>
+          </section>
+          <section class="an an-next" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-next" data-spy>
+            <h2>可以做的下一步</h2>
+            <ul class="next">
+              <li>把考试日记成 12 月 19–20 日，数学按 20 日上午 8:30–11:30 来模拟。</li>
+              <li>继续用已经在用的真题和错题，不要另开押题清单；政治和大题仍按原计划，整块时间优先给数学和专业课。</li>
+            </ul>
+          </section>
+        <section class="points" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-points" data-spy>
+          <h2>原文要点</h2>
+          <ol>
+            <li><b>读到了原文：</b>公众号「数学汤家凤」2026-11-30，开头写「今天是2026年11月30号，离考试还有不到二十天」</li>
+            <li><b>日期错误：</b>同一段又写「这个月19号、20号，你们就要进考场了」。11 月 30 日再说「这个月 19、20 号」已经过去；教育部和研招安排是 2026 年 12 月 19 日至 20 日</li>
+            <li><b>时间安排能对上的部分：</b>文中建议真题按上午 8:30–11:30 计时，与官方日程中 12 月 20 日上午业务课（一）的时段一致</li>
+            <li><b>未核实：</b>「2027 年大纲更偏综合应用」，以及数三经济应用、数一无穷级数细节的具体变化，未对照官方大纲原文</li>
+          </ol>
+        </section>
+        <section class="deep" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-deep" data-spy>
+          <h2>深入讲解 · 冲刺安排可以参考，但要把考试日期按官方日程来读</h2>
+          <div class="deep-body">
+<h4 id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-h0" data-spy>他写了六条，以及一处明显笔误</h4><div>文章开头写「今天是2026年11月30号，离考试还有不到二十天」，从 11 月 30 日数到 12 月 19 日确实是 19 天。紧接着却写「这个月19号、20号，你们就要进考场了」。这句话按 11 月来读已经过期，只能理解成笔误。教育部公布的 2027 年全国硕士研究生招生考试初试时间为 2026 年 12 月 19 日至 20 日：19 日上午 8:30–11:30 是思想政治理论或管理类综合能力，20 日上午 8:30–11:30 才是业务课（一），对多数工学考生而言就是数学。因此，按 8:30–11:30 做套卷，对应的是 12 月 20 日上午，而不是「11 月 19、20 日」或把两天都当成数学。</div><h4 id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-h1" data-spy>建议本身</h4><div>六条都很具体：选填每天限时练一组并当场订正，强调每题 5 分、错三道就丢 15 分，不像大题按步骤给分；综合题一天一两道，适应跨章节串联；计算题每天练，草稿纸不跳步，线代尤重验算；至少完整做两三套真题，做完看算错、该跳没跳、花时间却没得分这三类问题；错题二次仍错要回补该章基础；取舍上先稳住选填前几道和大题前三道，不必死磕压轴最后一问。整体上还写：偏科不要幻想把弱项补成强项，先不拖后腿并保住强项；不要信「最后押题」「必考清单」。这些是经验安排，不是阅卷规则，也没有给出「还能抢多少分」的可核对数字。标题里的「抢多少分」在正文里并没有被量化。文中「2027 年大纲导向也是往综合应用上靠」未与官方大纲对照，不能当成已经核实的命题变化。</div>
+          </div>
+        </section>
+          <p class="essay-actions"><a class="textlink" href="https://mp.weixin.qq.com/s?__biz=MzI1MTY5Mjc0Mw==&amp;mid=2247513148&amp;idx=1&amp;sn=6fb858621357766d01a7ac8a8a439606" target="_blank" rel="noopener noreferrer">直达原文 <span aria-hidden="true">↗</span></a></p>
         </div>
       </div>
     </div>
@@ -7403,21 +8658,21 @@
     <div>
       <p class="kicker">微信采集 × 调研分析 · 个人学习面板</p>
       <h1>收藏即所学<br>不止读过，<br>要读<em>懂</em></h1>
-      <p class="sub">收藏只是入口，这里的重点是调研和分析：每周一篇专题把相关文章串成趋势，单篇卡片给出核心观点、核实过的事实、批判性判断、延伸背景，以及和你的专业、复试、兴趣有什么关系。共 77 条，其中 56 条有完整分析，采集于 10 月 5 日至 11 月 26 日。</p>
+      <p class="sub">收藏只是入口，这里的重点是调研和分析：每周一篇专题把相关文章串成趋势，单篇卡片给出核心观点、核实过的事实、批判性判断、延伸背景，以及和你的专业、复试、兴趣有什么关系。共 89 条，其中 68 条有完整分析，采集于 10 月 5 日至 12 月 5 日。</p>
     </div>
     <div class="seal" aria-hidden="true">上岸</div>
   </div>
   <div class="wrap">
     <p class="stats">
-      <span class="m-hide"><b>77</b> 条收藏</span><span class="sep" aria-hidden="true">/</span>
+      <span class="m-hide"><b>89</b> 条收藏</span><span class="sep" aria-hidden="true">/</span>
       <span class="m-hide"><b>8</b> 大板块</span><span class="sep" aria-hidden="true">/</span>
-      <span class="m-hide"><b>10/05–11/26</b> 采集</span><span class="sep" aria-hidden="true">/</span>
-      <span><b>6</b> 篇专题</span><span class="sep" aria-hidden="true">/</span>
-      <span><b>56</b> 条完整分析</span><span class="sep" aria-hidden="true">/</span>
-      <span class="m-hide"><b>54</b> 篇含深入讲解</span><span class="sep" aria-hidden="true">/</span>
+      <span class="m-hide"><b>10/05–12/05</b> 采集</span><span class="sep" aria-hidden="true">/</span>
+      <span><b>8</b> 篇专题</span><span class="sep" aria-hidden="true">/</span>
+      <span><b>68</b> 条完整分析</span><span class="sep" aria-hidden="true">/</span>
+      <span class="m-hide"><b>66</b> 篇含深入讲解</span><span class="sep" aria-hidden="true">/</span>
       <span class="hot" id="countdown"><b>--</b> 天距离 27 考研初试</span>
     </p>
-    <details class="howto"><summary>怎么读这个面板</summary><p>先读最上面的专题。卡片上的「观点」是一句话结论，「可信度」是我对来源的评级，「已读原文核实」和「仅按标题」说明分析的依据；事实后面的「已交叉验证」表示除原文外还用一手来源（仓库、官方文档、数据手册、登记数据）或独立来源复核过，「单一来源」表示只有原文这一处。点卡片看完整分析，手机上左右滑动翻卡片。较早的收藏只有摘要和要点，没有分析层。最近一批（11 月 26 日，1 条）：这个键盘，卖1000我都认了，结果它开源了……。另有 13 条正文抓取失败，只收录了标题：腿姐预测APEC考点‼️【含必背内容+题目】、为什么政治大题对于大部分来说“肖四”是归宿？、既要随身阅读，又要自由折腾？这台墨水屏开发板有点特别、鱼香ROS二手严选上线!只为让更多人玩得起机器人!、极客圈最大的消费陷阱，可能就是“为了省事买了个树莓派，结果买配件买到破产”、考研政治大题焚决8式第二期——启示类、Kiro 与 Devin：从 AI coding 到 agentic engineering（仅标题）、Hi Bro！元宝搜索、算法大赛-天池大赛-阿里云的赛制、代充小店营业额接近8W了...、成都面包节感觉有一亿人!!接下来还有……、DeepSeek Harness 团队的文字分享、TRAE 官方训练营开启报名：手把手教你开发并上线产品。</p>
+    <details class="howto"><summary>怎么读这个面板</summary><p>先读最上面的专题。卡片上的「观点」是一句话结论，「可信度」是我对来源的评级，「已读原文核实」和「仅按标题」说明分析的依据；事实后面的「已交叉验证」表示除原文外还用一手来源（仓库、官方文档、数据手册、登记数据）或独立来源复核过，「单一来源」表示只有原文这一处。点卡片看完整分析，手机上左右滑动翻卡片。较早的收藏只有摘要和要点，没有分析层。最近一批（12 月 5 日，2 条）：Google 上线 Android 智能体开发者中心：官方 CLI 插件接到 Antigravity、Claude Code 和 Codex、打磨一年多、经瑞芯微官方评估！我们把一块“商业级”RK3588彻底开源了。另有 13 条正文抓取失败，只收录了标题：腿姐预测APEC考点‼️【含必背内容+题目】、为什么政治大题对于大部分来说“肖四”是归宿？、既要随身阅读，又要自由折腾？这台墨水屏开发板有点特别、鱼香ROS二手严选上线!只为让更多人玩得起机器人!、极客圈最大的消费陷阱，可能就是“为了省事买了个树莓派，结果买配件买到破产”、考研政治大题焚决8式第二期——启示类、Kiro 与 Devin：从 AI coding 到 agentic engineering（仅标题）、Hi Bro！元宝搜索、算法大赛-天池大赛-阿里云的赛制、代充小店营业额接近8W了...、成都面包节感觉有一亿人!!接下来还有……、DeepSeek Harness 团队的文字分享、TRAE 官方训练营开启报名：手把手教你开发并上线产品。</p>
       <p><b>可信度怎么评：</b></p>
       <dl class="cred-key">
         <dt><span class="badge cred cred-A">A</span></dt><dd>一手材料（论文、官方数据、源码、标准文档、登记数据），关键数字能独立复核，作者没有明显的利益冲突</dd>
@@ -7450,20 +8705,22 @@
 <main class="catalog wrap" id="catalog">
 <section class="feature" aria-labelledby="feature-title">
   <div class="feature-in">
-    <p class="feature-kicker">最新专题 · 2026-11-29</p>
-    <h2 id="feature-title"><a href="#s-2026-w48-official-vs-workaround">离 27 考研初试约 3 周：新模型可以看官方说明，不必为了换客户端去走邪修</a></h2>
-    <p class="feature-dek">本周和模型有关的两篇收藏里，GLM-5.4 的架构说明与开放范围、Gemini 4 Neon 的发布日期和 API 标价，都能在官方页对上。鱼皮后半篇把 Google 订阅接到 Claude Desktop 的做法不是官方路径，作者自己也写了旧版直连因容易封号已下架。距离初试大约还有 3 周，这两件事都可以只看、不跟。</p>
+    <p class="feature-kicker">最新专题 · 2026-12-06</p>
+    <h2 id="feature-title"><a href="#s-2026-w49-open-hardware">离 27 考研初试约 13 天：开源硬件先核对仓库和边界，考前不必开工</a></h2>
+    <p class="feature-dek">本周和开源硬件有关的收藏里，Sensor Watch、ArduBot、NeurBand、YareLampGo、追光向日葵和泰山派 4M 的仓库或工程页都能打开。需要分开的是：ArduBot 的导航跑在远程 PC 上；NeurBand 没有许可证，分离度是仿真；泰山派的协议是 CC BY-NC-SA 4.0，「原厂评估」仍是立创自述。离 2026 年 12 月 19 日初试还有 13 天，这些项目都可以只看、不买、不焊。</p>
     <ol class="feature-toc">
-      <li><a href="#s-2026-w48-official-vs-workaround-s1">结论先说</a></li>
-      <li><a href="#s-2026-w48-official-vs-workaround-s2">GLM-5.4：官方架构稿，不是独立评测</a></li>
-      <li><a href="#s-2026-w48-official-vs-workaround-s3">Neon 的标价是真的，「邪修」不是推荐路径</a></li>
-      <li><a href="#s-2026-w48-official-vs-workaround-s4">对你的可执行安排</a></li>
+      <li><a href="#s-2026-w49-open-hardware-s1">结论先说</a></li>
+      <li><a href="#s-2026-w49-open-hardware-s2">仓库在，不等于「已经在你要的那一层跑起来了」</a></li>
+      <li><a href="#s-2026-w49-open-hardware-s3">立创的三篇：页能打开，协议和标价要逐条看</a></li>
+      <li><a href="#s-2026-w49-open-hardware-s4">对你的可执行安排</a></li>
     </ol>
-    <p class="feature-foot"><span>串起 2 篇收藏 · 8 个来源</span><a class="feature-cta" href="#s-2026-w48-official-vs-workaround">读专题 <span aria-hidden="true">→</span></a></p>
+    <p class="feature-foot"><span>串起 6 篇收藏 · 7 个来源</span><a class="feature-cta" href="#s-2026-w49-open-hardware">读专题 <span aria-hidden="true">→</span></a></p>
   </div>
     <div class="feature-older">
       <p class="feature-older-label">往期专题</p>
       <ul>
+        <li><a href="#s-2026-w49-agent-tools">Agent 可以写固件、做网页，但投票榜和演示不能当成效果证明</a><span>2026-12-06</span></li>
+        <li><a href="#s-2026-w48-official-vs-workaround">离 27 考研初试约 3 周：新模型可以看官方说明，不必为了换客户端去走邪修</a><span>2026-11-29</span></li>
         <li><a href="#s-2026-w47-kaoyan-politics">离 27 考研初试约 4 周：政治大题别被「焚决」和押题带着跑</a><span>2026-11-22</span></li>
         <li><a href="#s-2026-w47-verify-tools">官方标价能对上，效果和「省钱渠道」还是要分开看</a><span>2026-11-22</span></li>
         <li><a href="#s-2026-w46-kaoyan-sprint">离 27 考研初试约 5 周：准考证只写了「考前十天左右」，政治和报名人数都不要被培训话术带着跑</a><span>2026-11-15</span></li>
@@ -7472,6 +8729,139 @@
       </ul>
     </div>
 </section>
+  <div class="batch" data-batch="2026-12-05">
+    <div class="batch-head"><h2>12 月 5 日</h2><span class="year">2026</span><span class="cnt">2 条</span></div>
+    <div class="grid">
+    <a class="card has-analysis" href="#e-url-c5a7ee0a129cfa080e69" data-id="url:c5a7ee0a129cfa080e69" data-cat="ai" data-k="Android CLI agent Antigravity Claude Code Codex android-cli-plugin" aria-labelledby="e-url-c5a7ee0a129cfa080e69-card-title" aria-describedby="e-url-c5a7ee0a129cfa080e69-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">壹</span><span>AI 工具</span><span class="when">12-05</span></span>
+      <h3 id="e-url-c5a7ee0a129cfa080e69-card-title">Google 上线 Android 智能体开发者中心：官方 CLI 插件接到 Antigravity、Claude Code 和 Codex</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-A" title="高：一手材料，可复核">可信度 A</span></span>
+      <p class="excerpt thesis" id="e-url-c5a7ee0a129cfa080e69-card-sum"><span class="thesis-label">观点</span>Google 已经把 Android CLI 和官方插件写进开发者文档，并接到 Antigravity、Claude Code 和 Codex。这是可以核对的产品说明，不是效果评测；考前不必安装。</p>
+      <span class="card-foot"><span>分析 · 2 条事实（1 条交叉验证） · 2 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+
+    <a class="card has-analysis" href="#e-wx-MzE5OTI3MDk5Nw-2247683531-1" data-id="wx:MzE5OTI3MDk5Nw:2247683531:1" data-cat="emb" data-k="泰山派4M RK3588 立创开发板 LPDDR5 CC BY-NC-SA" aria-labelledby="e-wx-MzE5OTI3MDk5Nw-2247683531-1-card-title" aria-describedby="e-wx-MzE5OTI3MDk5Nw-2247683531-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">贰</span><span>嵌入式</span><span class="when">12-05</span></span>
+      <h3 id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-card-title">打磨一年多、经瑞芯微官方评估！我们把一块“商业级”RK3588彻底开源了</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzE5OTI3MDk5Nw-2247683531-1-card-sum"><span class="thesis-label">观点</span>泰山派 4M 的开源页和两档标价能对上，RK3588 的 6 TOPS 和 8K 也能在瑞芯微产品页对上。但「原厂评估」仍是立创自述，开源协议是 CC BY-NC-SA 4.0，不能读成已经可以自由商用的量产底板。</p>
+      <span class="card-foot"><span>分析 · 3 条事实（2 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+    </div>
+  </div>
+
+  <div class="batch" data-batch="2026-12-04">
+    <div class="batch-head"><h2>12 月 4 日</h2><span class="year">2026</span><span class="cnt">1 条</span></div>
+    <div class="grid">
+    <a class="card has-analysis" href="#e-wx-MjM5MzIwMDk5OQ-2463836766-1" data-id="wx:MjM5MzIwMDk5OQ:2463836766:1" data-cat="emb" data-k="WorkBuddy ESP32-C3 DHT11 巴法云 DeepSeek Harness" aria-labelledby="e-wx-MjM5MzIwMDk5OQ-2463836766-1-card-title" aria-describedby="e-wx-MjM5MzIwMDk5OQ-2463836766-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">贰</span><span>嵌入式</span><span class="when">12-04</span></span>
+      <h3 id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-card-title">用WorkBuddy做了一个基于ESP32的温湿度监测器</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-C" title="中：宣传、自荐或未经独立验证">可信度 C</span></span>
+      <p class="excerpt thesis" id="e-wx-MjM5MzIwMDk5OQ-2463836766-1-card-sum"><span class="thesis-label">观点</span>这是一篇 WorkBuddy 做 ESP32 小项目的个人记录，过程写得很具体，但没有仓库，作者自己也说没看过完整源码。它能说明工具已经可以编译上传，不能当成可复现方案或安全范例。</p>
+      <span class="card-foot"><span>分析 · 1 条事实（0 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+    </div>
+  </div>
+
+  <div class="batch" data-batch="2026-12-03">
+    <div class="batch-head"><h2>12 月 3 日</h2><span class="year">2026</span><span class="cnt">2 条</span></div>
+    <div class="grid">
+    <a class="card has-analysis" href="#e-wx-MzI2MjIyMTQxMw-2247489431-1" data-id="wx:MzI2MjIyMTQxMw:2247489431:1" data-cat="emb" data-k="NeurBand neurband sEMG ADS1298 nRF52832 肌电手环" aria-labelledby="e-wx-MzI2MjIyMTQxMw-2247489431-1-card-title" aria-describedby="e-wx-MzI2MjIyMTQxMw-2247489431-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">贰</span><span>嵌入式</span><span class="when">12-03</span></span>
+      <h3 id="e-wx-MzI2MjIyMTQxMw-2247489431-1-card-title">Github上硬核嵌入式项目之——能读肌肉信号的 8 通道手环</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzI2MjIyMTQxMw-2247489431-1-card-sum"><span class="thesis-label">观点</span>NeurBand 的仓库和主要硬件规格能对上，而且作者承认这是表面肌电、不是医疗设备。但仓库没有许可证，分离度数字来自仿真，公众号和 README 对噪声带宽的写法还不一致。</p>
+      <span class="card-foot"><span>分析 · 2 条事实（1 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+
+    <a class="card has-analysis" href="#e-wx-MzkzMjQzOTE1NA-2247497980-1" data-id="wx:MzkzMjQzOTE1NA:2247497980:1" data-cat="emb" data-k="ArduBot ToF SLAM Nav2 OctoMap 树莓派 ROS 2" aria-labelledby="e-wx-MzkzMjQzOTE1NA-2247497980-1-card-title" aria-describedby="e-wx-MzkzMjQzOTE1NA-2247497980-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">贰</span><span>嵌入式</span><span class="when">12-03</span></span>
+      <h3 id="e-wx-MzkzMjQzOTE1NA-2247497980-1-card-title">巴掌大的树莓派开源机器人，竟然能自主导航，还能构建 3D 地图！</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzkzMjQzOTE1NA-2247497980-1-card-sum"><span class="thesis-label">观点</span>ArduBot 的仓库是存在的，也确实同时做 2D 导航实验和 3D 建图；但建图和 Nav2 跑在远程 PC 上，树莓派主要负责采集和通信。标题里的「树莓派能自主导航」容易读过头。</p>
+      <span class="card-foot"><span>分析 · 1 条事实（1 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+    </div>
+  </div>
+
+  <div class="batch" data-batch="2026-12-02">
+    <div class="batch-head"><h2>12 月 2 日</h2><span class="year">2026</span><span class="cnt">4 条</span></div>
+    <div class="grid">
+    <a class="card has-analysis" href="#e-wx-MzA4MzE3NTcxMA-2651334656-1" data-id="wx:MzA4MzE3NTcxMA:2651334656:1" data-cat="emb" data-k="Sensor Watch Casio F-91W SAM L22 Movement Joey Castillo" aria-labelledby="e-wx-MzA4MzE3NTcxMA-2651334656-1-card-title" aria-describedby="e-wx-MzA4MzE3NTcxMA-2651334656-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">贰</span><span>嵌入式</span><span class="when">12-02</span></span>
+      <h3 id="e-wx-MzA4MzE3NTcxMA-2651334656-1-card-title">给 Casio F-91W 换颗 ARM 芯片，老电子表也能装自己的程序</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzA4MzE3NTcxMA-2651334656-1-card-sum"><span class="thesis-label">观点</span>Sensor Watch 是可以核对的成熟开源项目：换的是主板，不是破解原表。但这篇文章只把固件编译到了模拟器和 UF2，没有装到实体表上，不能当成一份完整的实机评测。</p>
+      <span class="card-foot"><span>分析 · 1 条事实（1 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+
+    <a class="card has-analysis" href="#e-wx-MzE5OTI3MDk5Nw-2247683501-1" data-id="wx:MzE5OTI3MDk5Nw:2247683501:1" data-cat="emb" data-k="YareLampGo 机械台灯 ESP32-S3 LampGo 立创" aria-labelledby="e-wx-MzE5OTI3MDk5Nw-2247683501-1-card-title" aria-describedby="e-wx-MzE5OTI3MDk5Nw-2247683501-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">贰</span><span>嵌入式</span><span class="when">12-02</span></span>
+      <h3 id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-card-title">疯了！他花600多就做了个台灯？！看完后，我真香了……</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzE5OTI3MDk5Nw-2247683501-1-card-sum"><span class="thesis-label">观点</span>YareLampGo 的开源页、GitHub 仓库和「约 650 元」的成本数量级能对上，软件上也确实把运动写成带安全检查的 skill。不过功能效果仍是项目自述，仓库 star 很少，不能当成已经广泛复现的成品。</p>
+      <span class="card-foot"><span>分析 · 1 条事实（1 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+
+    <a class="card has-analysis" href="#e-wx-MzE5OTI3MDk5Nw-2247683465-1" data-id="wx:MzE5OTI3MDk5Nw:2247683465:1" data-cat="emb" data-k="追光向日葵 TDA2822 GL5528 N20 立创 泽逸造物" aria-labelledby="e-wx-MzE5OTI3MDk5Nw-2247683465-1-card-title" aria-describedby="e-wx-MzE5OTI3MDk5Nw-2247683465-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">贰</span><span>嵌入式</span><span class="when">12-02</span></span>
+      <h3 id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-card-title">这么简单？！小伙用几个器件，做了个自动追光玩具……</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzE5OTI3MDk5Nw-2247683465-1-card-sum"><span class="thesis-label">观点</span>这个追光摆件的开源页和「光敏电阻 + TDA2822 + N20、不用单片机」的原理能对上。但标题和工程页上的「10 元」低于正文 BOM 的 14.4 元，更低于套件和成品价，不能按 10 元去预算。</p>
+      <span class="card-foot"><span>分析 · 2 条事实（1 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+
+    <a class="card has-analysis" href="#e-wx-MzA5NDc1NzQ4MA-2654711169-1" data-id="wx:MzA5NDc1NzQ4MA:2654711169:1" data-cat="hw" data-k="宝妈创业 AI主机 i3-4170 差评 云控 算力骗局" aria-labelledby="e-wx-MzA5NDc1NzQ4MA-2654711169-1-card-title" aria-describedby="e-wx-MzA5NDc1NzQ4MA-2654711169-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">柒</span><span>数码</span><span class="when">12-02</span></span>
+      <h3 id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-card-title">买了宝妈同款的创业主机后，我被人当傻子了。。。</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzA5NDc1NzQ4MA-2654711169-1-card-sum"><span class="thesis-label">观点</span>这台「AI 算力主机」对不上大模型计算：芯片是 2015 年的 i3-4170，屏幕上的算力是动画，机器几乎空转却显示过收益。更值得警惕的是预装软件以 root 运行并可云控更新。不要买，也不要把它接入家里的网络。</p>
+      <span class="card-foot"><span>分析 · 2 条事实（2 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+    </div>
+  </div>
+
+  <div class="batch" data-batch="2026-11-30">
+    <div class="batch-head"><h2>11 月 30 日</h2><span class="year">2026</span><span class="cnt">3 条</span></div>
+    <div class="grid">
+    <a class="card has-analysis" href="#e-wx-MzIxODg1OTk1MA-2247553894-1" data-id="wx:MzIxODg1OTk1MA:2247553894:1" data-cat="ai" data-k="WorkBuddy GTA 6 JackCui yichen-unified-search Whisper" aria-labelledby="e-wx-MzIxODg1OTk1MA-2247553894-1-card-title" aria-describedby="e-wx-MzIxODg1OTk1MA-2247553894-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">壹</span><span>AI 工具</span><span class="when">11-30</span></span>
+      <h3 id="e-wx-MzIxODg1OTk1MA-2247553894-1-card-title">WorkBuddy又进化了！我用它搓了个GTA 6攻略站！</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-C" title="中：宣传、自荐或未经独立验证">可信度 C</span></span>
+      <p class="excerpt thesis" id="e-wx-MzIxODg1OTk1MA-2247553894-1-card-sum"><span class="thesis-label">观点</span>这是一篇 WorkBuddy 的个人演示：把游戏攻略站和最近的产品改动写得很细，但成品站和关键数据都无法从外部复核。它适合了解作者怎么用这个工具，不适合当成「一小时就能做出现成攻略站」的证据。</p>
+      <span class="card-foot"><span>分析 · 1 条事实（0 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+
+    <a class="card has-analysis" href="#e-wx-MzI1NDczNTAwMA-2247594633-1" data-id="wx:MzI1NDczNTAwMA:2247594633:1" data-cat="ai" data-k="VibeFather 鱼皮 AI排行榜 DeepSeek Harness 投票" aria-labelledby="e-wx-MzI1NDczNTAwMA-2247594633-1-card-title" aria-describedby="e-wx-MzI1NDczNTAwMA-2247594633-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">壹</span><span>AI 工具</span><span class="when">11-30</span></span>
+      <h3 id="e-wx-MzI1NDczNTAwMA-2247594633-1-card-title">为了弄清楚哪个 AI 最好用，我搞了件大事！</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-B" title="较高：来源可靠，但有局限或利益相关">可信度 B</span></span>
+      <p class="excerpt thesis" id="e-wx-MzI1NDczNTAwMA-2247594633-1-card-sum"><span class="thesis-label">观点</span>VibeFather 的排行榜是真实存在的投票页，但那是作者自己产品上的用户偏好，不是独立评测。看它，只适合了解「这群认证用户当时在用什么」，不适合用来决定换模型。</p>
+      <span class="card-foot"><span>分析 · 2 条事实（1 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+
+    <a class="card has-analysis" href="#e-wx-MzI1MTY5Mjc0Mw-2247513148-1" data-id="wx:MzI1MTY5Mjc0Mw:2247513148:1" data-cat="kaoyan" data-k="汤家凤 考研数学 冲刺 2026-12-19 选填 真题" aria-labelledby="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-card-title" aria-describedby="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-card-sum">
+      <span class="card-rule" aria-hidden="true"></span>
+      <span class="card-kicker"><span class="numeral">叁</span><span>考研</span><span class="when">11-30</span></span>
+      <h3 id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-card-title">最后19天，考研数学还能抢多少分？</h3>
+      <span class="badges"><span class="badge v-original">已读原文核实</span><span class="badge cred cred-C" title="中：宣传、自荐或未经独立验证">可信度 C</span></span>
+      <p class="excerpt thesis" id="e-wx-MzI1MTY5Mjc0Mw-2247513148-1-card-sum"><span class="thesis-label">观点</span>冲刺阶段限时做选填、重做错题、按考试时段做套卷，这些安排并不新奇，也可以用。但要把进考场的日期改按官方的 12 月 19–20 日来读，数学在 20 日上午；不要被「这个月 19、20 号」或「还能抢多少分」带偏。</p>
+      <span class="card-foot"><span>分析 · 2 条事实（1 条交叉验证） · 3 则判断</span><span class="cue">完整分析 <span aria-hidden="true">→</span></span></span>
+    </a>
+    </div>
+  </div>
+
   <div class="batch" data-batch="2026-11-26">
     <div class="batch-head"><h2>11 月 26 日</h2><span class="year">2026</span><span class="cnt">1 条</span></div>
     <div class="grid">
@@ -8314,7 +9704,7 @@
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <b>关于本页</b>：由 <code>data/articles.json</code> 构建的调研与分析阅读面板，共 77 条收藏、6 篇专题，采集于 2026-10-05 至 2026-11-26。分析只写核实过的事实，查不到就写查不到；可信度是主观评级，细节以原文为准。不加载任何外部字体或 CDN，国内可直接打开，单文件 HTML 可离线阅读。
+    <b>关于本页</b>：由 <code>data/articles.json</code> 构建的调研与分析阅读面板，共 89 条收藏、8 篇专题，采集于 2026-10-05 至 2026-12-05。分析只写核实过的事实，查不到就写查不到；可信度是主观评级，细节以原文为准。不加载任何外部字体或 CDN，国内可直接打开，单文件 HTML 可离线阅读。
     <br>早期整页由 Mac 上的 didaMind / wxdigest 重写并推送。那条流水线已停用；现在只往数据文件追加条目，再构建这一页。
     <br>归档时记下的后续事项：① 新版 VPN 第一阶段只开放 100 个账号，想用就赶在 11 月 15 日前申请，并在 12 月 30 日旧版停服前完成切换 ② 用 DeepSeek API 跑 Agent 的话，留意 11 月 1 日 Search/Fetch 开始计费 ③ 三岔湖红嘴鸥预计 11 月集体抵达，复习累了可以去湖边走走 ④ 中端新机均为爆料，等发布会再决定，别按爆料下单 ⑤ 「TRAE 训练营」与「Harness 团队的文字分享」仍只有标题，后者的后续长文 Super-agent 已收录并做了完整分析 ⑥ 11 月 8 日新增 2 条分析：立创开发板双十一促销、JackCui 的 DSH 入门教程。两条主题不同，本周没有另写专题 ⑦ 立创开发板双十一活动写到 11 月 15 日结束，券后价以活动页和下单页为准，会变
   </div>
