@@ -7292,9 +7292,2367 @@
           "社区插件、皮肤、桌宠和 dsh-Go 先当参考。没有核对来源、权限和更新渠道之前，不要把 API Key 填进去"
         ]
       }
+    },
+    {
+      "id": "wx:MzE5MTA3NzcxMQ:2247489400:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489400&idx=1&sn=108c06c39e0d5f7a32c6211849aa1b79",
+      "ticktick_task_id": "6b16027ee4b0b0c46e3fad5c",
+      "wechat": {
+        "biz": "MzE5MTA3NzcxMQ==",
+        "mid": "2247489400",
+        "idx": "1",
+        "sn": "108c06c39e0d5f7a32c6211849aa1b79"
+      },
+      "title": "闫俊杰：Dare to Dream, Build in the Open",
+      "category": "ai",
+      "source": {
+        "account": "MiniMax 稀宇科技",
+        "published": "2026-12-06"
+      },
+      "added": "2026-12-07",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "MiniMax 创始人闫俊杰（IO）在 2026 伙伴日的主旨演讲全文。核心是复盘 M3 做得不好之后，公司把「把智能推向更前沿」定为唯一目标，并用约一年做出 2.7T 的 <b>M4</b> 模型。他自己说 M4 内部只打 <b>50 分</b>，「国内最好」是公司自述，文中没有给出第三方评测表。",
+      "points_html": [
+        "<b>组织：</b>IO 把 M3 不理想归因于「只有一个部门在做语言模型」，之后整个公司围绕单一目标重组；他把 Founder Mode 解释为「整个公司一起优化单一目标」",
+        "<b>M4 的做法：</b>在 2.7T 的 base 上训练二十几个专家模型再整合；预训练约两个月前完成，之后两个月做强化学习",
+        "<b>系统创新（自述）：</b>稀疏注意力 MSA2、把 KV 计算放到 SSD 的 MFlashKV；强化学习系统吞吐比两个月前提升 5 倍；强化学习目前只用了整体算力的 20%",
+        "<b>H3：</b>称 H3 是过去四个月全球下载量最大的开源模型，两个月下载 2 亿次，超过 100 个高校和实验室以它为基础做研究",
+        "<b>其他：</b>提到为降低使用成本做了一个 Harness，并说「很快也会开源」；强调 AI 原生基建（沙盒、异构集群、存储）"
+      ],
+      "keywords": "MiniMax 闫俊杰 IO M4 H3 强化学习 稀疏注意力 MSA2 MFlashKV Founder Mode",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 直接抓取公众号「MiniMax 稀宇科技」原文并读完全文（页面显示 2026-12-06 发布）。文中的性能、下载量和吞吐数字都是公司自述，未找到独立评测或下载统计来复核。",
+        "thesis_html": "这是一篇公司创始人的内部复盘：有价值的是它讲清了 MiniMax 如何在算力和 HBM 受限下做大模型与强化学习系统；但「国内最好」「全球下载量最大」这类判断都来自公司自己，<b>不能当成已核实的排名</b>。",
+        "facts": [
+          {
+            "html": "IO 说 M4 基于 2.7T 的 base，训练了二十几个专家模型再整合；他自己认为 M4「可能只做到了 50 分」",
+            "source": "公众号「MiniMax 稀宇科技」原文",
+            "year": "2026-12-06",
+            "corroborated": false
+          },
+          {
+            "html": "IO 称 H3 过去两个月被下载 2 亿次，超过 100 个高校和实验室以它为基础做研究；强化学习系统吞吐比两个月前提升 5 倍",
+            "source": "公众号「MiniMax 稀宇科技」原文",
+            "year": "2026-12-06",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "一手来源是公司自己的演讲，讲的是自家模型和成绩；「国内最好的模型」「全球下载量最大」没有附第三方评测，属于利益相关方自报。技术细节（专家模型、SSD 上的 KV 计算、异构算力）可以当作了解其工程思路的材料。",
+          "points_html": [
+            "「目前可能是国内最好的模型」是演讲者自己的判断，没有给出对比的基准和数据",
+            "「全世界第一次」把 KV 计算放到 SSD、下载量 2 亿次等说法未核实",
+            "演讲多次提到「理论上几乎可以训练无限大的语言模型」，这是设想，不是已完成的结果"
+          ]
+        },
+        "context_html": [
+          "演讲的主线是「效率是 Scaling 的前提」：在 HBM 紧缺的条件下，用稀疏注意力和 SSD 分担 KV，把昂贵的显存换成便宜的存储。",
+          "H3 被描述为视频生成模型；IO 把它理解为语言模型的「可视化工具」，并预期生成会走向实时可交互，这是他对方向的判断。"
+        ],
+        "relevance": [
+          {
+            "area": "agents",
+            "html": "初试已经结束。如果之后想了解国内大模型公司怎样组织训练和推理系统，这篇可以作为一份一手的公司自述来读，但排名类说法要另找评测核对。"
+          }
+        ],
+        "next_html": [
+          "不必专门花时间；若关注模型排名，等第三方评测或公开基准，而不是只看公司演讲。"
+        ]
+      }
+    },
+    {
+      "id": "wx:Mzk2NDU3MDczMQ:2247487234:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk2NDU3MDczMQ==&mid=2247487234&idx=1&sn=881a132ceece597e99df4468d840cb9e",
+      "ticktick_task_id": "6b17bd06e4b011c121c62e39",
+      "wechat": {
+        "biz": "Mzk2NDU3MDczMQ==",
+        "mid": "2247487234",
+        "idx": "1",
+        "sn": "881a132ceece597e99df4468d840cb9e"
+      },
+      "title": "政治抄材料视频建议",
+      "category": "kaoyan",
+      "source": {
+        "account": "苦瓜学长",
+        "published": "2026-12-08"
+      },
+      "added": "2026-12-08",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "一段很短的个人经验：作者认为政治抄材料类视频「看去年的其实就行」，因为这类内容时效性不强；并建议同一题型先横向对比，优先背概率最大、或者不背就没法独立输出的题目。",
+      "points_html": [
+        "<b>全文很短：</b>正文只有几句话，没有列出具体视频、题型或数据",
+        "<b>观点一：</b>抄材料视频没有什么时效性，看去年的也可以；大牙、cxy 等博主一般出得较晚，可以看他们去年的",
+        "<b>观点二：</b>同一题型先横向对比，先背自己觉得概率最大、或者不背基本没法独立输出的；按顺序一道道背，后面可能有题型没时间背"
+      ],
+      "keywords": "考研政治 抄材料 答题技巧 苦瓜学长 大牙",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「苦瓜学长」原文并读完全文（2026-12-08 发布）。这是个人经验分享，没有数据或外部来源。",
+        "thesis_html": "这是一条考前的个人备考建议，内容是「抄材料视频不必追新、按题型挑重点背」。<b>27 考研初试已于 12 月 19–20 日结束</b>，这条对本次初试已经没有时效意义，只能作为以后复习方法的记录。",
+        "facts": [
+          {
+            "html": "正文建议抄材料视频可以看去年的，并建议同一题型先横向对比、优先背概率最大或难以独立输出的题目",
+            "source": "公众号「苦瓜学长」原文",
+            "year": "2026-12-08",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "个人经验，没有说明依据，也无法验证「看去年的就行」对不同考生是否都成立。",
+          "points_html": [
+            "没有给出具体题型或例子，建议比较笼统",
+            "「概率最大」依赖个人判断，文中没有给出判断方法"
+          ]
+        },
+        "context_html": [
+          "收藏于 12 月 8 日，当时离初试约 11 天；现在初试已经结束。"
+        ],
+        "relevance": [
+          {
+            "area": "kaoyan",
+            "html": "初试已结束。这条只需知道结论，现在不必再按它安排背诵。"
+          }
+        ],
+        "next_html": [
+          "无需行动。"
+        ]
+      }
+    },
+    {
+      "id": "wx:Mzk0NjI3NzMwOQ:2247571527:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NjI3NzMwOQ==&mid=2247571527&idx=1&sn=a6cf11e7cc06a6807e1a647f75a481c2",
+      "ticktick_task_id": "6b17bddce4b05e3db9d22546",
+      "wechat": {
+        "biz": "Mzk0NjI3NzMwOQ==",
+        "mid": "2247571527",
+        "idx": "1",
+        "sn": "a6cf11e7cc06a6807e1a647f75a481c2"
+      },
+      "title": "瑞芯微没怎么推，但我赌RK3572会爆",
+      "category": "emb",
+      "source": {
+        "account": "硬件笔记本",
+        "published": "2026-12-01"
+      },
+      "added": "2026-12-08",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "介绍瑞芯微 RK3572 及 Easy Eai 灵眸科技的核心板 EAI3572-Core-L 和底板 EASY-EAI-RK3572。文章的重点其实不是芯片参数，而是<b>厂家资料做到了什么程度</b>：引脚表、电气与通信性能测试、三种工况热成像、−20℃~85℃ 环境测试、EMC 测试和量产贴片指导。",
+      "points_html": [
+        "<b>定位：</b>作者把 RK3572 放在 RK3568（四核 A55、1TOPS NPU）和 RK3576（四核 A72 + 四核 A53、6TOPS NPU）之间，称它补这段空白；称芯片今年 5 月正式推出",
+        "<b>核心板：</b>42mm×42mm，220 个引脚，邮票孔；板载 4GB LPDDR5 + 64GB eMMC",
+        "<b>底板接口：</b>4 路 CAN-FD、2 路千兆网口、12 路 UART、HDMI 2.1、4 路 MIPI CSI、M.2 Key M（PCIe 2.1）、Mini PCIe 等",
+        "<b>软件：</b>公开资料称支持 Debian 13、Ubuntu 26.04 和 Buildroot",
+        "<b>资料：</b>功耗与热成像、电源纹波与上下电时序、ESD/EFT/浪涌（称符合 IEC 61000）、回流焊曲线、返修拆卸注意事项",
+        "<b>性质：</b>文末引导在公众号回复关键词「RK3572」获取资料，属于带推广性质的板卡介绍"
+      ],
+      "keywords": "RK3572 瑞芯微 Easy Eai 灵眸科技 核心板 CAN-FD 热成像 EMC",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「硬件笔记本」原文并读完全文（2026-12-01 发布）。芯片与板卡参数均引自文章和厂家资料，未查瑞芯微官网核对，也未拿到实物测试。",
+        "thesis_html": "文章值得看的是它给出的<b>评估一块工业核心板该看哪些资料</b>的清单：电气参数、热成像、环境与 EMC 测试、量产贴片要求。标题里的「赌 RK3572 会爆」是作者的判断，文中没有销量或市场数据支撑。",
+        "facts": [
+          {
+            "html": "文章称 RK3572 于今年 5 月正式推出，定位在 RK3568 与 RK3576 之间；核心板 EAI3572-Core-L 为 42mm×42mm、220 引脚，板载 4GB LPDDR5 和 64GB eMMC",
+            "source": "公众号「硬件笔记本」原文",
+            "year": "2026-12-01",
+            "corroborated": false
+          },
+          {
+            "html": "文章称厂家资料包含 −20℃~85℃ 环境测试、ESD/EFT/雷击浪涌测试，以及三种工况下的热成像图",
+            "source": "公众号「硬件笔记本」原文",
+            "year": "2026-12-01",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "板卡介绍带资料领取引导，参数来自厂家资料和作者阅读，没有独立测试。「会爆」是预测。",
+          "points_html": [
+            "芯片参数未与瑞芯微官方资料逐项核对",
+            "文章对 RK3572 的市场前景只有判断，没有数据",
+            "「做好一款产品不容易」的感慨主要基于一家厂商的资料完整度"
+          ]
+        },
+        "context_html": [
+          "核心板把 DDR、eMMC 等高速信号放在板内，底板只引出电源和外设，是工业产品常见的分工方式。",
+          "CAN-FD、多路 UART 和双千兆网口，对应的是工业网关、机器人控制和工程机械这类场景。"
+        ],
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "你的方向是汽车嵌入式底层驱动（外设驱动、CAN 总线）。这篇可以当作了解 Linux 核心板资料规范的读物；入门阶段仍以 STM32 和 CAN 基础为主，不必现在换平台。"
+          }
+        ],
+        "next_html": [
+          "考后如果想了解 Linux 嵌入式硬件，可以留意核心板手册里 CAN、UART 的引脚复用写法；现在不用领取或购买。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzAxMDIzNDQ1MA:2649533559:5",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxMDIzNDQ1MA==&mid=2649533559&idx=5&sn=ecebe8e9b2cfb669a8ef341e14d95b25",
+      "ticktick_task_id": "6b17ef8ae4b032abade038d1",
+      "wechat": {
+        "biz": "MzAxMDIzNDQ1MA==",
+        "mid": "2649533559",
+        "idx": "5",
+        "sn": "ecebe8e9b2cfb669a8ef341e14d95b25"
+      },
+      "title": "正点原子DM40万用表，从24年上线即爆火到现在？究竟是短期流量爆款？还是是电子圈长红硬通货？！",
+      "category": "hw",
+      "source": {
+        "account": "正点原子",
+        "published": "2026-12-02"
+      },
+      "added": "2026-12-08",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "正点原子官方公众号为自己的 DM40 手持万用表写的回顾：称它 2024 年上线即爆火，到 2026 年仍热销。参数部分列出 60000 计数、三合一（万用表 + 10M 带宽示波器 + 信号发生器）、电流单孔自动切换等；口碑部分引用的是未注明出处的用户评价。",
+      "points_html": [
+        "<b>三合一：</b>万用表、10M 带宽示波器、信号发生器；示波器部分写 50MSa/s、10 位垂直分辨率、64Kpts 存储深度",
+        "<b>精度：</b>60000 计数（MAX），标配 5ppm 参考，直流电压精度 ±0.03%+5 字，TRMS 真有效值",
+        "<b>交互：</b>3.5 英寸触控屏，取消档位拨盘，一键 AUTO；电流单孔设计，大小电流自动切换",
+        "<b>版本：</b>A/B/C 三个版本；外壳由经典黄改为橙色",
+        "<b>性质：</b>厂商自述，「热度不退」「口碑坚挺」没有销量数据"
+      ],
+      "keywords": "正点原子 DM40 万用表 示波器 信号发生器 测量工具",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「正点原子」原文并读完全文（2026-12-02 发布，多图文第 5 条）。参数为厂商自述，未对照产品手册。",
+        "thesis_html": "这是一篇<b>厂商给自家产品写的口碑回顾</b>。参数可以当作选购时的参考起点，但「长红」「口碑坚挺」是宣传判断，文中的用户评价没有出处。",
+        "facts": [
+          {
+            "html": "文章称 DM40 集成万用表、10M 带宽示波器和信号发生器，60000 计数，直流电压精度 ±0.03%+5 字",
+            "source": "公众号「正点原子」原文",
+            "year": "2026-12-02",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "发布者就是产品厂商，利益相关；销量和口碑说法没有数据。",
+          "points_html": [
+            "引用的用户评价没有来源",
+            "「依旧热销」没有给出销量或排名"
+          ]
+        },
+        "context_html": [
+          "手持三合一表适合外出调试，但 10M 带宽示波器只能看较低频率的波形，不能替代台式示波器。"
+        ],
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "做嵌入式和电机调试时万用表是常用工具。如果以后需要买，按实际需求（是否需要看波形、预算）比较几款，不必依据厂商回顾决定。"
+          }
+        ],
+        "next_html": [
+          "暂不需要购买；若要买测量工具，先确认自己需要哪些功能。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzIzNjc3ODQzMw:2247485662:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc3ODQzMw==&mid=2247485662&idx=1&sn=36d7df86f06a0ca17f47e932f5ac5dbf",
+      "ticktick_task_id": "6b183002e4b0bc92a7509c24",
+      "wechat": {
+        "biz": "MzIzNjc3ODQzMw==",
+        "mid": "2247485662",
+        "idx": "1",
+        "sn": "36d7df86f06a0ca17f47e932f5ac5dbf"
+      },
+      "title": "AI画电路板+嘉立创EDA启动!",
+      "category": "emb",
+      "source": {
+        "account": "小智学长嵌入式",
+        "published": "2026-12-08"
+      },
+      "added": "2026-12-09",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "小智学长介绍用 AI 设计原理图和 PCB 的思路，并提供两个技能：面向嘉立创 EDA 专业版的 <code>easyeda-design</code> 和面向 KiCad 的 <code>kicad-design</code>。文章的判断是：一句话生成完整工程已经可以做到，但<b>生成的工程是不是你需要的要打问号</b>；更实际的做法是把设计规范和流程沉淀成技能，再逐轮引导 AI。",
+      "points_html": [
+        "<b>调研说法：</b>作者称收集了抖音、小红书、B 站、公众号上超过 2000 条 AI 设计硬件的信息，认为有质量的内容很少，并称 99% 以上的 AI 画板分享只是随便跑了个 demo，甚至有把手工 layout 说成 AI layout 的",
+        "<b>为什么不能一句话搞定：</b>企业设计要在功能、性能、成本之间权衡；AI 可能给出成本数百元、部分器件买不到的方案，或选了手工焊不了的小封装",
+        "<b>常见问题：</b>原理图混乱、器件摆放不合理、走线混乱、多轮修改 token 费用高、上下文过长导致幻觉",
+        "<b>技能：</b>easyeda-design 可新建或编辑 .eprj3 工程，做原理图、PCB 布局布线和工程检查；kicad-design 可做器件选型、原理图、布局布线、ERC/DRC 检查并导出制板文件。下载入口写的是 https://hellozhi.com/",
+        "<b>示例：</b>用 STM32F103 设计一排 5 个轴的 USB 键盘，先让 AI 梳理需求、提问、出计划，再逐步完成",
+        "<b>对国产模型：</b>作者说 DeepSeek「最终肯定是行的」，但目前在这个方向还差点"
+      ],
+      "keywords": "AI 画 PCB 嘉立创EDA KiCad easyeda-design kicad-design 技能 STM32F103 小智学长",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「小智学长嵌入式」原文并读完全文（2026-12-08 发布）。没有下载或运行这两个技能，也没有复现键盘案例。",
+        "thesis_html": "这篇的价值在于态度：<b>AI 画板不是替代设计判断，而是需要设计规范来约束</b>。技能是否真能让小白做出「中高级工程师」水平的工程，是作者的说法，没有给出可复核的对比。",
+        "facts": [
+          {
+            "html": "文章提供 easyeda-design（嘉立创 EDA 专业版）和 kicad-design（KiCad）两个技能，下载入口为 https://hellozhi.com/",
+            "source": "公众号「小智学长嵌入式」原文",
+            "year": "2026-12-08",
+            "corroborated": false
+          },
+          {
+            "html": "作者称调研了 2000 多条 AI 设计硬件的信息，认为 99% 以上的 AI 画板分享只是 demo",
+            "source": "公众号「小智学长嵌入式」原文",
+            "year": "2026-12-08",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "作者在推广自己整理的技能和后续课程；「小白也能做出中高级工程师的工程」没有对比数据。「2000+ 信息」「99%」是作者自己的统计，方法和样本没有公开。",
+          "points_html": [
+            "技能效果没有展示可复核的前后对比数据",
+            "「99% 以上」是作者估计，不是公开统计",
+            "示例停留在 5 键 USB 键盘这类简单工程"
+          ]
+        },
+        "context_html": [
+          "同一作者 12 月 11 日还有一篇相关文章《我用AI设计了6套PCB后，终于总结出1个实战方法》，本周也收藏了。",
+          "把工程规范写成技能（skill）来约束模型输出，和 AI 编程里用规则文件约束代码风格是同一类做法。"
+        ],
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "你在学 STM32，以后会自己画板。可以记住这篇的判断：先掌握原理图和 PCB 的基本规范，再把 AI 当提效工具；不必因为「AI 画板」的宣传而焦虑。"
+          },
+          {
+            "area": "aicoding",
+            "html": "示例用的主控是 STM32F103，和你正在学的芯片一致，考后可以作为「AI 辅助画板」的入门案例看看。"
+          }
+        ],
+        "next_html": [
+          "初试刚结束，先休息；考后若想试，用 5 键键盘这种小工程对比「用技能」和「不用技能」的输出，再判断技能是否有用。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzkzMTY4NTIyNA:2247484747:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzMTY4NTIyNA==&mid=2247484747&idx=1&sn=a0028c0df4f7d7f9dd8348e164a6f37c",
+      "ticktick_task_id": "6b1946bee4b0b40063cf477b",
+      "wechat": {
+        "biz": "MzkzMTY4NTIyNA==",
+        "mid": "2247484747",
+        "idx": "1",
+        "sn": "a0028c0df4f7d7f9dd8348e164a6f37c"
+      },
+      "title": "Kimi「构建应用」功能焕新：接入手机硬件、调用 AI、云端存储",
+      "category": "ai",
+      "source": {
+        "account": "Kimi智能助手",
+        "published": "2026-12-09"
+      },
+      "added": "2026-12-09",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "Kimi 官方介绍网页端侧边栏「构建应用」的更新：生成的网页可以调用手机摄像头、麦克风、定位和运动传感器，接入 AI 和第三方 API，把数据存到云端，并能在页面上选中元素让 Kimi 修改。文中提醒，网页调用 Kimi 模型会<b>消耗网页创建者的会员额度</b>。",
+      "points_html": [
+        "<b>移动端与硬件：</b>调用摄像头、麦克风、定位、运动传感器；可切换电脑、手机竖屏和横屏预览；发布后可扫码打开，也可添加到主屏幕",
+        "<b>AI 与第三方：</b>可接入问答、信息提取、语音转写、图像理解与生成，以及通过 API 接入发邮件、地图等第三方服务",
+        "<b>云端后端：</b>保存文件、业务数据和第三方密钥；可设置共享或隔离的可见范围；发布可选私密、密码访问或公开",
+        "<b>可视化编辑：</b>进入编辑模式，选中文字、图片、按钮，用截图和文字告诉 Kimi 怎么改",
+        "<b>案例：</b>面向海外客户的灯具工作室社群团购工具，分买家页面和商家工作台",
+        "<b>成本提醒：</b>调用 Kimi 模型消耗创建者的会员额度；第三方服务需自行开通账号、配置 API Key 并确认计费"
+      ],
+      "keywords": "Kimi 构建应用 VibeCoding 云端后端 手机硬件 可视化编辑",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「Kimi智能助手」原文并读完全文（2026-12-09 发布）。没有实际使用「构建应用」验证这些功能。",
+        "thesis_html": "这是一份官方功能说明，列出的能力比较具体，也主动写了额度消耗和授权限制。它能说明 Kimi 想把「做网页」推进到「做能保存数据、能调用手机硬件的小工具」，但<b>实际好不好用需要自己试</b>。",
+        "facts": [
+          {
+            "html": "文章说明网页运行时若调用 Kimi 模型，将消耗网页创建者的会员额度；第三方服务需按要求开通账号并配置 API Key",
+            "source": "公众号「Kimi智能助手」原文",
+            "year": "2026-12-09",
+            "corroborated": false
+          },
+          {
+            "html": "文章称不同设备、系统和浏览器支持的硬件能力不同，摄像头、麦克风、定位等需要用户主动授权",
+            "source": "公众号「Kimi智能助手」原文",
+            "year": "2026-12-09",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "官方产品介绍，属于平台自述；功能描述具体，但没有第三方体验或稳定性数据。",
+          "points_html": [
+            "案例是官方准备的演示，不代表普通用户一次就能做出同样效果",
+            "「像素级打磨」是宣传用语"
+          ]
+        },
+        "context_html": [
+          "文章把这类能力称为从 VibeCoding 走向 VibeBuilding，重点是数据持久化、权限和第三方服务。"
+        ],
+        "relevance": [
+          {
+            "area": "agents",
+            "html": "初试结束后，如果你想做一个自己用的小工具（例如记录或看板），这类「一句话生成网页 + 云端存储」的工具可以低成本试一下；注意额度消耗和数据权限。"
+          }
+        ],
+        "next_html": [
+          "有具体需求时再试；多人使用前按文章建议用不同角色账号检查数据可见范围。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzcwNjM5NDE4Nw:2247495510:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzcwNjM5NDE4Nw==&mid=2247495510&idx=1&sn=a9f8fcfae4e8046980fcb0271525169c",
+      "ticktick_task_id": "6b1a1e7ae4b0848cff937731",
+      "wechat": {
+        "biz": "MzcwNjM5NDE4Nw==",
+        "mid": "2247495510",
+        "idx": "1",
+        "sn": "a9f8fcfae4e8046980fcb0271525169c"
+      },
+      "title": "苹果手机免费无限安装任何软件，保姆级教程",
+      "category": "hw",
+      "added": "2026-12-10",
+      "status": "fetch_failed",
+      "summary_label": "仅标题收录",
+      "summary_html": "这是一条图片消息。2026-12-20 抓取时微信返回「环境异常」验证页，此前 12 月的抓取也停在滑块验证，<b>没有读到这条微信消息本身的图片和文字</b>。不根据标题推断它推荐的具体方法、步骤或风险。",
+      "points_html": [
+        "目前只能确认标题：「苹果手机免费无限安装任何软件，保姆级教程」",
+        "除标题外没有可靠正文，不生成摘要与深入讲解",
+        "「免费无限安装任何软件」是标题用语，具体做法和可行性未核实"
+      ],
+      "keywords": "iPhone 侧载 安装软件 图片消息 抓取失败 仅标题 微信验证",
+      "analysis": {
+        "verified": "title_only",
+        "verified_note": "微信图片消息页两次都停在验证环节（此前记录为滑块验证未通过；2026-12-20 返回环境异常验证页），未读到正文。",
+        "thesis_html": "只看到标题的一条图片消息。「免费无限安装任何软件」是吸引点击的说法，<b>具体教程没有读到，不能据此判断可行性或安全性</b>。",
+        "facts": [
+          {
+            "html": "抓取时页面为微信「环境异常」验证页，正文长度为 0",
+            "source": "抓取记录",
+            "year": "2026-12-20",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "未见正文，只凭标题无法评估内容；标题本身带有夸大色彩。",
+          "points_html": [
+            "「任何软件」这类说法需要看正文的具体限制，目前无法核实"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "agents",
+            "html": "与你当前的学习和项目没有直接关系。"
+          }
+        ],
+        "next_html": [
+          "不需要处理；如果以后在微信里打开并读到正文，再补分析。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzA3MzQwNTMxMQ:2247484860:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzQwNTMxMQ==&mid=2247484860&idx=1&sn=90d7781cf7f2f0bb74b2e79b01ed33b8",
+      "ticktick_task_id": "6b1a4238e4b0745f27fff8de",
+      "wechat": {
+        "biz": "MzA3MzQwNTMxMQ==",
+        "mid": "2247484860",
+        "idx": "1",
+        "sn": "90d7781cf7f2f0bb74b2e79b01ed33b8"
+      },
+      "title": "如何在6个月内成为机器人工程师（附资源）",
+      "category": "emb",
+      "source": {
+        "account": "turkey bro",
+        "published": "2026-12-08"
+      },
+      "added": "2026-12-10",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "一篇很长的机器人学习路线图（中文译文）：按月分六段，从电路、焊接、万用表和 Python/Git，到微控制器与电机，再到 CAD/3D 打印/机械臂、ROS 2 与 SLAM、控制和运动学，最后是机器人学习和作品集。建议每周 10–15 小时，每个月都以一个能拍下来的项目收尾。标题说「6 个月成为机器人工程师」，<b>这是路线图的目标表述，不是有数据支持的结论</b>。",
+      "points_html": [
+        "<b>招聘方看什么：</b>作者对照 Figure 与 Skild 的招聘信息，归纳四点：C++ 和 Python 都要会、必须有真实硬件经验、一个方向深耕并了解其他方向、把调试当独立技能；并指出清单里没有特定学位",
+        "<b>六个月安排：</b>第 1 月电路焊接测量；第 2 月微控制器、电机、传感器和前两个机器人；第 3 月 CAD、3D 打印、读 PCB、6 电机机械臂；第 4 月 ROS 2、仿真、SLAM 与 Nav2；第 5 月控制、运动学、视觉；第 6 月机器人学习、作品集、求职",
+        "<b>预算：</b>零预算（仿真）、标准版约 339 美元、专业版约 553 美元（Jetson Orin Nano Super）",
+        "<b>先仿真后焊接：</b>Falstad、Wokwi（可运行 Arduino、ESP32、STM32、Pico 代码）、Tinkercad Circuits、Gazebo、MuJoCo",
+        "<b>具体提醒：</b>ESP32 引脚不能接入超过 3.6V 的信号；不要用 delay() 做机器人循环；L298N 压降约 2V，实际应用建议 TB6612FNG 或 DRV8833",
+        "<b>参考项目：</b>Berkeley Humanoid Lite（作者写零件成本 4312 美元）和 SO-101 机械臂（122 美元）"
+      ],
+      "keywords": "机器人工程师 路线图 ROS 2 STM32 ESP32 SO-101 Berkeley Humanoid Lite PID 运动学 SLAM",
+      "detail": {
+        "summary": "深入讲解 · 一份按月排好的动手路线，但「6 个月成为工程师」要打折看",
+        "body_html": "<h4>路线本身</h4><div>文章把机器人学习拆成四条并行的技能路径，每月新增一层，并要求月底做出可展示的成果。第 2 个月从 Arduino Uno 入门，再过渡到 ESP32 或 Pico；第 4 个月进入 ROS 2、Gazebo、ros2_control、SLAM 与 Nav2。每个阶段都附了大量外部课程、仓库和视频链接。</div><h4>可以核对的部分</h4><div>2026-12-20 查询 GitHub，HybridRobotics/berkeley-humanoid-lite 仓库存在，许可证 MIT，约 2.4k star。文章里的招聘判断、职位数量（称一周 2724 个机器人岗位）和成本数字都来自作者引用，本次没有逐项核对。</div><h4>需要打折的部分</h4><div>「6 个月成为机器人工程师」取决于每周投入、基础和目标岗位。路线覆盖面很广，六个月内每项都做到能写进简历的深度并不容易。对你来说，更实用的是把它当作一张地图，挑出和嵌入式底层驱动、电机控制相关的月份。</div>"
+      },
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「turkey bro」原文（2026-12-08 发布），阅读了总览、第 1–2 月和第 6 月求职部分，并浏览其余月份的小标题。2026-12-20 查询 berkeley-humanoid-lite 仓库存在、MIT 许可。",
+        "thesis_html": "这是一份<b>重动手、按月推进</b>的机器人学习地图，和你「从 STM32 入门走向电机控制、机器人」的方向重合度高。它的顺序（先电路和微控制器，再电机与传感器，再 ROS 2 和控制）值得参考；「6 个月成为工程师」只是目标说法。",
+        "facts": [
+          {
+            "html": "路线建议每周 10–15 小时，共六个月；标准版预算约 339 美元，专业版约 553 美元",
+            "source": "公众号「turkey bro」原文",
+            "year": "2026-12-08",
+            "corroborated": false
+          },
+          {
+            "html": "2026-12-20 查询 GitHub，HybridRobotics/berkeley-humanoid-lite 存在，许可证为 MIT，约 2390 个 star",
+            "source": "GitHub API",
+            "year": "2026-12-20",
+            "url": "https://github.com/hybridrobotics/berkeley-humanoid-lite",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "B",
+          "credibility_note": "路线内容具体，引用的开源项目可以打开核对；但「招聘方实际看什么」是作者对照招聘信息的归纳，学习效果没有数据，且是译文，原始出处未在正文标明。",
+          "points_html": [
+            "职位数量、成功率等数字未核实",
+            "覆盖面广，六个月完成全部内容对初学者偏紧",
+            "面向海外求职市场，和国内嵌入式岗位要求不完全一样"
+          ]
+        },
+        "context_html": [
+          "文章强调调试是独立技能，并建议针对自己的仓库做「盘问」式练习：为什么选这个增益、这个传感器。",
+          "Wokwi 可以在浏览器里运行 STM32 代码，适合没有板子时先练。"
+        ],
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "你从零学 STM32，目标是汽车嵌入式底层驱动，也关注电机控制和小车。第 1–2 月（电路、焊接、万用表、微控制器、电机、传感器）和你现在的阶段最接近，可以当作考后的学习顺序参考。"
+          },
+          {
+            "area": "kaoyan",
+            "html": "初试已结束，可以开始安排这类学习，但不必照搬六个月全部内容。"
+          }
+        ],
+        "next_html": [
+          "考后如果要排学习计划，先从第 1–2 月的电路、万用表、微控制器和电机部分挑出与 STM32 相关的任务。",
+          "把 Berkeley Humanoid Lite 这类大项目留作远期参考，不要一上来就做。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzU4Mjg3MDAyMQ:2247641118:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247641118&idx=1&sn=1256c77825af105ce77f929497e900e5",
+      "ticktick_task_id": "6b1a42cce4b02cf7791d36cd",
+      "wechat": {
+        "biz": "MzU4Mjg3MDAyMQ==",
+        "mid": "2247641118",
+        "idx": "1",
+        "sn": "1256c77825af105ce77f929497e900e5"
+      },
+      "title": "中英文之间一定要加空格吗？从苹果官网看看排版设计",
+      "category": "dev",
+      "source": {
+        "account": "少数派",
+        "published": "2026-11-29"
+      },
+      "added": "2026-12-10",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "少数派 Matrix 作者 SkyWT 拆解 Apple 简体中文官网的排版细节：为中英混排定制的非公开字体 SF Pro SC、避免孤行和词语被换行打断的 nowrap 处理、带标点标题的视觉居中校正，以及中西文之间手动加空格。作者引用 W3C《中文排版需求》：汉字与西文字母、数字之间原则上用不大于四分之一个汉字宽的间距。",
+      "points_html": [
+        "<b>字体：</b>官网字体栈第一项是 SF Pro SC，作者下载后发现它只含汉字和部分标点，字形与苹方相同但做了微调：汉字更小、全角标点更窄（约为字宽的 0.5～0.6 倍）",
+        "<b>换行：</b>段末用 nowrap 避免孤行；针对 large/medium/small 三种容器宽度，分别保护会被换行打断的词；产品名中用 &amp;nbsp; 防止断开",
+        "<b>居中校正：</b>末尾带标点的居中标题视觉偏左，官网用至少三种方式右移约 0.5em",
+        "<b>中西文空距：</b>Apple 官网在文案里手动加空格；浏览器近年普及了 text-autospace",
+        "<b>本地化：</b>作者称 2026 年 9 月发售日恰逢 9 月 18 日，大陆官网把「9 月 18 日发售」改成「本月 18 日发售」"
+      ],
+      "keywords": "中英文空格 排版 SF Pro SC 苹方 盘古之白 text-autospace Apple 官网 少数派",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「少数派」原文并读完全文（2026-11-29 发布，原文链接 sspai.com/post/115399）。没有自己下载字体或检查官网源码。",
+        "thesis_html": "这是一篇基于查看源码的排版观察，回答了标题的问题：中西文之间留一点间距是排版规范的建议，Apple 用手动空格实现。<b>结论是规范建议，不是硬性规定</b>；文章后半段关于品牌价值的评价是作者个人观点。",
+        "facts": [
+          {
+            "html": "作者引用 W3C《中文排版需求》6.3.3：原则上汉字与西文字母、数字间使用不多于四分之一个汉字宽的字距或空白；西文、数字在行首或行尾时无须加入",
+            "source": "公众号「少数派」原文（转述 W3C 文档）",
+            "year": "2026-11-29",
+            "corroborated": false
+          },
+          {
+            "html": "作者观察到官网字体栈首项为 SF Pro SC，并称其全角标点宽度为字宽的 0.5～0.6 倍",
+            "source": "公众号「少数派」原文",
+            "year": "2026-11-29",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "B",
+          "credibility_note": "作者给出了源码片段和对比图，观察可以复核；但 SF Pro SC 的来源和设计意图是作者推断，Apple 没有公开说明。",
+          "points_html": [
+            "「世界上除了 Apple 还有几个品牌网站能做到这种程度……答案是 0 个」是主观评价",
+            "文中引用的「盘古之白」后一段落是玩笑，不是研究结论"
+          ]
+        },
+        "context_html": [
+          "中西文之间是否加空格在中文排版里长期有争论，规范的表述是「不多于四分之一个汉字宽」，而不是必须加一个完整空格。"
+        ],
+        "relevance": [
+          {
+            "area": "aicoding",
+            "html": "如果你以后写论文、做网页或整理笔记，可以参考这种「看源码找细节」的方法；排版本身不是当前重点。"
+          }
+        ],
+        "next_html": [
+          "无需行动。写中文文档时，中西文间距保持一致即可。"
+        ]
+      }
+    },
+    {
+      "id": "wx:Mzk0NjI3NzMwOQ:2247571340:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0NjI3NzMwOQ==&mid=2247571340&idx=1&sn=48d6342dbe168a45d3d0eb4aca65d5b3",
+      "ticktick_task_id": "6b1a4394e4b0745f2800239b",
+      "wechat": {
+        "biz": "Mzk0NjI3NzMwOQ==",
+        "mid": "2247571340",
+        "idx": "1",
+        "sn": "48d6342dbe168a45d3d0eb4aca65d5b3"
+      },
+      "title": "硬件创业挺难的，但总得试试吧。",
+      "category": "life",
+      "source": {
+        "account": "硬件笔记本",
+        "published": "2026-11-20"
+      },
+      "added": "2026-12-10",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "「硬件笔记本」作者讲自己从担心裁员、坚持写公众号、接外包，到新增「芯片原厂直供」业务的经历：为解决淘宝假货多、小额样品邮费高的问题，找原厂合作卖芯片和模块。文章后半部分是店铺介绍，文末抽奖送 10 个 USB 转 TTL 模块。",
+      "points_html": [
+        "<b>经历：</b>疫情后几年担心裁员，一直坚持写公众号，逐渐接到外包项目；尝试自己做产品，发现量小成本高于市场同类",
+        "<b>新业务：</b>芯片原厂直供渠道，兼卖成品模块，品类包括功能模块、芯片和连接器；支持公对公电子发票",
+        "<b>痛点：</b>作者称淘宝便宜但假货多；小额采购时邮费可能是芯片价格的 10 倍不止",
+        "<b>准备：</b>买了 3000 多个包装纸盒、静电袋和标签打印机，新增货架",
+        "<b>性质：</b>个人创业叙述加业务推广"
+      ],
+      "keywords": "硬件创业 芯片 原厂直供 硬件笔记本 公众号 外包",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「硬件笔记本」原文并读完全文（2026-11-20 发布）。经历和经营情况均为作者自述。",
+        "thesis_html": "一篇个人经历加店铺推广。可以读到的是一个硬件工程师靠长期写作积累人脉、再转向接单和小额元器件销售的路径；<b>「原厂直供」「价格实在」是作者的说法</b>，没有第三方核对。",
+        "facts": [
+          {
+            "html": "作者称新增芯片原厂直供业务，并称买了 3000 多个包装纸盒",
+            "source": "公众号「硬件笔记本」原文",
+            "year": "2026-11-20",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "作者本人推广自己的店铺，利益相关。",
+          "points_html": [
+            "货源和价格优势没有可核对的信息",
+            "文末有抽奖引流"
+          ]
+        },
+        "context_html": [
+          "硬件工程师通过内容输出接外包、卖物料，是个人技术变现的一种常见路径。"
+        ],
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "以后做项目需要少量样品芯片时，正规渠道和样品质量值得留意；这篇本身不需要据此购买。"
+          }
+        ],
+        "next_html": [
+          "无需行动。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzcwNjM5NDE4Nw:2247495511:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzcwNjM5NDE4Nw==&mid=2247495511&idx=1&sn=78e6bd49f0cae4aaa99c6edee0b49ba1",
+      "ticktick_task_id": "6b1a5906e4b0848cff9f1cce",
+      "wechat": {
+        "biz": "MzcwNjM5NDE4Nw==",
+        "mid": "2247495511",
+        "idx": "1",
+        "sn": "78e6bd49f0cae4aaa99c6edee0b49ba1"
+      },
+      "title": "不用装第三方软件，夸克免费提速!",
+      "category": "hw",
+      "source": {
+        "account": "小宇黑科技",
+        "published": "2026-12-09"
+      },
+      "added": "2026-12-10",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "一条图片消息：作者称夸克电脑端不开会员下载慢，可以用自带的「快传」功能变相提速：快传 → 发给自己 → 发送网盘文件，再在聊天里点「下载到本地」。作者称用免费账号实测 865.4MB 文件，峰值 11.5MB/s。",
+      "points_html": [
+        "<b>步骤：</b>左侧「快传」→「发给自己」→ 底部「发送网盘文件」；勾选文件并确认添加；回到聊天点「下载到本地」",
+        "<b>作者实测：</b>免费账号，865.4MB 文件，峰值 11.5MB/s",
+        "<b>性质：</b>个人技巧分享，速度只来自作者一次实测"
+      ],
+      "keywords": "夸克 网盘 下载提速 快传 小宇黑科技",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "微信图片消息本次未直接打开；正文来自 12 月此前通过浏览器验证后保存的图片文字记录（/workspace/reading-digest-w50/browser/08-13.md，记录公众号为小宇黑科技、日期 12 月 9 日）。速度数据是作者自述。",
+        "thesis_html": "一个利用官方客户端「快传」功能的下载技巧。<b>提速效果只有作者一次实测</b>，不同账号、时段和网络下是否一样没有说明。",
+        "facts": [
+          {
+            "html": "作者称免费账号实测 865.4MB 文件下载峰值 11.5MB/s",
+            "source": "微信图片消息文字记录",
+            "year": "2026-12-09",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "个人经验，单次实测，没有对照不开此方法时的速度。",
+          "points_html": [
+            "没有给出提速前的速度作对比",
+            "平台规则可能变化"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "agents",
+            "html": "如果你用夸克下载大文件，可以在需要时试一下；与学习主线无关。"
+          }
+        ],
+        "next_html": [
+          "无需行动。"
+        ]
+      }
+    },
+    {
+      "id": "wx:Mzg2NzYyNjg2Nw:2247498756:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NzYyNjg2Nw==&mid=2247498756&idx=1&sn=a52659b517220d9a00622f32ae2c4984",
+      "ticktick_task_id": "6b1a6728e4b0745f2803cc25",
+      "wechat": {
+        "biz": "Mzg2NzYyNjg2Nw==",
+        "mid": "2247498756",
+        "idx": "1",
+        "sn": "a52659b517220d9a00622f32ae2c4984"
+      },
+      "title": "我之前手搓的 Chrome 牛逼插件，重新用 AI 盘了一遍，顺手塞了只赛博宠物",
+      "category": "ai",
+      "source": {
+        "account": "帅彬老仙",
+        "published": "2026-12-10"
+      },
+      "added": "2026-12-10",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "作者介绍自己做的 Chrome 划词插件「搞懂一切」v2.1：选中文字后给出中文翻译或解释，并加了一只像素陪读宠物（黑猫、柴犬、小兔、企鹅），每 1000 词成长一次。支持 OpenAI、DeepSeek、硅基流动以及本地 Ollama、Magpie 等 OpenAI 格式接口，需自备 Key；作者称数据仅存本地。",
+      "points_html": [
+        "<b>功能：</b>外文划词翻译并补充关键术语；中文概念、古文用白话解释（示例为「学而时习之」）",
+        "<b>接口：</b>OpenAI、DeepSeek、硅基流动、Ollama（本地）、Magpie（本地）；远程接口需要 API Key",
+        "<b>宠物：</b>显示方式可选仅划词时探头、右下角陪读或关闭",
+        "<b>安装：</b>作者称可在 Chrome 应用商店搜「搞懂一切」，或在公众号私信获取本地版",
+        "<b>后续设想：</b>作者在考虑做一个手机端，用来复习电脑上划过的词"
+      ],
+      "keywords": "Chrome 插件 划词翻译 搞懂一切 Ollama DeepSeek 赛博宠物",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "微信图片消息本次未直接打开；内容来自 12 月此前通过浏览器验证后保存的图片文字记录（记录标题全称为「我之前手搓的 Chrome 牛逼插件，重新用 AI 盘了一遍，顺手塞了只赛博宠物」，公众号帅彬老仙，12 月 10 日）。没有安装插件实测。",
+        "thesis_html": "一个作者自制的划词翻译插件介绍，功能描述来自截图。<b>翻译质量和隐私说法没有独立验证</b>；是否上架商店也未核实。",
+        "facts": [
+          {
+            "html": "截图显示插件支持 OpenAI、DeepSeek、硅基流动、Ollama、Magpie 预设，本地地址示例为 http://127.0.0.1:3425/v1 和 http://localhost:11434/v1",
+            "source": "微信图片消息文字记录",
+            "year": "2026-12-10",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "作者自荐；「数据仅存本地」是宣传文字。",
+          "points_html": [
+            "本地版通过私信获取，来源和安全性需要自己判断",
+            "没有和其他划词工具的对比"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "aicoding",
+            "html": "读英文文档时划词翻译有用；如果要用，优先从官方商店安装，谨慎安装来路不明的本地安装包。"
+          }
+        ],
+        "next_html": [
+          "无需行动。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzcwMTU0Mjg0Ng:2247483694:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzcwMTU0Mjg0Ng==&mid=2247483694&idx=1&sn=6b44f93ea5800de6d5a128c8cf44dfa6",
+      "ticktick_task_id": "6b1a673ae4b0b40063e287c1",
+      "wechat": {
+        "biz": "MzcwMTU0Mjg0Ng==",
+        "mid": "2247483694",
+        "idx": "1",
+        "sn": "6b44f93ea5800de6d5a128c8cf44dfa6"
+      },
+      "title": "OpenUU：免费开源远程控制神器",
+      "category": "dev",
+      "source": {
+        "account": "洛尘的赛博工具箱",
+        "published": "2026-12-10"
+      },
+      "added": "2026-12-10",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "介绍 GitHub 上的开源远程桌面工具 OpenUU（仓库 onekb/OpenUU）。特点是可以把远端的<b>单个应用窗口</b>当作本地窗口显示，而不是显示整个屏幕；文章还称支持 60FPS、硬件加速、剪贴板同步、跨设备拖拽文件、局域网发现和 P2P，并可通过 Cloudflare Workers 或 Docker 自建服务器。",
+      "points_html": [
+        "<b>单应用窗口模式：</b>远端某个应用以实际大小和本地应用并排显示，不必看到对方的菜单栏或任务栏",
+        "<b>仓库：</b>2026-12-20 查询 onekb/OpenUU 存在，许可证 MIT，约 3194 个 star；截图中的 README 显示 Release v0.9.7",
+        "<b>文章说法：</b>最高 60FPS、画质与帧率不设上限、无广告、可自托管",
+        "<b>对比对象：</b>文章开头拿网易 UU 远程作比较"
+      ],
+      "keywords": "OpenUU 远程桌面 开源 远程控制 自托管 MIT",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "微信图片消息本次未直接打开；内容来自 12 月此前通过浏览器验证后保存的文字与 README 截图记录（公众号洛尘的赛博工具箱）。2026-12-20 查询 GitHub 仓库 onekb/OpenUU 存在，MIT 许可。没有安装试用。",
+        "thesis_html": "OpenUU 的仓库和 MIT 许可证可以核实，单应用窗口是它区别于常见远程桌面的设计。<b>帧率、无广告等体验描述来自文章</b>，没有实测。",
+        "facts": [
+          {
+            "html": "2026-12-20 查询 GitHub，onekb/OpenUU 存在，许可证 MIT，约 3194 个 star，最近推送于 2026-12-17",
+            "source": "GitHub API",
+            "year": "2026-12-20",
+            "url": "https://github.com/onekb/OpenUU",
+            "corroborated": false
+          },
+          {
+            "html": "README 截图写明：OpenUU 是免费开源的远程桌面，可以把另一台计算机上的单个应用程序作为真正的窗口显示",
+            "source": "微信图片消息中的 README 截图记录",
+            "year": "2026-12-10",
+            "corroborated": true,
+            "also": [
+              {
+                "source": "GitHub onekb/OpenUU",
+                "url": "https://github.com/onekb/OpenUU"
+              }
+            ]
+          }
+        ],
+        "critique": {
+          "credibility": "B",
+          "credibility_note": "仓库、许可证和核心功能描述能对上；性能和体验说法来自推荐文章，未实测。",
+          "points_html": [
+            "「神器」是推荐用语",
+            "远程控制工具涉及权限和安全，自建服务器的配置成本文章没有展开"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "aicoding",
+            "html": "如果你需要远程访问另一台电脑，可以把它作为候选之一；安装前看 README 的平台支持。"
+          }
+        ],
+        "next_html": [
+          "需要时再看仓库 README；现在不用安装。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzI1NDczNTAwMA:2247594864:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1NDczNTAwMA==&mid=2247594864&idx=1&sn=b5e84b7c2af21f602f2d7ccf34444e91",
+      "ticktick_task_id": "6b1a9504e4b060b7e8331484",
+      "wechat": {
+        "biz": "MzI1NDczNTAwMA==",
+        "mid": "2247594864",
+        "idx": "1",
+        "sn": "b5e84b7c2af21f602f2d7ccf34444e91"
+      },
+      "title": "又一个新项目完结，这次对小红书出手了!",
+      "category": "dev",
+      "source": {
+        "account": "程序员鱼皮",
+        "published": "2026-12-10"
+      },
+      "added": "2026-12-10",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "程序员鱼皮介绍编程导航新完结的项目教程《AI 小红书爆文创作工具》：导入 Markdown 长文，AI 生成卡片初稿，浏览器里按真实高度测量排版，修版 Agent 逐轮修改，最后导出 2160×2880 的 PNG。技术栈为 NestJS + Prisma + React + MCP，作者称代码完整开源在 yuyuanweb/xhs-ai-creator。文章主体是课程推广，末尾有限时优惠。",
+      "points_html": [
+        "<b>背景：</b>小红书图文正文最多 1000 字、单篇最多 18 张图，长文手工做卡片要同时改内容和排版",
+        "<b>流程：</b>导入文章 → AI 写 JSON 初稿 → 浏览器屏幕外真实测高、分页 → 修版 Agent 按体检结果增量修改 → 人工精修 → 浏览器内导出",
+        "<b>防编造：</b>后端用代码清洗初稿，图注里出现原文没有的名称或数字就清空；按章节对账，漏写的核心章节追问补写",
+        "<b>作者实测：</b>一份 14 张、5 页偏空的卡片稿，两轮修改后变成 11 张并全部达标；11 张卡片导出不到 2 秒",
+        "<b>MCP：</b>提供 8 个工具，Codex、Claude、Cursor 等外部 AI 工具可调用",
+        "<b>仓库：</b>2026-12-20 查询 yuyuanweb/xhs-ai-creator 存在，约 43 个 star，根目录没有 LICENSE 文件"
+      ],
+      "keywords": "程序员鱼皮 编程导航 小红书 AI 卡片 MCP NestJS 修版 Agent xhs-ai-creator",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「程序员鱼皮」原文并读完全文（2026-12-10 发布）。2026-12-20 查询 GitHub 仓库存在。没有运行项目。",
+        "thesis_html": "项目里「结构化输出 + 代码校验 + 测量驱动的修改循环」这套做法有工程参考价值；但这是一篇<b>付费课程推广</b>，「数千位同学拿到 Offer」「不到一周学完」等说法无法核实。仓库公开可读，但没有许可证文件，能否自由复用需要注意。",
+        "facts": [
+          {
+            "html": "2026-12-20 查询 GitHub，yuyuanweb/xhs-ai-creator 存在，约 43 个 star，根目录未见 LICENSE 文件",
+            "source": "GitHub API",
+            "year": "2026-12-20",
+            "url": "https://github.com/yuyuanweb/xhs-ai-creator",
+            "corroborated": false
+          },
+          {
+            "html": "作者称一份 14 张、5 页偏空的稿子两轮修改后变成 11 张且全部达标",
+            "source": "公众号「程序员鱼皮」原文",
+            "year": "2026-12-10",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "课程推广，作者利益相关；效果数字为作者自测。",
+          "points_html": [
+            "「帮数千位同学拿到心仪 Offer」没有数据来源",
+            "限时优惠、限前 50 位是营销手段"
+          ]
+        },
+        "context_html": [
+          "MCP 是让外部 AI 工具调用应用能力的一种协议；这里用来让编程助手直接写稿和改稿。"
+        ],
+        "relevance": [
+          {
+            "area": "aicoding",
+            "html": "如果你考后想做一个 AI 应用项目，可以看它公开的仓库学习结构；不必为课程付费才能读代码。"
+          }
+        ],
+        "next_html": [
+          "有兴趣时浏览仓库 README 和目录结构即可。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzAxNzA5MjI5Mg:2449640891:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNzA5MjI5Mg==&mid=2449640891&idx=1&sn=1677d62386509f49c617f1e71321c371",
+      "ticktick_task_id": "6b1a9586e4b0d0b7c29a8ca0",
+      "wechat": {
+        "biz": "MzAxNzA5MjI5Mg==",
+        "mid": "2449640891",
+        "idx": "1",
+        "sn": "1677d62386509f49c617f1e71321c371"
+      },
+      "title": "山姆·奥特曼的创业课：如何想出一个伟大的创业点子",
+      "category": "idea",
+      "source": {
+        "account": "BusinessCreator",
+        "published": "2026-10-21"
+      },
+      "added": "2026-12-10",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "整理山姆·奥特曼在 YC 内部创业课的部分内容：好点子很难原创，照搬别人容易陷入复制；点子常来自创始人自己生活中的问题；以及察觉正在到来的技术浪潮。文章称 Facebook、Instagram 出现后第二年分别有一千多家同类公司或应用成立。",
+      "points_html": [
+        "<b>开头：</b>很多人脱离现实硬编点子，或者一直等绝妙点子而错过时机",
+        "<b>原创：</b>大多数人照搬别人的想法；点子一旦奏效就会出现大量复制品",
+        "<b>从自己生活找问题：</b>并非所有成功公司都解决创始人自己的问题，但比例很高",
+        "<b>大浪潮：</b>创业公司很难自己造出技术浪潮，但可以察觉浪潮；互联网浪潮在 90 年代中后期，移动浪潮在 2007–2008 年",
+        "<b>抓取情况：</b>此前浏览器抓取时正文在「因为你」处被「前往微信查看全文」截断；2026-12-20 直接抓取拿到了完整正文"
+      ],
+      "keywords": "山姆奥特曼 创业点子 YC 保罗格雷厄姆 技术浪潮 BusinessCreator",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「BusinessCreator」原文，本次拿到完整正文（2026-10-21 发布）。内容是对奥特曼课程的摘录和转述，未找到原始课程视频核对。",
+        "thesis_html": "这是一篇转述性质的创业观点整理，核心是「从自己的问题出发、做不一样的事、注意技术浪潮」。观点有启发性，但<b>文中的统计数字没有给出处</b>，而且是二手摘录。",
+        "facts": [
+          {
+            "html": "文章称 Facebook 创立后第二年有一千多家社交网络公司成立，Instagram 创立后第二年有一千多款照片分享应用成立",
+            "source": "公众号「BusinessCreator」原文",
+            "year": "2026-10-21",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "二手摘录，数字和引语没有标注原始出处；也不能确认摘录是否完整准确。",
+          "points_html": [
+            "「奥特曼曾担任 YC 总裁」等背景未在本次核对",
+            "创业建议是经验之谈，不是可验证结论"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "「从自己遇到的问题出发」对选个人项目同样适用：比如你想做的小车、记录工具，都可以从自己真实遇到的麻烦开始。"
+          }
+        ],
+        "next_html": [
+          "无需行动。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzI0MDA3MjQ2Mg:2247490957:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI0MDA3MjQ2Mg==&mid=2247490957&idx=1&sn=04780c59228439a5f972c74b50deff7d",
+      "ticktick_task_id": "6b1a9e96e4b0cd44cd7494d9",
+      "wechat": {
+        "biz": "MzI0MDA3MjQ2Mg==",
+        "mid": "2247490957",
+        "idx": "1",
+        "sn": "04780c59228439a5f972c74b50deff7d"
+      },
+      "title": "flomo update｜Apple Watch 语音记录，以及 AI 洞察 3.0",
+      "category": "hw",
+      "source": {
+        "account": "flomo浮墨笔记",
+        "published": "2026-12-10"
+      },
+      "added": "2026-12-10",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "flomo 官方更新说明：支持在 Apple Watch 上语音记录并同步回手机；AI 洞察 3.0 重做了分类首页，每个视角可单独设置笔记的时间和标签范围，新增联网视角「每日新知」，单条笔记洞察可切换「反过来想」「时间滤镜」。另有正文引用图片、Agent 语音输入。",
+      "points_html": [
+        "<b>Watch 语音记录：</b>抬腕点表盘小组件即可录，手表不用登录；手机不在身边时先存本地，回到 iPhone 旁自动同步；面向所有用户，不需单独开会员",
+        "<b>AI 洞察 3.0：</b>每个视角可单独指定日期和标签范围",
+        "<b>每日新知：</b>从你写过的一条笔记出发联网搜索相关研究、历史故事或冷门概念，并说明与笔记的关系",
+        "<b>换个视角：</b>「反过来想」找这个念头站不住的地方；「时间滤镜」站在五年后看这件事还剩多重",
+        "<b>其他：</b>正文写「图1」可点击展开对应图片；移动端 Agent 对话支持按住说话",
+        "<b>发布状态：</b>文章说最新版已提交应用商店审核"
+      ],
+      "keywords": "flomo 浮墨笔记 Apple Watch 语音记录 AI 洞察",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「flomo浮墨笔记」原文并读完全文（2026-12-10 发布）。没有安装使用。",
+        "thesis_html": "官方更新说明，功能描述清楚。「反过来想」「时间滤镜」这类换视角回看笔记的做法，对整理自己的想法有参考意义；功能是否好用未实测。",
+        "facts": [
+          {
+            "html": "文章称 Watch 语音记录面向所有用户开放，不需要单独开会员；手表上目前只做了「录」",
+            "source": "公众号「flomo浮墨笔记」原文",
+            "year": "2026-12-10",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "产品官方自述。",
+          "points_html": [
+            "AI 洞察的效果是主观体验，没有评估"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "agents",
+            "html": "如果你用 flomo 记录想法，「反过来想」这种视角可以借鉴到自己的复盘里。"
+          }
+        ],
+        "next_html": [
+          "无需行动。"
+        ]
+      }
+    },
+    {
+      "id": "url:290f62a30c412d7a8d6f",
+      "url": "https://b23.tv/obYfMD5",
+      "ticktick_task_id": "6b1acc1ee4b0cd44cd77ed61",
+      "title": "全网疯传!土豆姐的 7 条顶级 AI 提示词，就这？",
+      "category": "ai",
+      "source": {
+        "account": "哔哩哔哩 · 程序员鱼皮"
+      },
+      "added": "2026-12-10",
+      "status": "fetch_failed",
+      "summary_label": "仅标题收录",
+      "summary_html": "这是一条 B 站视频。抓取时 B 站返回验证页或跳转到微信授权页，<b>没有看到视频内容或字幕</b>。通过搜索能看到该视频页面信息：UP 主为程序员鱼皮，时长 07:15，发布于 2026-12-10；但视频里具体讲了什么没有核实。不根据标题编写内容。同一链接在 12 月 10 日 23:59 被重复收藏了一次，这里只收录一次。",
+      "points_html": [
+        "除标题和搜索结果中的视频页面信息外，没有可靠正文，不生成深入讲解",
+        "同一作者在人人都是产品经理网站发过一篇相关文章《浏览破千万！全网刷屏的「土豆姐」提示词，核心居然这么简单？》（2026-12-09），但那是另一篇文字，不等于这条视频的内容",
+        "重复收藏：滴答条目 6b1acc5ce4b099adc4ea48a4 与本条标题、链接完全相同"
+      ],
+      "keywords": "土豆姐 提示词 B站 程序员鱼皮 视频 抓取失败 仅标题",
+      "analysis": {
+        "verified": "title_only",
+        "verified_note": "B 站短链跳转后页面返回 412 验证页，未能读取视频内容或字幕。搜索结果只提供了标题、UP 主、时长和发布日期。",
+        "thesis_html": "一条没有看到内容的视频，只能按标题收录。<b>不能把标题里的「7 条提示词」当成已经了解的内容</b>。",
+        "facts": [
+          {
+            "html": "搜索结果显示该视频标题为「全网疯传！土豆姐的 7 条顶级 AI 提示词，就这？」，UP 主程序员鱼皮，时长 07:15，发布于 2026-12-10",
+            "source": "网页搜索结果（哔哩哔哩视频页）",
+            "year": "2026-12-10",
+            "url": "https://www.bilibili.com/video/BV1jnCJzkEvD/",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "未见内容，无法评价；标题带有反问和引流色彩。",
+          "points_html": [
+            "视频内容未核实"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "aicoding",
+            "html": "第 51 周收藏了一篇同一主题的文字《土豆姐：你的提示词，应该听起来有点「离谱」》，那篇读到了全文，可以作为了解这一话题的替代。"
+          }
+        ],
+        "next_html": [
+          "想了解这个话题，可以先看第 51 周那篇已读到全文的文字；这条视频以后能打开时再补。"
+        ]
+      }
+    },
+    {
+      "id": "url:7a46fac7397acb2df485",
+      "url": "https://b23.tv/g3WllfS",
+      "ticktick_task_id": "6b1accaae4b060b7e83abf72",
+      "title": "徐涛《3套卷》| 27重要时政增补内容",
+      "category": "kaoyan",
+      "source": {
+        "account": "哔哩哔哩"
+      },
+      "added": "2026-12-11",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "B 站图文，共 8 张图片，是徐涛《3 套卷》的 27 考研政治时政增补：5 道单项选择题、3 道多项选择题，以及材料分析题「APEC 会议」的理论要点。题目围绕 2026 年 11 月的神舟二十三号、巴勒斯坦问题、APEC 深圳会议、中美元首会晤和孙中山诞辰 160 周年。",
+      "points_html": [
+        "<b>单选：</b>神舟二十三号载人飞行任务（答案 C 首次搭载外籍航天员）、巴勒斯坦问题的关键（答案 A）、APEC「深圳倡议」（答案 A）、中美元首会晤主题（答案 C）、大国外交基本准则（答案 D）",
+        "<b>多选：</b>习近平在亚太经合组织工商领导人峰会上的主张（ABCD）、为全球工商界提供的三方面内容（ABC）、构建亚太共同体的坚持（ABCD）、中美元首会晤意义（ABCD）、孙中山的历史贡献（BCD）",
+        "<b>材料分析：</b>理论 1 亚太共同体与人类命运共同体；理论 2 亚太共同体的愿景对亚太乃至世界发展的意义；理论 3 中俄元首会晤与元首外交；理论 4 大国关系",
+        "<b>时效：</b>这是初试前的增补材料；27 考研初试已于 12 月 19–20 日结束"
+      ],
+      "keywords": "徐涛 3套卷 考研政治 时政 增补 APEC 神舟二十三号",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "B 站页面本次无法直接打开；阅读了此前保存的 8 张图文图片（/workspace/reading-digest-w50/imgs/19_01.jpg 至 19_08.jpg），图片页眉为「【徐涛】27 考研政治 时政增补」。",
+        "thesis_html": "一份考前政治时政增补练习，题目和答案都在图片里。<b>初试已经结束</b>，它对本次考试不再有用；题目内容是否与真题相关，要等真题出来后才能对照。",
+        "facts": [
+          {
+            "html": "图片包含 5 道单选、3 道多选和「APEC 会议」材料分析的 4 个理论要点",
+            "source": "B 站图文图片",
+            "year": "2026-12",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "培训机构的增补材料，押中与否只能在真题公布后判断。",
+          "points_html": [
+            "增补材料不等于考点预测准确"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "kaoyan",
+            "html": "初试已结束，不必再做这套题。"
+          }
+        ],
+        "next_html": [
+          "无需行动。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzE5OTI3MDk5Nw:2247683695:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&mid=2247683695&idx=1&sn=c7d1c3440df3491fa30b2936fb4f1159",
+      "ticktick_task_id": "6b1b5b8ae4b0cd44cd802bea",
+      "wechat": {
+        "biz": "MzE5OTI3MDk5Nw==",
+        "mid": "2247683695",
+        "idx": "1",
+        "sn": "c7d1c3440df3491fa30b2936fb4f1159"
+      },
+      "title": "我用AI设计了6套PCB后，终于总结出1个实战方法",
+      "category": "emb",
+      "source": {
+        "account": "立创开源硬件平台",
+        "published": "2026-12-11"
+      },
+      "added": "2026-12-11",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "小智学长在立创开源硬件平台发布的文章，与 12 月 8 日那篇《AI画电路板+嘉立创EDA启动!》内容基本相同：展示 AI 设计的 6 款原理图和 PCB，主张用技能沉淀设计规范，示例同样是 STM32F103 的 5 轴 USB 键盘。此前抓取时正文被截断，<b>2026-12-20 重新抓取拿到了全文</b>。",
+      "points_html": [
+        "<b>与 12-08 那篇的关系：</b>开头、调研说法（2000+ 信息、99% 以上是 demo）、遥控车成本例子、键盘示例都相同，属于同一内容在另一个公众号发布",
+        "<b>方法：</b>用技能设计时，技能里整理了原理图和 PCB 的经验和规范；用自然语言设计时，需要自己一步步引导并观察每轮输出",
+        "<b>逐轮优化：</b>器件摆放混乱就让 AI 按模块摆放；模块没划分就确定分页、边框、朝向；不确定方案就让子 Agent 审查并复查",
+        "<b>后续计划：</b>作者称之后会补充方案可行性审查、用国内模型达到海外模型效果、多 Agent 协作节省 token、自动化下单生产"
+      ],
+      "keywords": "AI 设计 PCB 立创开源硬件平台 小智学长 技能 STM32F103",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「立创开源硬件平台」原文并读完全文（2026-12-11 发布，作者小智学长）。文中「原理图设计经验」「PCB 设计经验」两处策略以图片呈现，未逐字读取。没有运行技能。",
+        "thesis_html": "这是 12 月 8 日那篇文章的同内容版本，核心观点一样：<b>AI 画板要靠设计规范和逐轮引导</b>。两篇可以合并着看，不必重复学习。",
+        "facts": [
+          {
+            "html": "本文与 12 月 8 日公众号「小智学长嵌入式」的《AI画电路板+嘉立创EDA启动!》在开头论述、调研数字和键盘示例上一致",
+            "source": "两篇公众号原文对比",
+            "year": "2026-12-20",
+            "corroborated": true,
+            "also": [
+              {
+                "source": "公众号「小智学长嵌入式」原文",
+                "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc3ODQzMw==&mid=2247485662&idx=1&sn=36d7df86f06a0ca17f47e932f5ac5dbf"
+              }
+            ]
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "作者推广自己的技能和后续教程；效果没有可复核的对比。",
+          "points_html": [
+            "关键策略部分是图片，本次未读取图片中的具体条目",
+            "与前一篇重复"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "和 12 月 8 日那篇一起看即可；考后如果尝试 AI 辅助画板，从 5 键键盘这样的小工程开始。"
+          }
+        ],
+        "next_html": [
+          "无需单独处理。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MjM5NzAyNzcwMA:2650653880:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5NzAyNzcwMA==&mid=2650653880&idx=1&sn=7e604081a20b2e115994ce95c453c358",
+      "ticktick_task_id": "6b1c1a9ce4b099adc503fada",
+      "wechat": {
+        "biz": "MjM5NzAyNzcwMA==",
+        "mid": "2650653880",
+        "idx": "1",
+        "sn": "7e604081a20b2e115994ce95c453c358"
+      },
+      "title": "霉豆腐、蓝莓变按键，04年江苏男生靠3D打印月销2万单",
+      "category": "idea",
+      "source": {
+        "account": "卖家",
+        "published": "2026-12-11"
+      },
+      "added": "2026-12-11",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "淘宝「卖家」公众号的创业报道：2004 年出生的曹玉川和同学用一台 1000 多元的 3D 打印机，把食物造型和机械键盘轴体结合做解压按键，创立品牌 Zeroco。据曹玉川介绍，品牌如今月售 2 万多单，客单价 20 多元；团队 10 人，工厂有 200 多台打印机。",
+      "points_html": [
+        "<b>起步：</b>大四时先做跨境电商失败；去年 11 月开始做解压按键，在小红书发「挑战DIY小玩具100天」，账号一周从 0 涨到 1 万粉丝",
+        "<b>转折：</b>开店初期一天只有几单；春节期间的「霉豆腐」九宫格让订单升到几十、上百单，春节累计售出 1000 多单",
+        "<b>工艺：</b>FDM 打印会留下层纹，他把层纹当作饼干、霉豆腐的质感，而不是要消除的缺陷",
+        "<b>规模：</b>在学校时最多 40 台打印机，毕业后工厂 200 多台，每天能产出 1000 多个产品；上新控制在每周一款",
+        "<b>教训：</b>预售订单积压导致大量订单未按时发出，有次店铺被封一天；之后转向现货，并学习用 ERP 管理订单和库存",
+        "<b>分工：</b>超过 95% 的产品由曹玉川设计，吕联杰负责销售和生产管理协作"
+      ],
+      "keywords": "3D打印 解压按键 Zeroco 曹玉川 淘宝 创业 卖家",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「卖家」原文并读完全文（2026-12-11 发布，文/曾紫薇）。销量和规模数字来自受访者自述。",
+        "thesis_html": "一篇具体的小生意报道，有参考价值的部分是<b>把工艺缺陷变成产品特点</b>，以及从预售转现货、补上履约管理的过程。销量是当事人说法，未独立核实。",
+        "facts": [
+          {
+            "html": "据曹玉川介绍，品牌每月售出 2 万多单，客单价 20 多元；工厂有 200 多台 3D 打印机",
+            "source": "公众号「卖家」原文",
+            "year": "2026-12-11",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "平台方的商业报道，经营数据来自受访者，没有第三方数据。",
+          "points_html": [
+            "「月销2万单」来自当事人介绍",
+            "报道带有平台宣传色彩"
+          ]
+        },
+        "context_html": [
+          "FDM 是熔融沉积成型，逐层堆叠材料，因此表面会有层纹。"
+        ],
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "你以后做小车或机器人外壳也会用到 3D 打印；这篇关于层纹、翘曲和切片参数的经验可以留意，但主题本身是消费品创业。"
+          }
+        ],
+        "next_html": [
+          "无需行动。"
+        ]
+      }
+    },
+    {
+      "id": "url:9ba03e122f12f04c7b6e",
+      "url": "https://bili2233.cn/Zs64kp6",
+      "ticktick_task_id": "6b1cd30ee4b099adc50d0a2d",
+      "title": "我做了个获取全网免费 AI 的网站，帮你节省几千元!",
+      "category": "ai",
+      "source": {
+        "account": "哔哩哔哩 · 程序员鱼皮"
+      },
+      "added": "2026-12-12",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "程序员鱼皮介绍他在自己的 VibeFather 网站上新增的「领免费 AI 额度」板块：称收录了 50 多条官方正规渠道，并整理了额度重置监控、OpenRouter 免费模型清单和编程套餐横评。文中的「每月能省 4,200 元以上」等数字是网站自己的估算。",
+      "points_html": [
+        "<b>筛选：</b>可勾选「国内直连」「不用绑卡」，切换到「免费 API」",
+        "<b>举例：</b>智谱 GLM-Flash 系列接口长期免费；魔搭社区每天零点刷新 2,000 次免费调用；阿里云百炼新用户各模型独立 100 万免费 Token；腾讯混元 Hunyuan-Lite、讯飞星火 Spark Lite 长期免费",
+        "<b>避坑：</b>阿里云百炼 90 天免费额度仅限华北 2（北京）地域实时调用，并从开通或新模型发布起计时；建议打开「免费额度用完即停」。火山方舟建议开启「安心体验模式」",
+        "<b>隐私：</b>作者提醒 Google AI Studio 免费层允许将免费请求用于模型改进，公司商业源码不要传进去",
+        "<b>学生与创业：</b>GitHub 学生开发者礼包、AWS Kiro、Zed 学生版、Azure 学生计划、阿里云高校券、AWS Activate Founders 等",
+        "<b>推广：</b>页面含课程商品卡片，属于作者自有网站的推广"
+      ],
+      "keywords": "免费 AI 额度 VibeFather 程序员鱼皮 API 魔搭 百炼 OpenRouter 学生优惠",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "B 站页面本次无法直接打开；阅读了此前保存的图文正文（/workspace/reading-digest-w50/fetched/22.txt）。各平台免费额度规则没有逐项到官网核对，且这类规则变化快。",
+        "thesis_html": "一份免费 AI 额度的导航介绍，里面的<b>避坑提醒（额度计时、用完即停、免费层的数据使用）比「省多少钱」更实用</b>。节省金额是网站估算，具体额度以各平台当前规则为准。",
+        "facts": [
+          {
+            "html": "作者称页面收录 50 多条官方正规渠道，保守估算个人开发者每月能省 4,200 元以上",
+            "source": "B 站图文正文（程序员鱼皮）",
+            "year": "2026-12",
+            "corroborated": false
+          },
+          {
+            "html": "作者提醒阿里云百炼 90 天免费额度从开通或新模型发布那天起持续计时，并建议开启「免费额度用完即停」",
+            "source": "B 站图文正文（程序员鱼皮）",
+            "year": "2026-12",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "作者推广自己的网站；节省金额是估算，免费额度规则可能已经变化。",
+          "points_html": [
+            "「帮你节省几千元」是宣传说法",
+            "文中还有带货卡片"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "aicoding",
+            "html": "考后如果要用 AI 编程工具又想控制花费，可以参考其中的官方免费渠道和避坑提醒；领取前到平台官网确认当前规则。"
+          }
+        ],
+        "next_html": [
+          "需要时再查；使用免费额度时先打开「用完即停」一类的保护设置。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzA4NjUxNTI5MA:2649432230:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NjUxNTI5MA==&mid=2649432230&idx=1&sn=f419d66fecbb755ac0173e765051066b",
+      "ticktick_task_id": "6b1d40c0e4b0a7c515522bf8",
+      "wechat": {
+        "biz": "MzA4NjUxNTI5MA==",
+        "mid": "2649432230",
+        "idx": "1",
+        "sn": "f419d66fecbb755ac0173e765051066b"
+      },
+      "title": "ESP32驱动无刷电机，手搓桌面级轮足机器人",
+      "category": "emb",
+      "source": {
+        "account": "极客开源",
+        "published": "2026-12-11"
+      },
+      "added": "2026-12-12",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "拆解桌面轮足机器人 <b>NavBot-EN01</b>：两颗无刷轮毂电机负责平衡和行走，两颗总线舵机控制腿部蹲起；ESP32 运行基于 SimpleFOC 的 FOC，AS5600 读轮子转角，MPU6050 提供俯仰角；遥控页面存在芯片 Flash 里，通过 WebSocket 用浏览器控制。文章称作者 Frank Fu 开始时没有硬件经验，机械文件、四块 PCB 源文件和 Arduino 工程都开源在 GitHub。",
+      "points_html": [
+        "<b>硬件分工：</b>ESP32 主控；L6234PD013TR 驱动两台轮毂无刷电机；AS5600 编码器（I²C）；MPU6050 与右侧编码器共用一条 I²C；飞特 STS3032 总线舵机 ×2（左 ID 1、右 ID 2）",
+        "<b>装配公差：</b>轮毂铣平面对齐误差 ±0.2mm 以内；磁铁与 AS5600 气隙 0.8–1.2mm，否则读数跳变、FOC 换相失准",
+        "<b>舵机标定：</b>烧录主程序前用飞特 FD 调试软件标定，两腿蹲到机械极限时标定值统一设为 2048；一次只标定一颗，避免 ID 冲突",
+        "<b>固件环境：</b>esp32 开发板包必须选 2.0.3 版本；WebSocket 库用仓库自带版本；另需安装 Queue 库；分区方案用 No OTA (Large APP)",
+        "<b>文章判断：</b>「大部分『站不起来』或『乱抖』的问题，根源都在机械装配和参数匹配上，而不是控制算法本身」",
+        "<b>来源：</b>原始设计来自 Mu Shibo 和 Li Yufeng 的 Micro-Wheeled_leg-Robot，NavBot-EN01 面向教育场景做了重构"
+      ],
+      "keywords": "NavBot-EN01 轮足机器人 ESP32 SimpleFOC AS5600 MPU6050 总线舵机 平衡",
+      "detail": {
+        "summary": "深入讲解 · 一台把轮、腿、平衡和网页遥控拆清楚的开源轮足机器人",
+        "body_html": "<h4>系统怎么分工</h4><div>轮子负责平衡和行走，腿负责高度和支撑，ESP32 同时做控制计算和网页服务。轮子的 FOC 建立在 SimpleFOC 库上，腿部舵机走串口总线协议，两部分在同一个主循环里。</div><h4>仓库情况</h4><div>2026-12-20 查询 GitHub，fuwei007/Navbot-EN01 存在，约 468 个 star，根目录没有 LICENSE 文件；原始项目 MuShibo/Micro-Wheeled_leg-Robot 约 3986 个 star，同样没有显示许可证。复用或二次发布前需要确认许可。</div><h4>难点在装配</h4><div>文章把大量篇幅放在装配公差、舵机零点标定和编译环境版本上。对初学者来说，这些「非算法」环节往往决定机器人能不能站起来。</div>"
+      },
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「极客开源」原文并读完全文（2026-12-11 发布）。2026-12-20 查询 GitHub 仓库 fuwei007/Navbot-EN01 与 MuShibo/Micro-Wheeled_leg-Robot 均存在。没有复刻实机。",
+        "thesis_html": "这是一篇结构清楚的开源轮足机器人拆解，把电机闭环、姿态反馈、舵机标定和遥控串成完整链路，<b>适合作为学无刷电机控制和平衡的参考项目</b>。两个相关仓库都没有看到许可证，复用边界需要先确认。",
+        "facts": [
+          {
+            "html": "2026-12-20 查询 GitHub，fuwei007/Navbot-EN01 存在，约 468 个 star，根目录无 LICENSE 文件；MuShibo/Micro-Wheeled_leg-Robot 约 3986 个 star",
+            "source": "GitHub API",
+            "year": "2026-12-20",
+            "url": "https://github.com/fuwei007/Navbot-EN01",
+            "corroborated": false
+          },
+          {
+            "html": "文章写明编码器磁铁与 AS5600 的气隙要控制在 0.8–1.2mm，轮毂对齐误差在 ±0.2mm 以内；esp32 开发板包需选 2.0.3",
+            "source": "公众号「极客开源」原文",
+            "year": "2026-12-11",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "B",
+          "credibility_note": "拆解内容具体，仓库可以打开核对；但「两秒自平衡」「零硬件经验」等说法来自项目方和文章，未实测，仓库也没有许可证。",
+          "points_html": [
+            "性能描述来自项目演示",
+            "许可证缺失"
+          ]
+        },
+        "context_html": [
+          "FOC（磁场定向控制）通过控制电机电流矢量获得更平稳的力矩，常用于无刷电机。",
+          "轮足结构比双足更容易入门，又能练习平衡控制。"
+        ],
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "你打算考后做自平衡小车，目标方向包括电机控制。这篇的 ESP32 + SimpleFOC + 编码器 + IMU 组合，以及「问题多出在装配和参数」的提醒，对你很有参考价值。"
+          },
+          {
+            "area": "kaoyan",
+            "html": "初试已结束，可以开始规划，但建议先把 STM32 基础和电机驱动基础打牢。"
+          }
+        ],
+        "next_html": [
+          "考后如果选它做参考，先读仓库 README 和装配文档，确认物料和许可证。",
+          "可以先在仿真或单个无刷电机上练 FOC，再考虑整机。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MjM5Mzg4NzExMQ:2651515237:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5Mzg4NzExMQ==&mid=2651515237&idx=1&sn=9e25161267994e0b18c92eb71a2f4ee7",
+      "ticktick_task_id": "6b1e4646e4b0cd44cdadd09f",
+      "wechat": {
+        "biz": "MjM5Mzg4NzExMQ==",
+        "mid": "2651515237",
+        "idx": "1",
+        "sn": "9e25161267994e0b18c92eb71a2f4ee7"
+      },
+      "title": "让AI接管账号48小时，成功“摇到”49个女网友~",
+      "category": "ai",
+      "source": {
+        "account": "IT之家",
+        "published": "2026-12-12"
+      },
+      "added": "2026-12-13",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "IT之家编译《商业内幕》报道：爱尔兰软件工程师 Maahir Sharma 让 AI 智能体接管自己的 Hinge 交友账号 48 小时，自动浏览资料、匹配并发送消息，获得 49 次匹配。报道同时写了问题：AI 推进约会过快、混淆了两名对象的聊天记录、被对方指出像 ChatGPT；而 <b>Hinge 明确禁止自动化工具</b>，可能导致封号。他还没有告诉对方此前是 AI 在聊。",
+      "points_html": [
+        "<b>结果：</b>累计右滑约 377 人，获得 49 次匹配，匹配率约 13%，高于他自己平时约 6% 至 8%；向 20 多名女性发出约会邀请，6 人同意",
+        "<b>做法：</b>用 Anthropic Opus 5.5 和 Cursor 开发配套软件，笔记本连接备用 Android 手机操作 Hinge；实际执行任务的模型为 GLM-5.3-Flash",
+        "<b>问题：</b>AI 经常过早提出线下邀约；把一名对象推荐的漫画错用到另一名对象身上；两名女性质疑消息像 ChatGPT",
+        "<b>规则：</b>Hinge 禁止自动右滑工具、机器人、爬虫或任何自动化软件，2026-12-10 更新的官方说明指出使用未经授权的自动化工具可能导致封号",
+        "<b>当事人态度：</b>他没有与同意约会的人见面，也没有告知对方；匹配增多后开始感到不安"
+      ],
+      "keywords": "AI 智能体 交友软件 Hinge 自动化 伦理 IT之家",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「IT之家」原文并读完全文（2026-12-12 发布，编译自《商业内幕》）。实验数字均为当事人自述。",
+        "thesis_html": "这条报道的重点不只是「49 次匹配」，而是它暴露的问题：<b>平台禁止自动化，对方不知情，AI 会过度追求目标</b>。匹配率的提升是当事人自己的比较，不能当作 AI 代聊有效的证据。",
+        "facts": [
+          {
+            "html": "报道称 AI 累计右滑约 377 人、获得 49 次匹配，匹配率约 13%，当事人平时约 6% 至 8%",
+            "source": "公众号「IT之家」原文（编译《商业内幕》）",
+            "year": "2026-12-12",
+            "corroborated": false
+          },
+          {
+            "html": "报道称 Hinge 明确禁止自动化软件，2026-12-10 更新的官方说明指出使用未经授权的自动化工具可能导致账号被封禁",
+            "source": "公众号「IT之家」原文",
+            "year": "2026-12-12",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "媒体转述个人实验，数据为自述，样本是一次 48 小时的个人经历。",
+          "points_html": [
+            "匹配率对比没有控制条件",
+            "标题突出「成功」，正文里的违规和伦理问题更容易被忽略"
+          ]
+        },
+        "context_html": [
+          "报道提到当事人认为智能体在目标明确时可能过度优化目标本身，而忽略达成目标所需的过程。"
+        ],
+        "relevance": [
+          {
+            "area": "agents",
+            "html": "可以作为理解智能体风险的例子：让 AI 代替人与他人交流时，平台规则、对方知情和目标设定都需要考虑。不建议模仿这种做法。"
+          }
+        ],
+        "next_html": [
+          "无需行动。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzkzNjc1OTcxMA:2247489266:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNjc1OTcxMA==&mid=2247489266&idx=1&sn=70a162895c322410e52851e3e7b9887c",
+      "ticktick_task_id": "6b1e4692e4b0a7c5155f4245",
+      "wechat": {
+        "biz": "MzkzNjc1OTcxMA==",
+        "mid": "2247489266",
+        "idx": "1",
+        "sn": "70a162895c322410e52851e3e7b9887c"
+      },
+      "title": "把火星车开进后院!树莓派+ROS2+10电机，NASA JPL航天级开源工程包拆解（附全套资源）",
+      "category": "emb",
+      "source": {
+        "account": "铁卫士",
+        "published": "2026-12-01"
+      },
+      "added": "2026-12-13",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "拆解 NASA JPL 的开源火星车项目 <b>Open Source Rover（OSR）</b>：六轮、10 个电机（6 个驱动 + 4 个转向）、摇臂转向架（Rocker-Bogie）被动悬架和六轮阿克曼转向，主控树莓派，运行 ROS 2。文章整理了机械、电气、软件资料，以及预算、工时和版本方面的避坑提醒。",
+      "points_html": [
+        "<b>时间线：</b>2017 年启动，2018 年正式开源，2023 年升级到 v4.0.0，软件迭代到 v4.1.0，硬件无改动",
+        "<b>硬件：</b>RoboClaw 驱动 6 路行走电机，PCA9685 扩展 4 路转向舵机；2S 锂电池 7.2Ah；社区实测平地最大速度约 1.6 m/s",
+        "<b>软件：</b>ROS 2（Foxy/Galactic/Humble），内置六轮阿克曼运动学解算、Gazebo 仿真与 RViz；原生适配 Nav2",
+        "<b>协议：</b>Apache-2.0；文章称通过 OSHWA 开源硬件认证（UID: US002551）",
+        "<b>门槛：</b>官方明细 BOM 合计约 1400 美元；官方最低工时至少 100 人时；需要基础焊接、看懂接线图、会配置 Linux 下的 ROS 2；难度评级 4/5",
+        "<b>版本提醒：</b>当前主线是 v4.x，网上很多教程是 v3.1.0 及更早版本，零件和电路差别很大"
+      ],
+      "keywords": "NASA JPL Open Source Rover 火星车 树莓派 ROS 2 Rocker-Bogie 阿克曼 Nav2",
+      "detail": {
+        "summary": "深入讲解 · 一套完整的行星车工程样本，但复刻成本和门槛都不低",
+        "body_html": "<h4>它是什么</h4><div>OSR 复刻 JPL 真实火星车的行走机构并缩小，用通用现货零件搭建。Rocker-Bogie 悬架不靠弹簧，靠结构几何与差速枢轴让六轮在起伏地形上贴地。</div><h4>仓库核对</h4><div>2026-12-20 查询 GitHub：nasa-jpl/open-source-rover 存在，许可证 Apache-2.0，约 9858 个 star；nasa-jpl/osr-rover-code 同样是 Apache-2.0，约 551 个 star。与文章「Star 接近万级」「Apache-2.0」一致。</div><h4>应用案例</h4><div>文章列举马里兰大学东岸分校的跨学科本科项目、法国 COAST-EX 海岸带测绘、伦斯勒理工的自主化改造等，这些是文章的整理，本次没有逐项核对。</div>"
+      },
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「铁卫士」原文并读完全文（2026-12-01 发布）。2026-12-20 查询 GitHub 两个官方仓库均存在且为 Apache-2.0。没有复刻。",
+        "thesis_html": "OSR 是一套资料完整、许可宽松的越野底盘工程样本，适合学习 Rocker-Bogie 悬架和 ROS 2 机器人开发。<b>但它不是入门项目</b>：官方口径约 1400 美元、至少 100 人时，并要求有焊接和 Linux 基础。",
+        "facts": [
+          {
+            "html": "2026-12-20 查询 GitHub，nasa-jpl/open-source-rover 许可证为 Apache-2.0，约 9858 个 star；nasa-jpl/osr-rover-code 许可证为 Apache-2.0，约 551 个 star",
+            "source": "GitHub API",
+            "year": "2026-12-20",
+            "url": "https://github.com/nasa-jpl/open-source-rover",
+            "corroborated": true,
+            "also": [
+              {
+                "source": "公众号「铁卫士」原文",
+                "url": "https://mp.weixin.qq.com/s?__biz=MzkzNjc1OTcxMA==&mid=2247489266&idx=1&sn=70a162895c322410e52851e3e7b9887c"
+              }
+            ]
+          },
+          {
+            "html": "文章称官方明细 BOM 合计约 1400 美元，官方最低工时至少 100 人时，难度评级 4/5",
+            "source": "公众号「铁卫士」原文",
+            "year": "2026-12-01",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "B",
+          "credibility_note": "仓库、许可证和 star 数量级能与官方仓库对上；成本、工时和应用案例引自文章，未逐项核对官方文档。",
+          "points_html": [
+            "标题「航天级」是宣传用语",
+            "应用案例未逐项核实"
+          ]
+        },
+        "context_html": [
+          "摇臂转向架是火星车常用的被动悬挂结构，优点是越障和贴地能力强。"
+        ],
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "你有树莓派 5，也关注机器人和 ROS。OSR 可以作为以后学习 ROS 2 和移动底盘的远期参考；现阶段先做更小的差速小车或平衡车更合适。"
+          }
+        ],
+        "next_html": [
+          "不必复刻。若以后学 ROS 2，可以先看它的 Gazebo 仿真包，不买硬件。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzYyNTg4NzQwOQ:2247483914:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYyNTg4NzQwOQ==&mid=2247483914&idx=1&sn=d6ebb4ecfebd1af8a1ad6b8f2685b349",
+      "ticktick_task_id": "6b1e4728e4b0a7c5155f4a0c",
+      "wechat": {
+        "biz": "MzYyNTg4NzQwOQ==",
+        "mid": "2247483914",
+        "idx": "1",
+        "sn": "d6ebb4ecfebd1af8a1ad6b8f2685b349"
+      },
+      "title": "机器鸭、仿生蝴蝶、赛博鱼缸：这 4 个 GitHub 项目真会玩",
+      "category": "idea",
+      "source": {
+        "account": "AI大慧",
+        "published": "2026-11-28"
+      },
+      "added": "2026-12-13",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "介绍四个 GitHub 硬件项目：Pollen Robotics 的双足机器鸭 Microduck、ESP32-C3 扑翼蝴蝶 ESP-FLUTTER、ESP32-S3 屏幕鱼缸 Pocket Tank，以及力反馈旋钮 SmartKnob。文章逐个写了玩法、限制和许可证差异，并注明资料核对日期为 2026-11-28，作者没有复刻或实测。",
+      "points_html": [
+        "<b>Microduck：</b>约 25 厘米、800 克；在仿真中训练运动策略，导出 ONNX 交给机上 RK3566 运行，协调十五个舵机；主程序和训练代码 Apache-2.0，训练仓库中的三维网格另有非商业许可",
+        "<b>ESP-FLUTTER：</b>XIAO ESP32-C3 加两个数字舵机；可用网页摇杆、ESP-NOW 或 ExpressLRS 控制；Hover 只是调参配置，不提供自动稳定；固件 PolyForm Noncommercial",
+        "<b>Pocket Tank：</b>用专门训练的小模型为鱼选择行为目标，运动逻辑逐帧执行；v0.3.9.2 之后改为非商业许可，旧版保留 MIT",
+        "<b>SmartKnob：</b>磁编码器读角度，无刷电机按位置施加力矩，实现虚拟档位和端点；作者提醒更适合有经验的电子爱好者",
+        "<b>说明：</b>文末写明「本文由 AI 辅助创作，作者审阅并编辑修改」"
+      ],
+      "keywords": "Microduck ESP-FLUTTER Pocket Tank SmartKnob GitHub 开源硬件 许可证",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「AI大慧」原文并读完全文（2026-11-28 发布）。2026-12-20 查询 GitHub：pollen-robotics/microduck 为 Apache-2.0，约 14567 个 star；scottbez1/smartknob 约 22456 个 star。",
+        "thesis_html": "一篇整理得比较克制的项目盘点，优点是<b>把每个项目的限制和许可证分开写清楚</b>。四个项目偏趣味和交互，适合找灵感，不适合作为嵌入式入门的第一个项目。",
+        "facts": [
+          {
+            "html": "2026-12-20 查询 GitHub，pollen-robotics/microduck 许可证为 Apache-2.0，约 14567 个 star",
+            "source": "GitHub API",
+            "year": "2026-12-20",
+            "url": "https://github.com/pollen-robotics/microduck",
+            "corroborated": false
+          },
+          {
+            "html": "文章写明资料核对日期为 2026-11-28，四个项目均未在本地复刻或实测",
+            "source": "公众号「AI大慧」原文",
+            "year": "2026-11-28",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "B",
+          "credibility_note": "依据作者文档整理并注明未实测，许可证信息具体；本次只核对了其中两个仓库。",
+          "points_html": [
+            "star 数是某一天的快照",
+            "AI 辅助创作"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "Microduck 的「仿真训练 → 导出 ONNX → 机上运行」流程，可以作为以后了解机器人强化学习的入口；现在不必动手。"
+          }
+        ],
+        "next_html": [
+          "当作灵感收藏即可。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzE5OTI3MDk5Nw:2247683661:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&mid=2247683661&idx=1&sn=01639f7f8972b20a829eba4b1d879c42",
+      "ticktick_task_id": "6b1ea95ee4b0a7c515658f98",
+      "wechat": {
+        "biz": "MzE5OTI3MDk5Nw==",
+        "mid": "2247683661",
+        "idx": "1",
+        "sn": "01639f7f8972b20a829eba4b1d879c42"
+      },
+      "title": "这6个开源作品，怪不得能获奖，是有点东西啊",
+      "category": "emb",
+      "source": {
+        "account": "立创开源硬件平台",
+        "published": "2026-12-09"
+      },
+      "added": "2026-12-13",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "立创开源硬件平台回顾「立创开源 7 周年投稿活动」：称共收到 128 个投稿，17 个项目获奖。文章介绍了前六名：一等奖可穿戴动捕设备，二等奖小功率 USB 声卡和盖革计数器，三等奖调音器&节拍器、高压电容放电笔和特别版收音机。后半部分是平台活动推广。",
+      "points_html": [
+        "<b>一等奖：</b>可穿戴动捕设备（Aura工作室-PingGu），ESP32-C3 + BNO085 可穿戴节点；文章特别说明是右上肢姿态交互，不是全身动捕，也不依赖摄像头",
+        "<b>二等奖：</b>小功率USB声卡3&1（ZGMT），支持立体声录音、耳放、功放，DIY 成本 60；盖革计数器（lir001），内置 ESP32-C5，用于探测高能 β/γ 射线",
+        "<b>三等奖：</b>调音器&节拍器（带线性马达反馈、磁吸充电）；高压电容放电笔（耐压 1000V 以上，恒功率放电）；特别版收音机（FM、MW、LW、SW 多波段，4.2 英寸反射屏）",
+        "<b>其他：</b>另有 11 个鼓励奖；文章称所有获奖作品都已开源至立创开源硬件平台",
+        "<b>推广：</b>介绍「桌面有灵征集令」活动和券包奖励"
+      ],
+      "keywords": "立创开源硬件平台 7周年 获奖作品 ESP32 动捕 盖革计数器 收音机",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「立创开源硬件平台」原文并读完全文（2026-12-09 发布）。这条此前不在第 50 周抓取清单中，本次补抓。没有打开各个项目页核对。",
+        "thesis_html": "一份平台获奖作品清单，可以当作<b>找开源硬件项目灵感的目录</b>。评选标准和作品质量没有独立评价，后半部分是活动推广。",
+        "facts": [
+          {
+            "html": "文章称本次活动共收到 128 个投稿，17 个项目获奖",
+            "source": "公众号「立创开源硬件平台」原文",
+            "year": "2026-12-09",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "平台自述并推广自家活动。",
+          "points_html": [
+            "「怪不得能获奖」是宣传语气",
+            "项目简介很短，技术细节要到项目页看"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "一等奖的 ESP32-C3 + BNO085 姿态节点和你关注的传感器、嵌入式方向相关，考后可以作为小型传感器项目的参考。"
+          }
+        ],
+        "next_html": [
+          "有兴趣时打开对应的立创项目页看原理图和代码。"
+        ]
+      }
+    },
+    {
+      "id": "wx:Mzk0OTYwNzc3NQ:2247486010:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk0OTYwNzc3NQ==&mid=2247486010&idx=1&sn=3ee99b7f429f8da832433dd49cc7b9aa",
+      "ticktick_task_id": "6b1fdebce4b099adc54675e2",
+      "wechat": {
+        "biz": "Mzk0OTYwNzc3NQ==",
+        "mid": "2247486010",
+        "idx": "1",
+        "sn": "3ee99b7f429f8da832433dd49cc7b9aa"
+      },
+      "title": "DeepSeek V4.1 Flash 进阶更新：自主执行，一步到位",
+      "category": "ai",
+      "source": {
+        "account": "DeepSeek",
+        "published": "2026-12-14"
+      },
+      "added": "2026-12-14",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "DeepSeek 官方发布说明：V4.1 Flash 更新到 <b>V4.1-Flash-1214</b>，官方网页端、APP 与 API 已同步切换，API 调用方式不变，权重在 Hugging Face 和 ModelScope 开放。重点是强化自主操作电脑的 CUA 能力，并称借助并行工具调用缩短了端到端耗时。官方自己也说整体性能「仍与海外顶尖模型存在差距」。",
+      "points_html": [
+        "<b>训练：</b>称通过英伟达 GPU 和昇腾 950DT 联合训练",
+        "<b>性能：</b>称整体性能已媲美参数规模为其数倍的其他开源模型；在 Coding 任务（DeepSWE v1.1）和长程任务（Terminal-Bench 4.1）上，性能—耗时的帕累托前沿显著优化",
+        "<b>CUA：</b>可在 DeepSeek Harness（需升级至 0.3.0-rc2）、Codex、Claude Code、OpenCode 等框架中调用；演示包括挑选商品加购、筛选岗位投递简历、建模并做海报、修改 PPT",
+        "<b>自我改进：</b>构造了内部评测集 Internal-RSI-Infra-Bench 和 Internal-Ascend-Kernel-Bench",
+        "<b>开源：</b>huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 与 ModelScope 同名模型"
+      ],
+      "keywords": "DeepSeek V4.1 Flash 1214 CUA 智能体 开源 昇腾",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「DeepSeek」原文并读完全文（2026-12-14 发布）。基准图和内部评测图是图片，未读取其中数值。没有调用模型实测，也没有核对权重页面。",
+        "thesis_html": "这是官方发布说明，能确认的是版本号、切换范围、开放权重和支持的框架；<b>性能提升是官方自报</b>，而且官方承认与海外顶尖模型仍有差距。",
+        "facts": [
+          {
+            "html": "官方称网页端、APP 与 API 模型已同步变更为 V4.1-Flash-1214，API 调用方式保持不变，并给出 Hugging Face 与 ModelScope 权重地址",
+            "source": "公众号「DeepSeek」原文",
+            "year": "2026-12-14",
+            "corroborated": false
+          },
+          {
+            "html": "官方称 V4.1-Flash-1214 整体性能已媲美参数规模为其数倍的其他开源模型，但仍与海外顶尖模型存在差距",
+            "source": "公众号「DeepSeek」原文",
+            "year": "2026-12-14",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "B",
+          "credibility_note": "官方一手发布，版本和开放信息可信度较高；性能结论来自官方基准和内部评测集，缺少第三方复测。因为性能部分是自报，没有给到 A。",
+          "points_html": [
+            "内部评测集由官方自建",
+            "演示案例是官方挑选的成功示例",
+            "让模型自动投递简历、加购下单等操作涉及账号和付款，实际使用需要人工确认"
+          ]
+        },
+        "context_html": [
+          "CUA（Computer Use Agent）指模型通过读取屏幕、操作电脑来完成任务。"
+        ],
+        "relevance": [
+          {
+            "area": "agents",
+            "html": "如果你用 DeepSeek 的网页端或 API，现在用到的已经是新版本，不需要额外操作。让智能体替你操作账号、提交表单时，保留人工确认。"
+          },
+          {
+            "area": "aicoding",
+            "html": "在 Codex、Claude Code 等工具里调用 CUA 需要按官方文档配置，暂时没有必要为此更换工具。"
+          }
+        ],
+        "next_html": [
+          "无需行动；需要时查看官方 API 文档中的自动电脑操作说明。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzA4NTM4MDM0Mg:2652256610:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA4NTM4MDM0Mg==&mid=2652256610&idx=1&sn=d2d6fbb0319a49ebf6717d4770beef58",
+      "ticktick_task_id": "6b20c94ce4b0d0b7c302e3f6",
+      "wechat": {
+        "biz": "MzA4NTM4MDM0Mg==",
+        "mid": "2652256610",
+        "idx": "1",
+        "sn": "d2d6fbb0319a49ebf6717d4770beef58"
+      },
+      "title": "土豆姐 ：你的提示词，应该听起来有点\"离谱\"  ——马斯克转发、300多万浏览的《AI 员工手册》，我找到原版了，跟大家分享",
+      "category": "ai",
+      "source": {
+        "account": "半步领先",
+        "published": "2026-12-08"
+      },
+      "added": "2026-12-15",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "整理 Lauren Tan（@poteto，中文圈称「土豆姐」）的提示词方法：敢提「离谱」的高要求、动手前让 AI 复述目标、词穷时让 AI 反过来采访你、验收要拿实证。作者特意区分了「原话」和网传的整理版，指出网上流传的「22 条提示词合集」「4 句万能咒语」基本是中文博主自己整理的。",
+      "points_html": [
+        "<b>把目标喊到离谱：</b>例如「让这个快 100 倍」「在不破坏任何功能的前提下，删掉一半代码」；关键不是真能做到，而是逼模型放弃打补丁；同时要允许它诚实地说「不行」",
+        "<b>先复述：</b>「先别急着动手。用你自己的话……重述一遍：你觉得我想要达成的目标是什么」；作者转述她建议用语音一口气说，而不是打字",
+        "<b>反向采访：</b>告诉 AI 自己缺乏专业词汇，请它列出专家会关注的术语并重写需求；再让它每次只问一个问题",
+        "<b>验收要实证：</b>要求列出最可能翻车的漏洞并给出可检验的证据；审代码时要求附上运行实锤，并允许「没有发现问题」",
+        "<b>边界：</b>作者提醒日常碎活不必用这套重方法；让 AI 改架构、删代码前先开备份分支",
+        "<b>身份说法：</b>文章称她是 xAI 的 Grok Bot 团队工程师、会计和金融专业出身；这些背景未独立核实"
+      ],
+      "keywords": "土豆姐 Lauren Tan poteto 提示词 AI 编程 验收 复述",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「半步领先」原文并读完全文（2026-12-08 发布）。文章引用的原帖浏览量、转发情况未到 X 核对。",
+        "thesis_html": "这套方法的核心是<b>把目标说清楚、把验收做成可检查的证据</b>，提示词本身并不复杂。文章是二手整理，但它区分原话和网传合集的做法值得肯定；浏览量等数字是作者说法。",
+        "facts": [
+          {
+            "html": "作者称土豆姐的长文被马斯克转发，一周浏览 309 万；那条 5 行短帖两天浏览 300 多万",
+            "source": "公众号「半步领先」原文",
+            "year": "2026-12-08",
+            "corroborated": false
+          },
+          {
+            "html": "作者指出网上流传的「土豆姐 22 条提示词合集」「4 句万能咒语」基本是中文博主自己整理的，不是她发布的官方合集",
+            "source": "公众号「半步领先」原文",
+            "year": "2026-12-08",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "二手整理，加入了作者自己的理解和建议；传播数据未核实。方法本身可以自己试用验证。",
+          "points_html": [
+            "部分引语是作者翻译或转述",
+            "人物背景未核实"
+          ]
+        },
+        "context_html": [
+          "同一主题的 B 站视频《全网疯传!土豆姐的 7 条顶级 AI 提示词，就这？》也在第 50 周被收藏，但视频内容未能读取。"
+        ],
+        "relevance": [
+          {
+            "area": "aicoding",
+            "html": "考后用 AI 写代码或整理资料时，可以先试两条：动手前让 AI 复述目标；完成后让它给出可检验的证据。"
+          },
+          {
+            "area": "agents",
+            "html": "「区分目标和流程」的思路也适用于让智能体帮你做事。"
+          }
+        ],
+        "next_html": [
+          "下次让 AI 做一件复杂任务时，先加一句「用你自己的话复述我的目标，等我确认再开始」。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzkyMDYyNjkyOA:2247484792:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMDYyNjkyOA==&mid=2247484792&idx=1&sn=45f011ce74d9a0a5210eea7963f19a63",
+      "ticktick_task_id": "6b20dd1ee4b0cd44cde09c2d",
+      "wechat": {
+        "biz": "MzkyMDYyNjkyOA==",
+        "mid": "2247484792",
+        "idx": "1",
+        "sn": "45f011ce74d9a0a5210eea7963f19a63"
+      },
+      "title": "超赞开源项目-ESP32墨水屏番茄钟",
+      "category": "emb",
+      "source": {
+        "account": "会选科技",
+        "published": "2026-10-23"
+      },
+      "added": "2026-12-15",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "介绍开源桌面专注计时器 Rukenshia/pomodoro：ESP32 驱动 4.26 英寸电子墨水屏，一颗旋钮负责全部输入，旁边有一颗 WS2812 提示灯。作者为了「不打扰」选了无背光的墨水屏。文章提醒仓库代码不能直接烧录，需要先运行素材生成脚本；<b>仓库没有 LICENSE 文件</b>。",
+      "points_html": [
+        "<b>硬件：</b>ESP32（AZDelivery NodeMCU）、WaveShare 4.26 寸墨水屏 HAT（800×480）、KY-040 旋转编码器、WS2812、USB-C 供电",
+        "<b>为什么选墨水屏：</b>设备大部分时间待机，不想要背光；这款支持 0.3 秒局部刷新；三色屏刷新要 16 秒且不支持局部刷新，被放弃",
+        "<b>细节：</b>编码器 CLK/DT 各加一枚 0.1uF 电容消抖；提示灯先试蜂鸣器和喇叭都不理想，最后用 WS2812",
+        "<b>返工：</b>屏幕边框和底座一体打印时顶边易翘；机身太轻，按旋钮会往后滑，最后用橡胶脚垫和配重块压住",
+        "<b>软件：</b>PlatformIO + GxEPD2；需运行 scripts/generate_assets.py 重新生成素材；预设为 Emails 15 分钟、Coding 45 分钟、Focus 25 分钟",
+        "<b>许可：</b>GitHub API 在 2026-12-20 显示该仓库许可证为 GPL-3.0，与文章写作时「没有 LICENSE」的说法不同，说明之后补上了许可证"
+      ],
+      "keywords": "ESP32 墨水屏 番茄钟 pomodoro 旋转编码器 WS2812 PlatformIO GxEPD2",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「会选科技」原文并读完全文（2026-10-23 发布）。2026-12-20 查询 GitHub，Rukenshia/pomodoro 存在，许可证显示 GPL-3.0，约 1133 个 star。没有复刻。",
+        "thesis_html": "一个完成度较高的小硬件项目，价值在于作者把选屏、消抖、提示方式和外壳返工的理由写得很清楚。<b>文章说仓库没有许可证，但现在已显示 GPL-3.0</b>，复用时以仓库当前许可证为准。",
+        "facts": [
+          {
+            "html": "2026-12-20 查询 GitHub，Rukenshia/pomodoro 存在，许可证为 GPL-3.0，约 1133 个 star",
+            "source": "GitHub API",
+            "year": "2026-12-20",
+            "url": "https://github.com/Rukenshia/pomodoro",
+            "corroborated": false
+          },
+          {
+            "html": "文章称仓库里没有 LICENSE 文件，GitHub 的 license 字段也是空的",
+            "source": "公众号「会选科技」原文",
+            "year": "2026-10-23",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "B",
+          "credibility_note": "拆解依据项目 README，细节具体；许可证信息已过时，以当前仓库为准。",
+          "points_html": [
+            "文章的许可证描述已不适用于现在的仓库",
+            "代码不能直接烧录，需要先生成素材"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "ESP32 + 外设 + 3D 打印外壳的完整小项目，适合考后练手；难度主要在打印和接线。"
+          }
+        ],
+        "next_html": [
+          "有兴趣时读仓库 README，注意先运行素材生成脚本。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzU4Mjg3MDAyMQ:2247642311:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247642311&idx=1&sn=5e26d1a59e4eb8389b1ceef8805a9517",
+      "ticktick_task_id": "6b220518e4b0bf19b98ddf36",
+      "wechat": {
+        "biz": "MzU4Mjg3MDAyMQ==",
+        "mid": "2247642311",
+        "idx": "1",
+        "sn": "5e26d1a59e4eb8389b1ceef8805a9517"
+      },
+      "title": "By Your Side：让 AI 陪伴在你浏览器的身边",
+      "category": "ai",
+      "source": {
+        "account": "少数派"
+      },
+      "added": "2026-12-16",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "这是少数派公众号的一条图片消息，本次抓取遇到微信验证，没有打开微信页本身。标题与少数派 2026-12-05 的《浏览器扩展合集》中的一节完全相同，这里依据少数派网站上的这节介绍整理：By Your Side 是开发者奕枢做的 Chrome 侧栏 AI 助手，直接使用当前浏览器的页面和登录状态，可翻译、生成图表、填写表单和执行多步操作，需要自备模型 API 密钥。",
+      "points_html": [
+        "<b>定位：</b>常驻 Chrome 侧栏，与你在同一个网页、共享登录状态，不需要在独立环境重新登录",
+        "<b>能力：</b>整页翻译并保留排版；划词翻译和提问；在侧栏生成可交互的图表、目录、时间线；接管常规表单填写和点击",
+        "<b>安全：</b>提交、发送以及涉及支付、密码的操作会请求批准或停止；操作过程有记录",
+        "<b>使用条件：</b>需自备模型 API 服务和密钥，信息仅保存在本地浏览器；开发者主要在 macOS 的 Chrome 上测试",
+        "<b>提醒：</b>开发者建议仅在可信网站开启自动操作，留意模型理解错误或提示词注入",
+        "<b>仓库：</b>2026-12-20 查询 GitHub 仓库 yishu-ziyu/By-Your-Side 存在，约 14 个 star，根目录没有 LICENSE 文件"
+      ],
+      "keywords": "By Your Side Chrome 扩展 侧栏 AI 助手 少数派 奕枢",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "微信图片消息页 2026-12-20 返回「环境异常」验证页，未直接读到微信正文。内容依据少数派网站《浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款》（2026-12-05，https://sspai.com/post/120053/）中同名小节，以及开发者在少数派的介绍文章（2026-10-22，https://sspai.com/post/117034）。微信图片消息是否与网站文字完全一致，未能比对。",
+        "thesis_html": "一个「在你当前浏览器里陪你操作」的侧栏助手，思路是省去复制粘贴和重新登录。介绍主要来自开发者本人和少数派编辑，<b>效果描述未经独立测试</b>；自动操作网页有提示词注入风险。",
+        "facts": [
+          {
+            "html": "少数派介绍称 By Your Side 需要自备模型 API 服务和密钥，开发者主要在 macOS 的 Chrome 上测试，并建议仅在可信网站开启自动操作",
+            "source": "少数派《浏览器扩展合集》",
+            "year": "2026-12-05",
+            "url": "https://sspai.com/post/120053/",
+            "corroborated": false
+          },
+          {
+            "html": "2026-12-20 查询 GitHub，yishu-ziyu/By-Your-Side 存在，约 14 个 star，根目录无 LICENSE 文件",
+            "source": "GitHub API",
+            "year": "2026-12-20",
+            "url": "https://github.com/yishu-ziyu/By-Your-Side",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "开发者自述加编辑推荐；项目较新，star 很少，没有第三方长期使用反馈。",
+          "points_html": [
+            "微信原文未直接读取",
+            "自动点击和填表的可靠性没有独立评估"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "agents",
+            "html": "如果你常在浏览器里读英文资料，这类工具可以了解一下；涉及登录账号的自动操作要谨慎。"
+          }
+        ],
+        "next_html": [
+          "暂不需要安装。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzcwNjM5NDE4Nw:2247495710:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzcwNjM5NDE4Nw==&mid=2247495710&idx=1&sn=32c0be48abc213b1510850606aeb7a5f",
+      "ticktick_task_id": "6b23d2ece4b0b4962cbf386b",
+      "wechat": {
+        "biz": "MzcwNjM5NDE4Nw==",
+        "mid": "2247495710",
+        "idx": "1",
+        "sn": "32c0be48abc213b1510850606aeb7a5f"
+      },
+      "title": "免费开源!国行 Mac 限制功能一键全开：Siri AI 接入 ChatGPT 保姆级教程",
+      "category": "hw",
+      "added": "2026-12-17",
+      "status": "fetch_failed",
+      "summary_label": "仅标题收录",
+      "summary_html": "2026-12-20 打开原文链接时，微信页面显示<b>「此内容因违规无法查看」</b>，正文已被移除，无法阅读。不根据标题推断教程的具体步骤、工具效果或风险。",
+      "points_html": [
+        "目前只能确认标题：「免费开源!国行 Mac 限制功能一键全开：Siri AI 接入 ChatGPT 保姆级教程」",
+        "除标题外没有可靠正文，不生成摘要与深入讲解",
+        "「一键全开」「免费开源」是标题用语，可行性和安全性未核实"
+      ],
+      "keywords": "国行 Mac 解锁 Siri AI ChatGPT 违规无法查看 抓取失败 仅标题",
+      "analysis": {
+        "verified": "title_only",
+        "verified_note": "2026-12-20 抓取时，微信页面显示「此内容因违规无法查看」，没有正文。",
+        "thesis_html": "原文已被微信移除，只能按标题收录。<b>标题承诺的功能和教程内容都无法核实</b>。",
+        "facts": [
+          {
+            "html": "2026-12-20 访问原文链接，页面显示「此内容因违规无法查看」，并提示该内容违反《互联网用户公众账号信息服务管理规定》",
+            "source": "抓取记录",
+            "year": "2026-12-20",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "未见正文，无法评价内容；标题带有夸大色彩。",
+          "points_html": [
+            "原文已被平台移除"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "agents",
+            "html": "与你当前的学习和项目没有直接关系。"
+          }
+        ],
+        "next_html": [
+          "不需要处理。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzE5OTI3MDk5Nw:2247683817:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzE5OTI3MDk5Nw==&mid=2247683817&idx=1&sn=319e9b3779c4e70b78b2d556db374aaa",
+      "ticktick_task_id": "6b24c290e4b0857f16699b18",
+      "wechat": {
+        "biz": "MzE5OTI3MDk5Nw==",
+        "mid": "2247683817",
+        "idx": "1",
+        "sn": "319e9b3779c4e70b78b2d556db374aaa"
+      },
+      "title": "花80元，DIY了一套飞控!一块PCB，能刷4套飞控固件!",
+      "category": "emb",
+      "source": {
+        "account": "立创开源硬件平台",
+        "published": "2026-12-18"
+      },
+      "added": "2026-12-18",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "介绍作者「耀坤」用立创 ESP32-S3R8N8 开发板做的飞控：<b>一块 PCB 可以分别刷 4 套开源飞控固件</b>（耀坤自研 YaoKun_Drone、Flix、ESP-FC、ESP-Drone），支持 6 种遥控信号源，IMU 自动识别 MPU6050 或 MPU6500。作者称 DIY 成本约 80 元。文章还给出两种烧录工具的步骤。",
+      "points_html": [
+        "<b>四套固件：</b>YaoKun_Drone（姿态自稳、浏览器遥控，适合教学）；Flix（MAVLink/QGC、ESP-NOW、SBUS）；ESP-FC（MSP 协议，可用 Betaflight Configurator 调参和看黑匣子）；ESP-Drone（乐鑫官方，移植自 Crazyflie，接光流和激光可定高悬停）",
+        "<b>硬件：</b>4 路 AO3416 MOSFET 驱动电机，20 kHz PWM；GPIO2 经 100K+100K 分压检测 1S 电池电压；有源蜂鸣器和 RGB 状态灯",
+        "<b>兼容的关键：</b>重新规划引脚 + 固件侧多板型条件编译；引脚方案经历 3 次 PCB 打样",
+        "<b>踩坑：</b>第一版把一路电机接在 GPIO1，烧录固件时该电机自己转起来，第二版改到 GPIO16、6、5、15",
+        "<b>复刻提醒：</b>部分 MPU6050 模块的 I2C 地址不是标准的 0x68/0x69，固件改为全总线扫描",
+        "<b>性质：</b>转载自立创开源硬件平台用户创作，文末为「星火计划」活动拉票"
+      ],
+      "keywords": "飞控 ESP32-S3 无人机 ESP-Drone Betaflight Flix PWM MOSFET 立创",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「立创开源硬件平台」原文并读完全文（2026-12-18 发布）。没有打开立创项目原文核对原理图，也没有复刻。",
+        "thesis_html": "一个成本较低、可切换多套固件的飞控项目，GPIO1 在烧录时让电机自转的经历，是很实际的<b>引脚选择要考虑启动和烧录状态</b>的例子。成本和兼容性是作者说法。",
+        "facts": [
+          {
+            "html": "文章称第一版 PCB 将 4 路电机接在 GPIO14、1、42、40，烧录固件时 GPIO1 对应的电机会自己转起来；第二版改为 GPIO16、6、5、15",
+            "source": "公众号「立创开源硬件平台」原文",
+            "year": "2026-12-18",
+            "corroborated": false
+          },
+          {
+            "html": "文章称项目 DIY 成本在 80 元左右",
+            "source": "公众号「立创开源硬件平台」原文",
+            "year": "2026-12-18",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "B",
+          "credibility_note": "硬件参数和踩坑过程写得具体，但来自作者自述，未核对项目页；文章带活动推广。",
+          "points_html": [
+            "「飞行效果还可以」是主观描述",
+            "成本未核对物料清单"
+          ]
+        },
+        "context_html": [
+          "ESP32 的部分引脚在启动或下载模式下有默认电平或用途，接到电机驱动上可能在烧录时误动作。"
+        ],
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "飞控涉及 PWM 输出、IMU 读取和遥控协议，与你学的嵌入式外设驱动相关；GPIO 选择的坑对以后做电机控制也有借鉴意义。"
+          }
+        ],
+        "next_html": [
+          "当作参考阅读；如果以后做无人机或电机项目，设计引脚时查一下各引脚在复位、下载模式下的状态。"
+        ]
+      }
+    },
+    {
+      "id": "wx:MzI1NDczNTAwMA:2247595178:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI1NDczNTAwMA==&mid=2247595178&idx=1&sn=79bb51543dbb92562d54c48e75ee66b0",
+      "ticktick_task_id": "6b250218e4b0e6f893597f26",
+      "wechat": {
+        "biz": "MzI1NDczNTAwMA==",
+        "mid": "2247595178",
+        "idx": "1",
+        "sn": "79bb51543dbb92562d54c48e75ee66b0"
+      },
+      "title": "有一种 Vibe Coding 方式，叫 xQc（我人麻了）",
+      "category": "ai",
+      "source": {
+        "account": "程序员鱼皮",
+        "published": "2026-12-18"
+      },
+      "added": "2026-12-18",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "程序员鱼皮介绍海外游戏主播 xQc 直播用 AI 做游戏的方式：全程语音、同时开几十个子 Agent、用动作表演给多模态模型看。作者把他归为「创作者直觉派」，与土豆姐的「工程秩序派」对照，并明确列出不建议模仿的地方：无脑开几十上百个 Agent 烧额度，以及新手一上来就用虚幻引擎 5 这类复杂工具。",
+      "points_html": [
+        "<b>现象：</b>xQc 不会写代码，12 月初开始直播用 AI 做游戏；作者称他开启 Swarm 模式同时拉起 50 多个子 Agent，把电脑跑到崩溃，AI 花费飙破 8,000 美元",
+        "<b>可借鉴：</b>用大白话语音说清楚想要什么；说不清时用视频或截图演示；立刻试玩、快速止损，不行就推倒重来",
+        "<b>品味：</b>作者认为 xQc 多年游戏经验让他能判断手感和地图好不好玩，缺的是把品味翻译成专业术语的能力",
+        "<b>不建议模仿：</b>大量并行 Agent 会迅速烧光额度；Roblox 里能跑通的做法换到 UE5 做滑雪游戏时翻车到删除整个项目",
+        "<b>性质：</b>趣闻式评论，事实多来自直播和切片，文末推广作者的免费教程"
+      ],
+      "keywords": "xQc Vibe Coding 多智能体 多模态 AI 编程 程序员鱼皮",
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「程序员鱼皮」原文并读完全文（2026-12-18 发布）。文中关于直播的细节、花费和他人评价未独立核实。",
+        "thesis_html": "文章有用的部分是它对边界的提醒：<b>把想法讲清楚、用演示代替描述、快速试错</b>可以借鉴，但大量并行 Agent 和高成本并不适合普通人。直播中的花费和评价属于转述。",
+        "facts": [
+          {
+            "html": "作者称 xQc 的 AI 花费飙破 8,000 美元，并提醒大家不要在家模仿同时开几十上百个 Agent",
+            "source": "公众号「程序员鱼皮」原文",
+            "year": "2026-12-18",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "C",
+          "credibility_note": "评论性文章，事实来自直播和二手转述，作者同时推广自己的教程。",
+          "points_html": [
+            "花费、观众数等数字未核实",
+            "「顶级工程师都服气」等说法是作者的渲染"
+          ]
+        },
+        "relevance": [
+          {
+            "area": "aicoding",
+            "html": "考后用 AI 做项目时，可以借鉴「说清楚 + 截图或录屏演示 + 快速试玩」；不必追求多 Agent 并行。"
+          }
+        ],
+        "next_html": [
+          "无需行动。"
+        ]
+      }
+    },
+    {
+      "id": "wx:Mzg2Mjk2NTU2OQ:2247486654:1",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg2Mjk2NTU2OQ==&mid=2247486654&idx=1&sn=336b92ee528f3e42a33aa8682afb6e66",
+      "ticktick_task_id": "6b26598ce4b053ffd8790283",
+      "wechat": {
+        "biz": "Mzg2Mjk2NTU2OQ==",
+        "mid": "2247486654",
+        "idx": "1",
+        "sn": "336b92ee528f3e42a33aa8682afb6e66"
+      },
+      "title": "549 元的轮腿机器人：STM32 管电机，ESP32 管平衡",
+      "category": "emb",
+      "source": {
+        "account": "机器人算法工坊",
+        "published": "2026-12-18"
+      },
+      "added": "2026-12-19",
+      "status": "ok",
+      "summary_label": "一句话",
+      "summary_html": "拆解 Skythinker616 的开源轮腿机器人 foc-wheel-legged-robot：两条五连杆腿，每条腿末端一个轮子；每只电机配一块以 <b>STM32F103C8T6</b> 为主控的驱动板，用 AS5600 做 FOC，六块板挂在一根 CAN 总线上；<b>ESP32-C3</b> 读 MPU6050 姿态做平衡控制。作者先在 MATLAB Simscape 里仿真，再上真机。文章给出物料合计不含图传 549 元。",
+      "points_html": [
+        "<b>结构：</b>腿部连杆由髋部 2804 无刷电机和轮轴 4010 无刷电机协同带动；机械部分在 SolidWorks 中完成",
+        "<b>电控：</b>六块 STM32F103C8T6 驱动板，AS5600 磁编码器，TJA1050 CAN 收发器，各板本地执行 FOC 电流环",
+        "<b>主控：</b>ESP32-C3 + MPU6050，固定频率读取姿态，通过 CAN 把目标电流写给六块电机板",
+        "<b>仿真：</b>仓库 matlab 目录包含 Simulink 与 Simscape Multibody 模型",
+        "<b>扩展：</b>NanoPi 图传（ffmpeg 推流）和 Android 遥控 APP，可选",
+        "<b>成本：</b>四只 4010 电机 200 元、两只 2804 电机 26 元、六套驱动板元件 150 元、主控板元件 20 元、打印件电池五金约 153 元",
+        "<b>仓库：</b>2026-12-20 查询 Skythinker616/foc-wheel-legged-robot 存在，GPL-3.0，约 1898 个 star，与文章「1,895 星 · GPL-3.0」基本一致"
+      ],
+      "keywords": "轮腿机器人 STM32F103 FOC CAN ESP32-C3 MPU6050 Simscape MATLAB Skythinker",
+      "detail": {
+        "summary": "深入讲解 · STM32 做电机 FOC、ESP32 做平衡，中间用 CAN 连接",
+        "body_html": "<h4>分工</h4><div>每只电机一块 STM32F103 驱动板，本地完成 FOC 电流环；ESP32-C3 负责姿态读取和平衡控制，通过 CAN 总线下发目标电流。这种「上位控制器 + 多个电机节点」的结构，和汽车、机器人里常见的分布式控制思路相似。</div><h4>仿真先行</h4><div>项目把整机质量、连杆尺寸和电机参数导入 Simscape Multibody，先在仿真里调平衡算法，再搬到真机。文章建议复现时也先跑通 MATLAB 仿真。</div><h4>仓库状态</h4><div>2026-12-20 查询 GitHub，仓库许可证 GPL-3.0，最近推送在 2023-11-23，说明项目已经一段时间没有更新；复现时要注意依赖版本。</div>"
+      },
+      "analysis": {
+        "verified": "original",
+        "verified_note": "2026-12-20 抓取公众号「机器人算法工坊」原文并读完全文（2026-12-18 发布）。2026-12-20 查询 GitHub 仓库存在，GPL-3.0。没有复刻或运行仿真。",
+        "thesis_html": "这是本周与你方向最贴近的一篇：<b>STM32 负责电机 FOC，CAN 总线连接各电机节点，ESP32 做平衡</b>，并且提供 MATLAB 仿真。成本和性能描述来自作者物料表和文章，未实测。",
+        "facts": [
+          {
+            "html": "2026-12-20 查询 GitHub，Skythinker616/foc-wheel-legged-robot 存在，许可证 GPL-3.0，约 1898 个 star，最近推送 2023-11-23",
+            "source": "GitHub API",
+            "year": "2026-12-20",
+            "url": "https://github.com/Skythinker616/foc-wheel-legged-robot",
+            "corroborated": true,
+            "also": [
+              {
+                "source": "公众号「机器人算法工坊」原文",
+                "url": "https://mp.weixin.qq.com/s?__biz=Mzg2Mjk2NTU2OQ==&mid=2247486654&idx=1&sn=336b92ee528f3e42a33aa8682afb6e66"
+              }
+            ]
+          },
+          {
+            "html": "文章物料表：不含图传合计 549 元，含图传 719 元",
+            "source": "公众号「机器人算法工坊」原文",
+            "year": "2026-12-18",
+            "corroborated": false
+          }
+        ],
+        "critique": {
+          "credibility": "B",
+          "credibility_note": "拆解具体，仓库、许可证和 star 数能对上；成本和效果来自项目方资料，未实测。",
+          "points_html": [
+            "仓库自 2023 年 11 月后没有推送，依赖可能较旧",
+            "「549 元」不含工具、打样运费等"
+          ]
+        },
+        "context_html": [
+          "FOC 电流环能让腿部受力变化剧烈时出力更平稳。",
+          "CAN 总线常用于汽车电子，多个节点共享一根总线。"
+        ],
+        "relevance": [
+          {
+            "area": "robotics",
+            "html": "你在学 STM32，目标方向包括电机控制、CAN 总线和自平衡小车。这个项目把 STM32、FOC、CAN 和平衡控制放在一台机器上，还带 MATLAB 仿真，适合考后作为中期参考项目；入门阶段可以先看 stm32-foc 部分。"
+          },
+          {
+            "area": "kaoyan",
+            "html": "初试已结束，可以开始规划项目，但建议先补齐 STM32 基础外设和电机驱动基础。"
+          }
+        ],
+        "next_html": [
+          "考后若参考它，先读仓库 README 和 stm32-foc 目录，了解驱动板结构。",
+          "如果会用 MATLAB，可以先尝试运行仓库里的 Simscape 仿真。"
+        ]
+      }
     }
   ],
   "studies": [
+    {
+      "id": "2026-w50-robot-projects",
+      "kicker": "专题研究 · 第 50 周",
+      "title": "初试已经结束：这周收藏的机器人和开源硬件项目，先分清哪些适合入门、哪些只适合远看",
+      "published": "2026-12-13",
+      "dek_html": "12 月 7 日至 13 日的收藏里，和机器人、嵌入式有关的有六条：6 个月机器人工程师路线图、NavBot-EN01 轮足机器人、NASA JPL 开源火星车、四个 GitHub 趣味硬件项目、立创 7 周年获奖作品，以及两篇内容相同的 AI 画 PCB 文章。27 考研初试已在 12 月 19–20 日结束，这些项目可以开始安排，但门槛差别很大：路线图的前两个月和桌面轮足机器人更接近入门，火星车官方口径约 1400 美元、至少 100 人时。",
+      "article_ids": [
+        "wx:MzA3MzQwNTMxMQ:2247484860:1",
+        "wx:MzA4NjUxNTI5MA:2649432230:1",
+        "wx:MzkzNjc1OTcxMA:2247489266:1",
+        "wx:MzYyNTg4NzQwOQ:2247483914:1",
+        "wx:MzE5OTI3MDk5Nw:2247683661:1",
+        "wx:MzIzNjc3ODQzMw:2247485662:1",
+        "wx:MzE5OTI3MDk5Nw:2247683695:1"
+      ],
+      "sections": [
+        {
+          "heading": "结论先说",
+          "body_html": "<ol><li><b>可以作为学习地图的：</b>《如何在6个月内成为机器人工程师》按月排列，第 1–2 月是电路、焊接、万用表、微控制器、电机和传感器，和从 STM32 入门的阶段最接近。「6 个月成为工程师」只是目标说法。</li><li><b>适合作为参考项目的：</b>NavBot-EN01 把 ESP32、SimpleFOC、AS5600、MPU6050 和总线舵机串成完整链路，文章强调多数「站不起来」的问题出在装配和参数匹配。</li><li><b>只适合远看的：</b>JPL 开源火星车资料完整、Apache-2.0，但成本和工时都高，需要焊接和 Linux 基础。</li><li><b>找灵感的：</b>四个 GitHub 趣味项目和立创获奖作品清单，重点看它们各自的限制和许可证。</li><li><b>工具层面：</b>两篇 AI 画 PCB 文章内容基本相同，观点是 AI 画板需要设计规范来约束，不是替代设计判断。</li></ol>"
+        },
+        {
+          "heading": "仓库和许可证：能打开，不等于可以随便复用",
+          "body_html": "<p>2026-12-20 查询 GitHub：nasa-jpl/open-source-rover 为 Apache-2.0，约 9858 个 star；fuwei007/Navbot-EN01 约 468 个 star，根目录没有 LICENSE 文件，原始项目 MuShibo/Micro-Wheeled_leg-Robot 也没有显示许可证。berkeley-humanoid-lite 为 MIT。</p><p>趣味项目一文自己也写了许可证差异：Microduck 训练仓库中的三维网格另有非商业许可，ESP-FLUTTER 固件为 PolyForm Noncommercial，Pocket Tank 在 v0.3.9.2 之后改为非商业许可。学习时参考没问题，二次发布或商用前要逐个确认。</p>"
+        },
+        {
+          "heading": "难度排序：先小后大",
+          "body_html": "<table><tr><th>项目</th><th>文章给出的门槛</th><th>适合的阶段</th></tr><tr><td>6 个月路线图第 1–2 月</td><td>每周 10–15 小时；可零预算用仿真</td><td>现在到入门期</td></tr><tr><td>NavBot-EN01</td><td>需要打样四块 PCB、3D 打印、舵机标定；注意 esp32 包版本 2.0.3</td><td>有了单片机和电机基础之后</td></tr><tr><td>JPL 开源火星车</td><td>约 1400 美元，至少 100 人时，难度 4/5</td><td>远期参考，可先看仿真</td></tr><tr><td>机器鸭等趣味项目</td><td>部分需要 CUDA 显卡训练或较高装配精度</td><td>灵感</td></tr></table>"
+        },
+        {
+          "heading": "AI 画 PCB：两篇其实是同一篇",
+          "body_html": "<p>12 月 9 日收藏的《AI画电路板+嘉立创EDA启动!》和 12 月 11 日收藏的《我用AI设计了6套PCB后，终于总结出1个实战方法》出自同一作者，论述、调研数字和 STM32F103 五键键盘示例都相同。它们的共同判断是：一句话能生成工程，但成本、封装和供应链是否合适要由设计者判断；把规范写成技能，再逐轮引导，比追求一次生成更可靠。</p>"
+        },
+        {
+          "heading": "对你的安排",
+          "body_html": "<ol><li><b>先休息几天。</b>初试刚结束，不必马上开工。</li><li><b>之后排顺序：</b>继续 STM32 基础外设；参考路线图第 1–2 月补电路、万用表、电机和传感器。</li><li><b>项目选择：</b>自平衡小车或桌面轮足可以作为中期目标；火星车只看资料和仿真。</li><li><b>记录许可：</b>把仓库地址和许可证一起记下来，NavBot 没有许可证这一点尤其要留意。</li></ol>"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NavBot-EN01",
+          "site": "GitHub fuwei007",
+          "date": "2026-12-20",
+          "url": "https://github.com/fuwei007/Navbot-EN01"
+        },
+        {
+          "title": "Micro-Wheeled_leg-Robot",
+          "site": "GitHub MuShibo",
+          "date": "2026-12-20",
+          "url": "https://github.com/MuShibo/Micro-Wheeled_leg-Robot"
+        },
+        {
+          "title": "open-source-rover",
+          "site": "GitHub nasa-jpl",
+          "date": "2026-12-20",
+          "url": "https://github.com/nasa-jpl/open-source-rover"
+        },
+        {
+          "title": "berkeley-humanoid-lite",
+          "site": "GitHub HybridRobotics",
+          "date": "2026-12-20",
+          "url": "https://github.com/hybridrobotics/berkeley-humanoid-lite"
+        },
+        {
+          "title": "microduck",
+          "site": "GitHub pollen-robotics",
+          "date": "2026-12-20",
+          "url": "https://github.com/pollen-robotics/microduck"
+        }
+      ]
+    },
+    {
+      "id": "2026-w51-stm32-motion",
+      "kicker": "专题研究 · 第 51 周",
+      "title": "STM32 做电机控制、ESP32 做平衡：第 51 周的轮腿机器人和飞控，离你的嵌入式方向最近",
+      "published": "2026-12-20",
+      "dek_html": "12 月 14 日至 19 日共 8 条收藏。和嵌入式直接相关的是两条：549 元的轮腿机器人用 STM32F103 驱动板做六路 FOC、通过 CAN 总线连接，ESP32-C3 负责平衡；80 元的 ESP32-S3 飞控一块板能刷 4 套固件。其余是 DeepSeek 官方更新、两篇 AI 编程方法文章、ESP32 墨水屏番茄钟，以及一条没打开的浏览器扩展介绍和一条已被微信移除的 Mac 教程。",
+      "article_ids": [
+        "wx:Mzg2Mjk2NTU2OQ:2247486654:1",
+        "wx:MzE5OTI3MDk5Nw:2247683817:1",
+        "wx:MzkyMDYyNjkyOA:2247484792:1",
+        "wx:Mzk0OTYwNzc3NQ:2247486010:1",
+        "wx:MzA4NTM4MDM0Mg:2652256610:1",
+        "wx:MzI1NDczNTAwMA:2247595178:1"
+      ],
+      "sections": [
+        {
+          "heading": "结论先说",
+          "body_html": "<ol><li><b>轮腿机器人</b>把 STM32、FOC、CAN 和平衡控制放在一台机器上，并提供 MATLAB Simscape 仿真，是这批收藏里和「STM32 → 电机控制 → 小车」路线最贴近的项目。</li><li><b>飞控项目</b>的价值在一个具体的坑：第一版把电机接到 GPIO1，烧录固件时电机自己转起来，后来改了引脚。</li><li><b>番茄钟</b>是完成度高的 ESP32 小项目；文章说仓库没有许可证，但 2026-12-20 查询已显示 GPL-3.0。</li><li><b>AI 相关</b>：DeepSeek 官方说明可以确认版本和开放权重，性能是自报；土豆姐提示词文章的核心是说清目标和用证据验收。</li></ol>"
+        },
+        {
+          "heading": "轮腿机器人：分布式电机控制的一个样本",
+          "body_html": "<p>文章描述的结构是：每只电机一块 STM32F103C8T6 驱动板，配 AS5600 磁编码器和 TJA1050 CAN 收发器，各板本地执行 FOC 电流环；ESP32-C3 以固定频率读取 MPU6050 姿态，算出目标电流后通过 CAN 写给六块电机板。</p><p>2026-12-20 查询 GitHub，Skythinker616/foc-wheel-legged-robot 为 GPL-3.0，约 1898 个 star，最近推送在 2023-11-23。项目已经一段时间没有更新，复现时要注意依赖版本。物料表合计不含图传 549 元，这是作者给出的数字。</p>"
+        },
+        {
+          "heading": "和第 50 周的轮足机器人对照",
+          "body_html": "<table><tr><th></th><th>NavBot-EN01（第 50 周）</th><th>foc-wheel-legged-robot（第 51 周）</th></tr><tr><td>主控</td><td>一块 ESP32 同时管轮和腿</td><td>ESP32-C3 管平衡，六块 STM32F103 管电机</td></tr><tr><td>电机控制</td><td>SimpleFOC，L6234 驱动</td><td>STM32 上的 FOC 电流环，经 CAN 接收指令</td></tr><tr><td>反馈</td><td>AS5600 + MPU6050</td><td>AS5600 + MPU6050</td></tr><tr><td>仿真</td><td>文章未提</td><td>MATLAB Simscape Multibody</td></tr><tr><td>许可</td><td>仓库未见 LICENSE</td><td>GPL-3.0</td></tr></table><p>两者都用磁编码器和 MPU6050 做反馈。区别在于控制是集中在一块芯片上，还是拆成上位控制器加多个电机节点。</p>"
+        },
+        {
+          "heading": "AI 编程方法：两篇文章的共同点",
+          "body_html": "<p>土豆姐提示词文章强调动手前让 AI 复述目标、验收时要拿实证；xQc 一文强调用大白话和演示把想法讲清楚、快速试错，同时提醒不要无脑开几十上百个 Agent。两者都把「人负责说清目标和验收」放在前面。</p><p class=\"caveat\">两篇都是二手评论或整理，文中的浏览量、花费等数字没有独立核实。</p>"
+        },
+        {
+          "heading": "对你的安排",
+          "body_html": "<ol><li>初试已结束，先休息。</li><li>之后如果规划项目，可以把轮腿机器人作为中期目标：先读 stm32-foc 目录，理解 STM32 上的 FOC 和 CAN 通信。</li><li>会用 MATLAB 的话，先跑仿真再考虑硬件。</li><li>飞控项目记住引脚在烧录和复位时的状态问题即可。</li></ol>"
+        }
+      ],
+      "sources": [
+        {
+          "title": "foc-wheel-legged-robot",
+          "site": "GitHub Skythinker616",
+          "date": "2026-12-20",
+          "url": "https://github.com/Skythinker616/foc-wheel-legged-robot"
+        },
+        {
+          "title": "pomodoro",
+          "site": "GitHub Rukenshia",
+          "date": "2026-12-20",
+          "url": "https://github.com/Rukenshia/pomodoro"
+        },
+        {
+          "title": "NavBot-EN01",
+          "site": "GitHub fuwei007",
+          "date": "2026-12-20",
+          "url": "https://github.com/fuwei007/Navbot-EN01"
+        }
+      ]
+    },
     {
       "id": "2026-w49-open-hardware",
       "kicker": "专题研究 · 第 49 周",
